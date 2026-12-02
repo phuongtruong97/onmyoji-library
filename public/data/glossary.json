@@ -7362,5 +7362,19 @@
       "zh": ""
     },
     "iconFile": ""
+  },
+  "buff_6131": {
+    "kind": "buff",
+    "title": {
+      "vi": "Tâm Tỏa",
+      "en": "",
+      "zh": ""
+    },
+    "description": {
+      "vi": "Bị khóa vào Tâm Giới. Tác dụng tối đa lên 1 kẻ địch. Đối với kẻ bị thi triển, mọi mục tiêu khác ngoài Khắc Thế Mệnh được coi là tạm thời rời sân; nếu trên sân phe địch chỉ còn lại mục tiêu mang Tâm Tỏa thì sẽ gỡ bỏ Tâm Tỏa.",
+      "en": "",
+      "zh": ""
+    },
+    "iconFile": "buff_6131.webp"
   }
 }

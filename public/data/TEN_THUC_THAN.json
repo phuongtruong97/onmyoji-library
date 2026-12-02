@@ -1964,6 +1964,21 @@
           "portraitFile": "587.png",
           "headIconFile": "587a.webp"
         }
+      },
+      {
+        "id": 613,
+        "name": {
+          "vi": "Khắc Thế Mệnh",
+          "en": "",
+          "zh": "刻世命"
+        },
+        "rarity": "SSR",
+        "tier": "SSR",
+        "sex": "m",
+        "assets": {
+          "portraitFile": "613.png",
+          "headIconFile": ""
+        }
       }
     ],
     "SR": [

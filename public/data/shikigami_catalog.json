@@ -1,7 +1,7 @@
 {
   "schema": 3,
   "source": "manual_excel",
-  "count": 270,
+  "count": 271,
   "heroes": [
     {
       "id": 593,
@@ -1951,6 +1951,21 @@
       "assets": {
         "portraitFile": "609.png",
         "headIconFile": "609a.webp"
+      }
+    },
+    {
+      "id": 613,
+      "name": {
+        "vi": "Khắc Thế Mệnh",
+        "en": "",
+        "zh": "刻世命"
+      },
+      "rarity": "SSR",
+      "tier": "SSR",
+      "sex": "m",
+      "assets": {
+        "portraitFile": "613.png",
+        "headIconFile": ""
       }
     },
     {

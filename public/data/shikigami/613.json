@@ -1,0 +1,232 @@
+{
+  "id": 613,
+  "name": {
+    "vi": "Khắc Thế Mệnh",
+    "en": "",
+    "zh": "刻世命"
+  },
+  "rarity": "SSR",
+  "tier": "SSR",
+  "sex": "m",
+  "level": 40,
+  "maxLevel": 40,
+  "statState": "EVOLVED",
+  "reviewStatus": "CHUA_KIEM_TRA",
+  "stats": [
+    {
+      "key": "atk",
+      "label": "CÔNG",
+      "value": 2653,
+      "grade": "B"
+    },
+    {
+      "key": "hp",
+      "label": "MÁU",
+      "value": 14697,
+      "grade": "S"
+    },
+    {
+      "key": "def",
+      "label": "THỦ",
+      "value": 591,
+      "grade": "S"
+    },
+    {
+      "key": "speed",
+      "label": "TỐC ĐỘ",
+      "value": 100,
+      "grade": "B"
+    },
+    {
+      "key": "crit",
+      "label": "CHÍ MẠNG",
+      "value": "10%",
+      "grade": "S"
+    }
+  ],
+  "secondaryStats": {
+    "critDamage": "150%",
+    "effectHit": "0%",
+    "effectRes": "0%"
+  },
+  "skills": [
+    {
+      "id": 6131,
+      "number": 1,
+      "variantOrder": 0,
+      "parentSkillId": null,
+      "maxLevel": 5,
+      "name": {
+        "vi": "Khắc Giới Bài",
+        "en": "",
+        "zh": "刻界牌"
+      },
+      "intro": {
+        "vi": "Phục thù, là 'người bạn' trung thành nhất của ta.",
+        "en": "",
+        "zh": ""
+      },
+      "description": {
+        "vi": "Ném bài tấn công mục tiêu phe địch, gây sát thương bằng 100% tấn công.",
+        "en": "",
+        "zh": ""
+      },
+      "upgrades": [
+        {
+          "level": 2,
+          "text": {
+            "vi": "Sát thương tăng lên 105%",
+            "en": "",
+            "zh": ""
+          }
+        },
+        {
+          "level": 3,
+          "text": {
+            "vi": "Sát thương tăng lên 110%",
+            "en": "",
+            "zh": ""
+          }
+        },
+        {
+          "level": 4,
+          "text": {
+            "vi": "Sát thương tăng lên 115%",
+            "en": "",
+            "zh": ""
+          }
+        },
+        {
+          "level": 5,
+          "text": {
+            "vi": "Sát thương tăng lên 125%",
+            "en": "",
+            "zh": ""
+          }
+        }
+      ],
+      "orbCost": 1,
+      "iconFile": "6131.webp"
+    },
+    {
+      "id": 6132,
+      "number": 2,
+      "variantOrder": 0,
+      "parentSkillId": null,
+      "maxLevel": 5,
+      "name": {
+        "vi": "Tâm Giới",
+        "en": "",
+        "zh": "心界"
+      },
+      "intro": {
+        "vi": "Ai nói những gì ngươi biết, những gì ngươi cảm đều là sự thật?",
+        "en": "",
+        "zh": ""
+      },
+      "description": {
+        "vi": "[tips_11] Thi triển [buff_6131] lên 1 mục tiêu không phải vật triệu hồi của phe địch trong 1 lượt, không có tác dụng với Khắc Thế Mệnh và quái vật. Sau khi thi triển yêu thuật, nhận được khiên bằng 12% sinh mệnh tối đa, kéo dài 2 lượt.",
+        "en": "",
+        "zh": ""
+      },
+      "upgrades": [
+        {
+          "level": 2,
+          "text": {
+            "vi": "Khi chưa thi triển [buff_6131], tăng 100% kháng hiệu ứng",
+            "en": "",
+            "zh": ""
+          }
+        },
+        {
+          "level": 3,
+          "text": {
+            "vi": "[buff_6131] kéo dài 2 lượt",
+            "en": "",
+            "zh": ""
+          }
+        },
+        {
+          "level": 4,
+          "text": {
+            "vi": "Sát thương gây ra bởi mục tiêu bị [buff_6131] giảm 40%",
+            "en": "",
+            "zh": ""
+          }
+        },
+        {
+          "level": 5,
+          "text": {
+            "vi": "Khi phe địch lần đầu gây sát thương kết liễu, lập tức thi triển [buff_6131] lên mục tiêu đó trong 2 lượt",
+            "en": "",
+            "zh": ""
+          }
+        }
+      ],
+      "orbCost": 3,
+      "iconFile": "6132.webp"
+    },
+    {
+      "id": 6133,
+      "number": 3,
+      "variantOrder": 0,
+      "parentSkillId": null,
+      "maxLevel": 5,
+      "name": {
+        "vi": "Vô Giới Thác Ấn",
+        "en": "",
+        "zh": "无界拓印"
+      },
+      "intro": {
+        "vi": "Khoảnh khắc Tâm Giới mở ra, thắng bại đã được định đoạt",
+        "en": "",
+        "zh": ""
+      },
+      "description": {
+        "vi": "Tung Khắc Giới Bài, gây 3 lần sát thương bằng 6% HP tối đa lên toàn bộ mục tiêu phe địch (không vượt quá 800% tấn công ban đầu).",
+        "en": "",
+        "zh": ""
+      },
+      "upgrades": [
+        {
+          "level": 2,
+          "text": {
+            "vi": "Sát thương tăng lên 8% HP tối đa",
+            "en": "",
+            "zh": ""
+          }
+        },
+        {
+          "level": 3,
+          "text": {
+            "vi": "Gây thêm 2 lần sát thương lên mục tiêu đang mang [buff_6131]",
+            "en": "",
+            "zh": ""
+          }
+        },
+        {
+          "level": 4,
+          "text": {
+            "vi": "Không kích hoạt hiệu ứng Ngự Hồn và bị động của mục tiêu mang [buff_6131]",
+            "en": "",
+            "zh": ""
+          }
+        },
+        {
+          "level": 5,
+          "text": {
+            "vi": "Đặt lại thời gian duy trì của [buff_6131]",
+            "en": "",
+            "zh": ""
+          }
+        }
+      ],
+      "orbCost": 3,
+      "iconFile": "6133.webp"
+    }
+  ],
+  "assets": {
+    "portraitFile": "613.png",
+    "headIconFile": ""
+  }
+}
