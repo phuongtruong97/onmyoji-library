@@ -157,7 +157,7 @@
         {
           "level": 5,
           "text": {
-            "vi": "Tiên cơ: Tự động thi triển kỹ năng này lên đồng minh có Tấn công cao nhất ngay khi bắt đầu chiến đấu.",
+            "vi": "Tiên cơ: Tiêu hao 3 quỷ hỏa, tự động thi triển kỹ năng này lên đồng minh có Tấn công cao nhất.",
             "en": "",
             "zh": ""
           }
@@ -208,7 +208,7 @@
         "zh": ""
       },
       "description": {
-        "vi": "Nhận 1 tầng [buff_6121] và tấn công toàn bộ kẻ địch, gây sát thương bằng 14% Máu tối đa của bản thân. Cứ mỗi 3 tầng [buff_6121] đang có, đánh bồi thêm 1 lần sát thương quần thể bằng 20% Máu tối đa. (Tổng sát thương do Họa Tân Thần gây ra không vượt quá 900% Tấn công ban đầu của bản thân).",
+        "vi": "Nhận 1 tầng [buff_6121] và tấn công toàn bộ kẻ địch, gây sát thương bằng 10% Máu tối đa của bản thân. Cứ mỗi 3 tầng [buff_6121] đang có, tiêu hao thêm 1 điểm Quỷ Hỏa và truy kích thêm 1 lần sát thương quần thể bằng 6% Máu tối đa. (Tổng sát thương do Họa Tân Thần gây ra không vượt quá 900% Tấn công ban đầu của bản thân).\nKhi đồng minh kích hoạt [buff_6124], tiêu hao Quỷ Hỏa và ngay lập tức thi triển (giới hạn 1 lần trước khi bắt đầu lượt mới)",
         "en": "",
         "zh": ""
       },
@@ -216,7 +216,7 @@
         {
           "level": 2,
           "text": {
-            "vi": "Sát thương tăng lên 16%",
+            "vi": "Sát thương truy kích tăng lên 8%",
             "en": "",
             "zh": ""
           }
@@ -224,7 +224,7 @@
         {
           "level": 3,
           "text": {
-            "vi": "Sát thương tăng lên 18%",
+            "vi": "Sát thương truy kích tăng lên 10%",
             "en": "",
             "zh": ""
           }
@@ -232,7 +232,7 @@
         {
           "level": 4,
           "text": {
-            "vi": "Sát thương tăng lên 20%",
+            "vi": "Sát thương truy kích lần thứ 2 tăng lên 12%",
             "en": "",
             "zh": ""
           }
@@ -240,7 +240,7 @@
         {
           "level": 5,
           "text": {
-            "vi": "Sau khi đồng minh kích hoạt [buff_6124], tiêu hao 3 Quỷ hỏa để lập tức thi triển kỹ năng này (Giới hạn 1 lần trước khi bắt đầu hiệp của bản thân).",
+            "vi": "Sát thương truy kích lần thứ 2 tăng lên 15%",
             "en": "",
             "zh": ""
           }

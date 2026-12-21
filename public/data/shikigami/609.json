@@ -183,7 +183,7 @@
         "zh": "滴由林来凝聚，这世间的万千利益。"
       },
       "description": {
-        "vi": "Gây [tips_117] và 2 tầng [buff_6093_1] lên mục tiêu địch chỉ định, duy trì 2 lượt; đồng thời tăng 20% Thanh Hành Động cho toàn bộ đồng minh.",
+        "vi": "Gắn [buff_6093_1] lên mục tiêu địch chỉ định, đồng thời tăng 10% Thanh Hành Động cho toàn bộ đồng minh. Khi Tiếu Gia thi triển kỹ năng lên quái vật, [buff_6093_1] bỏ qua thêm 100 Phòng Thủ",
         "en": "Inflicts [tips_117] and 2 stacks of [buff_6093_1] on one enemy for 2 turns, and advances the Move Bar of all allies by 20%.",
         "zh": "对指定敌方目标施加[tips_117]与2层[buff_6093_1]，持续2回合，并为友方全体增加20%行动条。"
       },
@@ -191,7 +191,7 @@
         {
           "level": 2,
           "text": {
-            "vi": "[tips_117] và [buff_6093_1] kéo dài 2 lượt.",
+            "vi": "[buff_6093_1] kéo dài 2 lượt.",
             "en": "Grounded and Fragile last for 2 turns.",
             "zh": "缚足和易碎持续时间增至2回合。"
           }
@@ -207,7 +207,7 @@
         {
           "level": 4,
           "text": {
-            "vi": "[buff_6093_1] tăng lên 2 tầng.",
+            "vi": "Khi gắn lên quái vật, [buff_6093_1] tồn tại đến hết trận.",
             "en": "Fragile increases to 2 stacks.",
             "zh": "易碎增至2层。"
           }

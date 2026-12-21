@@ -7217,8 +7217,8 @@
       "zh": "易碎"
     },
     "description": {
-      "vi": "Tối đa 8 tầng; trên sân địch chỉ có thể tồn tại trên tối đa 1 mục tiêu. Khi đơn vị mang bị tấn công, Phòng ngự giảm 280 điểm. Khi sát thương phải chịu vượt quá 300% Tấn Công ban đầu của Sakuya, xóa 1 tầng. Nếu đơn vị mang là quái vật, khi bị tấn công sẽ giảm 400 điểm Phòng ngự và vẫn xóa 1 tầng khi sát thương phải chịu vượt quá 3000% Tấn Công ban đầu của Sakuya.",
-      "en": "Debuff, mark. Max 8 stacks and only one enemy can carry it at a time. When the carrier is attacked, their DEF is reduced by 280. One stack is removed when damage taken exceeds 300% of Sakuya's starting ATK. If the carrier is a monster, DEF is reduced by 400 instead, and one stack is removed at the same damage threshold.",
+      "vi": "Tối đa 1 đơn vị mang ấn ký này trên sân.\nKhi đơn vị mang bị tấn công, Phòng ngự giảm 300 điểm. Khi sát thương phải chịu vượt quá 300% Tấn Công ban đầu của Sakuya, xóa bỏ ấn ký. Nếu đơn vị mang là quái vật, ấn ký sẽ tồn tại vĩnh viễn",
+      "en": "",
       "zh": "【减益，印记】上限8层，敌方场上至多存在1个。携带者被攻击时防御降低280点，受到伤害超过咲耶初始攻击300%时，移除1层（若携带者为怪物，则被攻击时防御降低400点，受到伤害超过咲耶初始攻击300%时移除）。"
     },
     "iconFile": "buff_6093_1.webp"
@@ -7287,7 +7287,7 @@
       "zh": ""
     },
     "description": {
-      "vi": "Tối đa 7 tầng, mỗi tầng tăng 7% Tốc độ và 30 điểm Phòng thủ cho toàn bộ phe ta. Hiệu quả này được nhân đôi đối với Họa Tân Thần, vật triệu hồi và người đang mang Kiển Hóa.",
+      "vi": "Tối đa 7 tầng, mỗi tầng tăng 20 Tốc độ và 60 điểm Phòng thủ cho Họa Tân Thần và vật triệu hồi của cô. Toàn bộ đồng minh khác tăng 30 Phòng Thủ",
       "en": "",
       "zh": ""
     },
@@ -7301,7 +7301,7 @@
       "zh": ""
     },
     "description": {
-      "vi": "Khi đến lượt hành động, người mang sẽ mất 50% Máu hiện tại, bù lại Sát thương tăng 40%. Nếu người mang đánh bại một kẻ địch (không tính vật triệu hồi), ấn ký bị xóa và người mang nhận 25% toàn bộ chỉ số của mục tiêu đó (tối đa không vượt quá 100% chỉ số gốc của bản thân) trong 2 hiệp. Nếu người mang bị hạ gục hoặc hết thời gian duy trì, biến người mang thành [buff_6123].",
+      "vi": "Khi bắt đầu lượt, người mang sẽ mất 50% Máu hiện tại, bù lại Sát thương tăng 40%. Nếu người mang đánh bại một kẻ địch (không tính vật triệu hồi), ấn ký bị xóa và người mang nhận 25% toàn bộ chỉ số của mục tiêu đó (tối đa không vượt quá 100% chỉ số gốc của bản thân) trong 2 hiệp. Nếu người mang bị hạ gục hoặc hết thời gian duy trì, biến người mang thành [buff_6123].",
       "en": "",
       "zh": ""
     },
@@ -7329,7 +7329,7 @@
       "zh": ""
     },
     "description": {
-      "vi": "Sau khi nhận sát thương, không tốn hỏa tung yêu thuật phản kích lại nguồn gây sát thương (sát thương giảm 30%). Cuối hiệp nếu vẫn còn số lần phản kích, tự động kích hoạt vào kẻ địch đã chọn ở kỹ năng trước đó.",
+      "vi": "Sau khi nhận sát thương, không tốn hỏa tung yêu thuật phản kích lại nguồn gây sát thương (sát thương giảm 45%). Cuối hiệp nếu vẫn còn số lần phản kích, tự động kích hoạt vào kẻ địch đã chọn ở kỹ năng trước đó.",
       "en": "",
       "zh": ""
     },
