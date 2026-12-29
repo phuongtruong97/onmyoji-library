@@ -111,7 +111,7 @@ export default function OnmyojiView() {
     <header className="topbar">
       <button className="icon-button" onClick={() => setShowLibrary(value => !value)} aria-label="Mở danh sách Onmyoji"><ListFilter /></button>
       <div className="brand-lockup"><span>ONMYOJI • THƯ VIỆN NHÂN VẬT</span><strong>{catalog?.count || 6} Onmyoji</strong></div>
-      <nav className="section-nav"><a className="section-link" href="/">Thức thần</a><a className="section-link active" href="/onmyoji">Âm Dương Sư</a><a className="section-link" href="/ngu-hon">Ngự hồn</a><a className="section-link" href="/bondling">Khiết Linh</a></nav>
+      <nav className="section-nav"><a className="section-link" href="/">Thức thần</a><a className="section-link active" href="/onmyoji">Âm Dương Sư</a><a className="section-link" href="/ngu-hon">Ngự hồn</a><a className="section-link" href="/bondling">Khế Linh</a><a className="section-link" href="/meta">Meta</a></nav>
       <label className="searchbox"><Search size={18} /><input value={query} onChange={event => { setQuery(event.target.value); setShowLibrary(true); }} placeholder="Tìm Onmyoji hoặc Champion" /></label>
       <div className="language-tabs">{languages.map(item => <button key={item.id} title={item.title} aria-label={item.title} className={language === item.id ? 'active' : ''} onClick={() => setLanguage(item.id)}>{item.label}</button>)}</div><DonateButton />
     </header>

@@ -75,9 +75,14 @@ export type SoulRecommendationLike = {
   viewer_liked: boolean;
 };
 
+// Community records predate the Excel ID correction. Preserve their original keys.
+export function communityId(id: number) {
+  return id === 607 ? 608 : id === 608 ? 607 : id;
+}
+
 export async function getApprovedReviews(shikigamiId: number) {
   if (!supabase) return [] as CommunityReview[];
-  const { data, error } = await supabase.rpc('get_approved_shikigami_reviews', { p_shikigami_id: shikigamiId });
+  const { data, error } = await supabase.rpc('get_approved_shikigami_reviews', { p_shikigami_id: communityId(shikigamiId) });
   if (error) throw error;
   return (data ?? []).map((item: CommunityReview) => ({ ...item, like_count: Number(item.like_count || 0) })) as CommunityReview[];
 }
@@ -92,7 +97,7 @@ export async function likeCommunityReview(reviewId: number) {
 export async function reportOfficialReview(shikigamiId: number, note: string) {
   if (!supabase) throw new Error('Supabase chưa được cấu hình.');
   const { data, error } = await supabase.rpc('report_official_shikigami_review', {
-    p_shikigami_id: shikigamiId,
+    p_shikigami_id: communityId(shikigamiId),
     p_note: note.trim(),
   });
   if (error) throw error;
@@ -102,7 +107,7 @@ export async function reportOfficialReview(shikigamiId: number, note: string) {
 export async function reportSkillDescription(shikigamiId: number, skillId: number | string, skillName: string, note: string) {
   if (!supabase) throw new Error('Supabase chưa được cấu hình.');
   const { data, error } = await supabase.rpc('report_skill_description', {
-    p_shikigami_id: shikigamiId,
+    p_shikigami_id: communityId(shikigamiId),
     p_skill_id: String(skillId),
     p_skill_name: skillName.trim(),
     p_note: note.trim(),
@@ -116,6 +121,7 @@ export async function submitCommunityReview(input: CommunityReviewInput) {
   const { data: { user } } = await supabase.auth.getUser();
   const { error } = await supabase.from('shikigami_reviews').insert({
     ...input,
+    shikigami_id: communityId(input.shikigami_id),
     user_id: user?.id ?? null,
     category: 'overall',
     rating: null,
@@ -130,7 +136,7 @@ export async function getApprovedSoulRecommendations(shikigamiId: number) {
   const { data, error } = await supabase
     .from('soul_recommendations')
     .select('*')
-    .eq('shikigami_id', shikigamiId)
+    .eq('shikigami_id', communityId(shikigamiId))
     .eq('status', 'approved')
     .order('created_at', { ascending: false });
   if (error) throw error;
@@ -142,6 +148,7 @@ export async function submitSoulRecommendation(input: SoulRecommendationInput) {
   const { data: { user } } = await supabase.auth.getUser();
   const { error } = await supabase.from('soul_recommendations').insert({
     ...input,
+    shikigami_id: communityId(input.shikigami_id),
     user_id: user?.id ?? null,
     status: 'pending',
   });
@@ -150,14 +157,14 @@ export async function submitSoulRecommendation(input: SoulRecommendationInput) {
 
 export async function getSoulRecommendationLikes(shikigamiId: number, mode: 'basic' | 'pvp') {
   if (!supabase) return [] as SoulRecommendationLike[];
-  const { data, error } = await supabase.rpc('get_soul_recommendation_likes', { p_shikigami_id: shikigamiId, p_mode: mode });
+  const { data, error } = await supabase.rpc('get_soul_recommendation_likes', { p_shikigami_id: communityId(shikigamiId), p_mode: mode });
   if (error) throw error;
   return (data ?? []).map((item: SoulRecommendationLike) => ({ ...item, like_count: Number(item.like_count) })) as SoulRecommendationLike[];
 }
 
 export async function likeSoulRecommendation(shikigamiId: number, mode: 'basic' | 'pvp', primarySoulId: number) {
   if (!supabase) throw new Error('Supabase chưa được cấu hình.');
-  const { data, error } = await supabase.rpc('like_soul_recommendation', { p_shikigami_id: shikigamiId, p_mode: mode, p_primary_soul_id: primarySoulId });
+  const { data, error } = await supabase.rpc('like_soul_recommendation', { p_shikigami_id: communityId(shikigamiId), p_mode: mode, p_primary_soul_id: primarySoulId });
   if (error) throw error;
   return Boolean(data);
 }

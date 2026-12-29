@@ -6061,7 +6061,7 @@
     },
     "iconFile": ""
   },
-  "buff_6082_1": {
+  "buff_6072_1": {
     "kind": "buff",
     "title": {
       "vi": "Hoa Bàn Trường",
@@ -6073,9 +6073,9 @@
       "en": "",
       "zh": ""
     },
-    "iconFile": "buff_6082_1.webp"
+    "iconFile": "buff_6072_1_icon.webp"
   },
-  "buff_6082_2": {
+  "buff_6072_2": {
     "kind": "buff",
     "title": {
       "vi": "Bàn Căn Chi Hộ",
@@ -6971,7 +6971,7 @@
     },
     "iconFile": ""
   },
-  "buff_6072_1": {
+  "buff_6082_1": {
     "kind": "buff",
     "title": {
       "vi": "Tụy Hỏa",
@@ -6979,13 +6979,13 @@
       "zh": ""
     },
     "description": {
-      "vi": "Tối đa 10 tầng. Vào đầu lượt của người mang, tiêu hao 1 tầng, gây sát thương bằng (số tầng hiện tại) x (40% tấn công ban đầu của SP Phượng Hoàng Hỏa). \nKhi đạt giới hạn tối đa, tiêu hao 3 tầng, gây sát thương cho người mang bằng 800% tấn công ban đầu của SP Phượng Hoàng Hỏa (sát thương gây ra bởi [buff_6072_1] không kích hoạt hiệu ứng ngự hồn của bản thân), đồng thời tăng số tầng [buff_6072_1] trên tất cả kẻ địch khác thêm 1 tầng (giới hạn 6 lần trước khi lượt của SP Phượng Hoàng Hỏa bắt đầu).",
+      "vi": "Tối đa 10 tầng. Vào đầu lượt của người mang, tiêu hao 1 tầng, gây sát thương bằng (số tầng hiện tại) x (40% tấn công ban đầu của SP Phượng Hoàng Hỏa). \nKhi đạt giới hạn tối đa, tiêu hao 3 tầng, gây sát thương cho người mang bằng 800% tấn công ban đầu của SP Phượng Hoàng Hỏa (sát thương gây ra bởi [buff_6082_1] không kích hoạt hiệu ứng ngự hồn của bản thân), đồng thời tăng số tầng [buff_6082_1] trên tất cả kẻ địch khác thêm 1 tầng (giới hạn 6 lần trước khi lượt của SP Phượng Hoàng Hỏa bắt đầu).",
       "en": "",
       "zh": ""
     },
-    "iconFile": "buff_6072_1.webp"
+    "iconFile": "buff_6082_1_icon.webp"
   },
-  "buff_6072_2": {
+  "buff_6082_2": {
     "kind": "buff",
     "title": {
       "vi": "Vũ Hòe",
@@ -6999,7 +6999,7 @@
     },
     "iconFile": "Buff52.webp"
   },
-  "buff_6072_3": {
+  "buff_6082_3": {
     "kind": "buff",
     "title": {
       "vi": "Dư Tẫn",
@@ -7007,11 +7007,11 @@
       "zh": ""
     },
     "description": {
-      "vi": "Có thể vào trạng thái [buff_6072_3] tối đa 1 lần, bị tính là thất bại nếu trên sân chỉ còn lại [buff_6072_3].   \nTăng 100 điểm tốc độ của bản thân, miễn dịch sát thương, hiệu ứng bất lợi, hiệu ứng khống chế và trục xuất.\nHồi sinh khi đến điểm cuối thanh hành động, đính kèm 2 tầng [buff_6072_1] cho toàn bộ kẻ địch và nhận 2 Quỷ Hỏa (nếu chỉ còn lại một mình cô ấy thì tấn công kẻ địch sẽ không còn mất máu).   ",
+      "vi": "Có thể vào trạng thái [buff_6082_3] tối đa 1 lần, bị tính là thất bại nếu trên sân chỉ còn lại [buff_6082_3].   \nTăng 100 điểm tốc độ của bản thân, miễn dịch sát thương, hiệu ứng bất lợi, hiệu ứng khống chế và trục xuất.\nHồi sinh khi đến điểm cuối thanh hành động, đính kèm 2 tầng [buff_6082_1] cho toàn bộ kẻ địch và nhận 2 Quỷ Hỏa (nếu chỉ còn lại một mình cô ấy thì tấn công kẻ địch sẽ không còn mất máu).   ",
       "en": "",
       "zh": ""
     },
-    "iconFile": "buff_6072_2.webp"
+    "iconFile": "buff_6082_3_icon.webp"
   },
   "buff_5841_2": {
     "kind": "buff",

@@ -1,40 +1,40 @@
 {
   "id": 608,
   "name": {
-    "vi": "Thạch Trường Cơ",
+    "vi": "Bách Vũ Phượng Hoàng Hỏa",
     "en": "",
-    "zh": "石长姬"
+    "zh": "百羽凤凰火"
   },
-  "rarity": "SSR",
-  "tier": "SSR",
+  "rarity": "SP",
+  "tier": "SP",
   "sex": "f",
   "level": 40,
   "maxLevel": 40,
-  "statState": "EVOLVED",
+  "statState": "SP_NO_EVO",
   "reviewStatus": "MOI_TU_GAME",
   "stats": [
     {
       "key": "atk",
       "label": "CÔNG",
-      "value": 3899,
-      "grade": "SS"
+      "value": 2680,
+      "grade": "A"
     },
     {
       "key": "hp",
       "label": "MÁU",
-      "value": 12840,
-      "grade": "S"
+      "value": 10254,
+      "grade": "B"
     },
     {
       "key": "def",
       "label": "THỦ",
-      "value": 551,
-      "grade": "S"
+      "value": 353,
+      "grade": "C"
     },
     {
       "key": "speed",
       "label": "TỐC ĐỘ",
-      "value": 120,
+      "value": 112,
       "grade": "S"
     },
     {
@@ -57,17 +57,17 @@
       "parentSkillId": null,
       "maxLevel": 5,
       "name": {
-        "vi": "Khấu Nham",
+        "vi": "Hoán Vũ",
         "en": "",
         "zh": ""
       },
       "intro": {
-        "vi": "",
+        "vi": "Những kè này, nóng lòng muốn châm ngòi nơi này rồi đây.",
         "en": "",
         "zh": ""
       },
       "description": {
-        "vi": "Mượn sức mạnh của đá và nham thạch, gây sát thương bằng 41% Tấn Công kích chia làm 3 đoạn.",
+        "vi": "Bách Vũ Phượng Hoàng Hỏa chỉ huy chim lửa bay về phía địch, gây cho mục tiêu địch sát thương bằng 125% Tấn Công kích, sau đó mất 10% HP tối đa (có thể đưa bản thân vào trạng thái [buff_6082_3]).",
         "en": "",
         "zh": ""
       },
@@ -75,7 +75,7 @@
         {
           "level": 2,
           "text": {
-            "vi": "Sát thương tăng lên 35%",
+            "vi": "Sát thương tăng lên 105%",
             "en": "",
             "zh": ""
           }
@@ -83,7 +83,7 @@
         {
           "level": 3,
           "text": {
-            "vi": "Sát thương tăng lên 37%",
+            "vi": "Sát thương tăng lên 110%",
             "en": "",
             "zh": ""
           }
@@ -91,7 +91,7 @@
         {
           "level": 4,
           "text": {
-            "vi": "Sát thương tăng lên 39%",
+            "vi": "Sát thương tăng lên 115%",
             "en": "",
             "zh": ""
           }
@@ -99,7 +99,7 @@
         {
           "level": 5,
           "text": {
-            "vi": "Sát thương tăng lên 41%",
+            "vi": "Sát thương tăng lên 125%",
             "en": "",
             "zh": ""
           }
@@ -115,17 +115,17 @@
       "parentSkillId": null,
       "maxLevel": 5,
       "name": {
-        "vi": "Bàn Trường Kỷ",
+        "vi": "Vị Tức Vũ",
         "en": "",
         "zh": ""
       },
       "intro": {
-        "vi": "Đóa hoa đâm rễ sâu thẳm, lúc nở rộ cũng rất đẹp phải không?",
+        "vi": "Chiếc lông vũ vương vấn đốm lửa này, phải bảo quản cho thật kỹ.",
         "en": "",
         "zh": ""
       },
       "description": {
-        "vi": "[tips_11] Không thể hồi sinh.\nKhi bắt đầu chiến đấu, ngưng luyện sinh mệnh ban đầu của bản thân thành 4 [buff_6082_1] và ghi lại các thuộc tính ban đầu của tất cả thức thần.\nKhi chịu sát thương chí tử, tiêu hao 1 [buff_6082_1], nhận lại lượng sinh mệnh chứa trong đó.\nKhi phe ta bắt đầu chiến đấu và bắt đầu hiệp đấu, nhận được [buff_6082_2] có giá trị bằng 24% Tấn Công kích ban đầu của Thạch Trường Cơ.\n[Thi triển]: [tips_608] thức thần chỉ định ngoài bản thân.",
+        "vi": "Nhất vũ phàm tâm, tân trạch vạn linh\n[tips_11] Máu không thể được hồi phục hoặc chữa trị. Khi nhận sát thương gây tử vong, đính kèm 2 tầng [buff_6082_1] cho toàn bộ kẻ địch, sau đó chuyển sang trạng thái [buff_6082_3].\n[Thi triển] Mất 25% máu tối đa.",
         "en": "",
         "zh": ""
       },
@@ -133,7 +133,7 @@
         {
           "level": 2,
           "text": {
-            "vi": "Khi hành động, đồng bộ chỉ số bạo kích của bản thân thành giá trị lớn nhất mà Hoa Bàn Trường ghi lại.",
+            "vi": "Khi nhận sát thương không phải sát thương truyền dẫn, đính kèm 1 tầng [buff_6082_1] cho nguồn gây sát thương.",
             "en": "",
             "zh": ""
           }
@@ -141,7 +141,7 @@
         {
           "level": 3,
           "text": {
-            "vi": "Khi hành động, đồng bộ sát thương bạo kích của bản thân thành giá trị lớn nhất mà Hoa Bàn Trường ghi lại.",
+            "vi": "Mỗi lần tấn công, đính kèm 1 tầng [buff_6082_1] cho kẻ địch.",
             "en": "",
             "zh": ""
           }
@@ -149,7 +149,7 @@
         {
           "level": 4,
           "text": {
-            "vi": "Khi hành động, đồng bộ tấn công của bản thân thành giá trị lớn nhất mà Hoa Bàn Trường ghi lại.",
+            "vi": "Mỗi khi HP giảm đi 25% so với tối đa, khiến các đồng đội không phải vật triệu hồi nhận được [buff_6082_2]",
             "en": "",
             "zh": ""
           }
@@ -157,7 +157,7 @@
         {
           "level": 5,
           "text": {
-            "vi": "Khi hành động, đồng bộ hệ số kỹ năng của bản thân thành giá trị lớn nhất mà Hoa Bàn Trường ghi lại.",
+            "vi": "Có thể vào trạng thái [buff_6082_3] tối đa 4 lần.",
             "en": "",
             "zh": ""
           }
@@ -173,17 +173,17 @@
       "parentSkillId": null,
       "maxLevel": 5,
       "name": {
-        "vi": "Vĩnh Hằng Hồi Hưởng",
+        "vi": "Bách Vũ Hàm Hoa",
         "en": "",
         "zh": ""
       },
       "intro": {
-        "vi": "Sự bất kính của ngươi sẽ được loan truyền đến mọi ngóc ngách của đại địa.",
+        "vi": "Bách điểu, cùng ta càn quét tận trường khung!",
         "en": "",
         "zh": ""
       },
       "description": {
-        "vi": "Cộng hưởng cùng đại địa, gây sát thương bằng 598% tấn công lên mục tiêu địch chỉ định, và gây sát thương bằng 268% tấn công lên các mục tiêu địch khác.\nVới mỗi 1 [buff_6082_2] tồn tại ở phe ta, đồng thời khiến sát thương của các đồng đội khác tăng 2%, duy trì 1 hiệp.",
+        "vi": "Một tiếng hò reo, bách điểu rơi xuống. \nTấn công mục tiêu được chọn gây 160% tấn công, sau đó tấn công toàn bộ địch 2 lần, mỗi lần gây 50% tấn công. Mất 50% HP tối đa (có thể đưa bản thân vào trạng thái [buff_6082_3]).",
         "en": "",
         "zh": ""
       },
@@ -191,7 +191,7 @@
         {
           "level": 2,
           "text": {
-            "vi": "Sát thương gây lên kẻ địch chỉ định tăng lên 568%",
+            "vi": "Sát thương lên toàn bộ địch tăng lên 60%",
             "en": "",
             "zh": ""
           }
@@ -199,7 +199,7 @@
         {
           "level": 3,
           "text": {
-            "vi": "Sát thương gây lên kẻ địch khác tăng lên 238%",
+            "vi": "Sát thương lên toàn bộ địch tăng lên 70%.",
             "en": "",
             "zh": ""
           }
@@ -207,7 +207,7 @@
         {
           "level": 4,
           "text": {
-            "vi": "Sát thương gây lên kẻ địch chỉ định tăng lên 598%",
+            "vi": "Sát thương lên toàn bộ địch tăng lên 80%.",
             "en": "",
             "zh": ""
           }
@@ -215,13 +215,13 @@
         {
           "level": 5,
           "text": {
-            "vi": "Sát thương gây lên kẻ địch khác tăng lên 268%",
+            "vi": "Có thể vào trạng thái [buff_6082_3] tối đa 3 lần.",
             "en": "",
             "zh": ""
           }
         }
       ],
-      "orbCost": 3,
+      "orbCost": 2,
       "iconFile": "6083.webp"
     }
   ],

@@ -2,6 +2,7 @@
 
 import { ChevronDown, ChevronLeft, ChevronRight, ChevronUp, Flame, ListFilter, Search, X } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
+import metaData from '@/public/meta/teams.json';
 import DonateButton from './donate-button';
 import ShikigamiReview from './shikigami-review';
 import SoulRecommendationBuilder from './soul-recommendation-builder';
@@ -16,6 +17,9 @@ type Hero = CatalogHero & { level: number; maxLevel: number; statState: string; 
 type GlossaryEntry = { kind: string; title: Text3; description: Text3; iconFile?: string };
 type Catalog = { count: number; heroes: CatalogHero[] };
 
+const metaNames: Record<string,string> = metaData.names;
+const pvpRank = new Map(metaData.tiers.rows.map(row=>[metaNames[row.id],row]));
+const teamHeroes = new Map(metaData.teams.flatMap(team=>team.ids.map(id=>[metaNames[id],id] as const)));
 const languages: { id: Language; label: string; title: string }[] = [{ id: 'vi', label: 'VN', title: 'Tiếng Việt' }, { id: 'en', label: 'EN', title: 'English' }, { id: 'zh', label: '中文', title: '中文' }];
 const tierOrder = ['Onmyoji', 'UR', 'SP', 'SSR', 'SR', 'R', 'N'];
 const secondaryLabels: Record<string, Text3> = {
@@ -155,6 +159,8 @@ export default function ShikigamiView({ previewTheme = false }: { previewTheme?:
       return true;
     });
   }, [skill]);
+  const pvp = hero && pvpRank.get(hero.name.zh);
+  const metaId = hero && teamHeroes.get(hero.name.zh);
   const picture = hero ? `/portraits/${hero.id}.png` : '';
   const pictureFallback = hero?.assets.portraitFile && hero.assets.portraitFile !== `${hero.id}.png`
     ? `/portraits/${hero.assets.portraitFile}`
@@ -165,7 +171,7 @@ export default function ShikigamiView({ previewTheme = false }: { previewTheme?:
     <header className="topbar">
       <button className="icon-button" onClick={() => setShowLibrary(v => !v)} aria-label="Mở thư viện"><ListFilter /></button>
       <div className="brand-lockup"><span>ONMYOJI • THƯ VIỆN THỨC THẦN</span><strong>{catalog?.count || 266} thức thần</strong></div>
-      <nav className="section-nav"><a className="section-link active" href="/">Thức thần</a><a className="section-link" href="/onmyoji">Âm Dương Sư</a><a className="section-link" href="/ngu-hon">Ngự Hồn</a><a className="section-link" href="/bondling">Khế Linh</a></nav>
+      <nav className="section-nav"><a className="section-link active" href="/">Thức thần</a><a className="section-link" href="/onmyoji">Âm Dương Sư</a><a className="section-link" href="/ngu-hon">Ngự Hồn</a><a className="section-link" href="/bondling">Khế Linh</a><a className="section-link" href="/meta">Meta</a></nav>
       <label className="searchbox"><Search size={18} /><input value={query} onChange={e => { setQuery(e.target.value); setShowLibrary(true); }} placeholder="Tìm tên Việt, Anh hoặc Trung" /></label>
       <div className="language-tabs">{languages.map(l => <button key={l.id} title={l.title} aria-label={l.title} className={language === l.id ? 'active' : ''} onClick={() => { setLanguage(l.id); setActiveToken(null); }}>{l.label}</button>)}</div><DonateButton />
     </header>
@@ -173,7 +179,7 @@ export default function ShikigamiView({ previewTheme = false }: { previewTheme?:
       <div className="library-heading"><div><b>Danh sách thức thần</b><small>{filtered.length} kết quả</small></div><button onClick={() => setShowLibrary(false)}><X /></button></div>
       {showLibrary && <><div className="rarity-filter">{rarities.map(r => <button key={r} className={rarity === r ? 'active' : ''} onClick={() => setRarity(r)} aria-label={r} title={r}>{r === 'Tất cả' ? r : <UiIcon kind="rarities" name={r} className="rarity-filter-icon" />}</button>)}</div>
       <div className="hero-list">{filtered.map(h => <button key={h.id} className={h.id === selectedId ? 'selected' : ''} onClick={() => { setNavDirection(0); setSelectedId(h.id); setShowLibrary(false); }}>
-        <span className="hero-thumb-wrap"><span className="hero-thumb">{h.assets.headIconFile && <img src={`/head-icons/${h.assets.headIconFile}`} alt="" loading="lazy" decoding="async" onError={e => { e.currentTarget.style.display = 'none'; }} />}</span><UiIcon kind="rarities" name={h.rarity} className="hero-rarity-icon" /></span>
+        <span className="hero-thumb-wrap"><span className="hero-thumb">{h.assets.headIconFile && <img src={`/head-icons/${h.assets.headIconFile}`} alt="" loading="lazy" decoding="async" onError={e => { e.currentTarget.style.display = 'none'; }} />}</span><UiIcon kind="rarities" name={h.rarity} className="hero-rarity-icon" />{pvpRank.has(h.name.zh)&&<b className="pvp-corner">T{pvpRank.get(h.name.zh)?.tier}</b>}</span>
         <span><strong>{h.name[language] || h.name.en || `#${h.id}`}</strong><small>{language === 'vi' ? h.name.en : h.name.vi} · #{h.id}</small></span>
       </button>)}</div></>}
     </aside>
@@ -183,7 +189,13 @@ export default function ShikigamiView({ previewTheme = false }: { previewTheme?:
         <aside className="identity-panel">
           <UiIcon kind="rarities" name={hero.rarity} className="rarity" />
           <div key={`picture-${animationKey}`} className={`character-frame hero-slide ${navDirection > 0 ? 'from-right' : navDirection < 0 ? 'from-left' : 'from-fade'}`}>{picture && <img src={picture} alt={hero.name[language]} decoding="async" fetchPriority="high" onError={e => { if (pictureFallback && e.currentTarget.dataset.fallback !== 'used') { e.currentTarget.dataset.fallback = 'used'; e.currentTarget.src = pictureFallback; return; } e.currentTarget.style.display = 'none'; e.currentTarget.parentElement?.classList.add('missing'); }} />}<div className="character-fade" /></div>
-          <div className="identity-copy"><span>Thức thần #{hero.id}</span><h1>{hero.name[language]}</h1><p>{language === 'vi' ? hero.name.en : hero.name.vi}</p></div>
+          <div className="identity-copy">
+            {metaId&&<div className="pvp-shortcuts">
+              {pvp&&<a href={'/meta#tier/'+metaId} title="Tier List" >T{pvp.tier} · {pvp.win.toFixed(2)}%</a>}
+              {pvp&&<a href={'/meta#counter/'+metaId}>{language==='vi'?'Khắc chế':language==='en'?'Counters':'克制'}</a>}
+              <a href={'/meta#pair/'+metaId}>{language==='vi'?'Phối hợp':language==='en'?'Synergy':'协作'}</a>
+            </div>}
+            <span>Thức thần #{hero.id}</span><h1>{hero.name[language]}</h1><p>{language === 'vi' ? hero.name.en : hero.name.vi}</p></div>
           <button className="switch-arrow left" onClick={() => moveHero(-1)}><ChevronLeft /></button><button className="switch-arrow right" onClick={() => moveHero(1)}><ChevronRight /></button>
         </aside>
         <section className={`info-card shikigami-extra-host ${showShikigamiExtras ? 'tray-open' : ''}`}>

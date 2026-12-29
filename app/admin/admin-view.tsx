@@ -2,6 +2,7 @@
 
 import { Check, LogIn, LogOut, RefreshCw, Search, ShieldCheck, Trash2, X } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
+import { communityId } from '@/lib/community';
 import { supabase } from '@/lib/supabase';
 
 type Kind = 'recommendation' | 'review' | 'report' | 'skill_report';
@@ -45,7 +46,7 @@ export default function AdminView() {
   useEffect(() => {
     void Promise.all([
       fetch('/data/souls.json', { cache: 'no-store' }).then(r => r.json()).then(value => setSoulNames(Object.fromEntries((value.souls || []).map((item: { id: number; name: Name3 }) => [item.id, item.name.vi || item.name.en || String(item.id)])))).catch(() => {}),
-      fetch('/data/shikigami_catalog.json', { cache: 'no-store' }).then(r => r.json()).then(value => setHeroNames(Object.fromEntries((value.heroes || []).map((item: { id: number; name: Name3 }) => [item.id, item.name.vi || item.name.en || String(item.id)])))).catch(() => {}),
+      fetch('/data/shikigami_catalog.json', { cache: 'no-store' }).then(r => r.json()).then(value => setHeroNames(Object.fromEntries((value.heroes || []).map((item: { id: number; name: Name3 }) => [communityId(item.id), item.name.vi || item.name.en || String(item.id)])))).catch(() => {}),
     ]).then(load);
     if (!supabase) return;
     const { data: listener } = supabase.auth.onAuthStateChange(() => { void load(); });

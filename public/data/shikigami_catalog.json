@@ -784,7 +784,7 @@
       }
     },
     {
-      "id": 607,
+      "id": 608,
       "name": {
         "vi": "Bách Vũ Phượng Hoàng Hỏa",
         "en": "",
@@ -794,8 +794,8 @@
       "tier": "SP",
       "sex": "f",
       "assets": {
-        "portraitFile": "607.png",
-        "headIconFile": "607a.webp"
+        "portraitFile": "608.png",
+        "headIconFile": "608a.webp"
       }
     },
     {
@@ -1924,7 +1924,7 @@
       }
     },
     {
-      "id": 608,
+      "id": 607,
       "name": {
         "vi": "Thạch Trường Cơ",
         "en": "",
@@ -1934,8 +1934,8 @@
       "tier": "SSR",
       "sex": "f",
       "assets": {
-        "portraitFile": "608.png",
-        "headIconFile": "608a.webp"
+        "portraitFile": "607.png",
+        "headIconFile": "607a.webp"
       }
     },
     {
