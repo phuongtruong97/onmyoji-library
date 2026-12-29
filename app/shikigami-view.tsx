@@ -3,6 +3,7 @@
 import { ChevronDown, ChevronLeft, ChevronRight, ChevronUp, Flame, ListFilter, Search, X } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import metaData from '@/public/meta/teams.json';
+import HeroTeamTags from './hero-team-tags';
 import DonateButton from './donate-button';
 import ShikigamiReview from './shikigami-review';
 import SoulRecommendationBuilder from './soul-recommendation-builder';
@@ -171,7 +172,7 @@ export default function ShikigamiView({ previewTheme = false }: { previewTheme?:
     <header className="topbar">
       <button className="icon-button" onClick={() => setShowLibrary(v => !v)} aria-label="Mở thư viện"><ListFilter /></button>
       <div className="brand-lockup"><span>ONMYOJI • THƯ VIỆN THỨC THẦN</span><strong>{catalog?.count || 266} thức thần</strong></div>
-      <nav className="section-nav"><a className="section-link active" href="/">Thức thần</a><a className="section-link" href="/onmyoji">Âm Dương Sư</a><a className="section-link" href="/ngu-hon">Ngự Hồn</a><a className="section-link" href="/bondling">Khế Linh</a><a className="section-link" href="/meta">Meta</a></nav>
+      <nav className="section-nav"><a className="section-link active" href="/">Thức thần</a><a className="section-link" href="/onmyoji">Âm Dương Sư</a><a className="section-link" href="/ngu-hon">Ngự Hồn</a><a className="section-link" href="/bondling">Khế Linh</a><a className="section-link" href="/doi-hinh">Đội hình</a></nav>
       <label className="searchbox"><Search size={18} /><input value={query} onChange={e => { setQuery(e.target.value); setShowLibrary(true); }} placeholder="Tìm tên Việt, Anh hoặc Trung" /></label>
       <div className="language-tabs">{languages.map(l => <button key={l.id} title={l.title} aria-label={l.title} className={language === l.id ? 'active' : ''} onClick={() => { setLanguage(l.id); setActiveToken(null); }}>{l.label}</button>)}</div><DonateButton />
     </header>
@@ -190,11 +191,7 @@ export default function ShikigamiView({ previewTheme = false }: { previewTheme?:
           <UiIcon kind="rarities" name={hero.rarity} className="rarity" />
           <div key={`picture-${animationKey}`} className={`character-frame hero-slide ${navDirection > 0 ? 'from-right' : navDirection < 0 ? 'from-left' : 'from-fade'}`}>{picture && <img src={picture} alt={hero.name[language]} decoding="async" fetchPriority="high" onError={e => { if (pictureFallback && e.currentTarget.dataset.fallback !== 'used') { e.currentTarget.dataset.fallback = 'used'; e.currentTarget.src = pictureFallback; return; } e.currentTarget.style.display = 'none'; e.currentTarget.parentElement?.classList.add('missing'); }} />}<div className="character-fade" /></div>
           <div className="identity-copy">
-            {metaId&&<div className="pvp-shortcuts">
-              {pvp&&<a href={'/meta#tier/'+metaId} title="Tier List" >T{pvp.tier} · {pvp.win.toFixed(2)}%</a>}
-              {pvp&&<a href={'/meta#counter/'+metaId}>{language==='vi'?'Khắc chế':language==='en'?'Counters':'克制'}</a>}
-              <a href={'/meta#pair/'+metaId}>{language==='vi'?'Phối hợp':language==='en'?'Synergy':'协作'}</a>
-            </div>}
+            <HeroTeamTags key={hero.id} id={hero.id} lang={language} teamId={metaId ?? undefined} rank={pvp ?? undefined}/>
             <span>Thức thần #{hero.id}</span><h1>{hero.name[language]}</h1><p>{language === 'vi' ? hero.name.en : hero.name.vi}</p></div>
           <button className="switch-arrow left" onClick={() => moveHero(-1)}><ChevronLeft /></button><button className="switch-arrow right" onClick={() => moveHero(1)}><ChevronRight /></button>
         </aside>

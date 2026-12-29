@@ -134,6 +134,10 @@ function weeklySlot(now=Date.now()){
 async function run(){
   const incoming=process.argv[2]==='--from'? JSON.parse(fs.readFileSync(process.argv[3],'utf8')):await collect();
   if(process.argv[2]==='--from' && process.argv[4]) incoming.tiers=JSON.parse(fs.readFileSync(process.argv[4],'utf8'));
+  const result=validateUpdate(incoming);
+  publish(result);
+}
+function validateUpdate(incoming){
   const result=normalize(incoming);
   if (fs.existsSync(output)) {
     const old=JSON.parse(fs.readFileSync(output,'utf8'));
@@ -141,6 +145,9 @@ async function run(){
     if(old.tiers && old.tiers.updated===result.tiers.updated)
       assert(result.tiers.rows.length>=old.tiers.rows.length,'Truncated tier list');
   }
+  return result;
+}
+function publish(result){
   fs.mkdirSync('public/meta',{recursive:true});
   const body=JSON.stringify(result).replaceAll('},{"ids"', '},\n{"ids"')+'\n';
   if (!fs.existsSync(output) || fs.readFileSync(output,'utf8').replaceAll('\r\n','\n')!==body) {
@@ -175,4 +182,4 @@ async function watch(){
   }
 }
 if(require.main===module) (process.argv.includes('--watch')?watch():run()).catch(e=>{ console.error(e); process.exitCode=1; });
-module.exports={normalize,weeklySlot,readTiers,collectTiers};
+module.exports={collect,validateUpdate,normalize,weeklySlot,readTiers,collectTiers};

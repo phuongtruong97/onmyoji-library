@@ -611,7 +611,14 @@ button { cursor:pointer; }
 }
 
 .hero-thumb-wrap .pvp-corner{position:absolute;left:-5px;bottom:-2px;z-index:3;background:#254f43;color:#ffe6a0;border:1px solid #e1bd65;font-size:10px;font-weight:800;padding:1px 4px;line-height:1.3;border-radius:5px}
-.identity-copy .pvp-shortcuts{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:10px;pointer-events:auto}
-.pvp-shortcuts a{padding:6px 10px;color:#fff2cc;background:#153b33ed;border:1px solid #cbac69;border-radius:8px;font-size:12px;line-height:1.3;font-weight:700;text-shadow:none;text-decoration:none}
-.pvp-shortcuts a:first-child:not(:only-child),.pvp-shortcuts a:hover{color:#234539;background:#f5e2a1}
-@media(max-width:500px){.pvp-shortcuts a{font-size:10px;padding:6px}}
+
+.hero-battles{position:relative;width:100%;margin:0 0 11px;pointer-events:auto;text-shadow:none}
+.hero-modes,#hero-links:not([hidden]){display:flex;gap:6px;flex-wrap:wrap}
+.hero-modes button,#hero-links a,#hero-links small{display:inline-flex;align-items:center;gap:7px;background:#113d35ef;border:1px solid #dabc77;color:#fff1c2;border-radius:8px;padding:7px 12px;font-size:13px;font-weight:750;line-height:1.3;box-shadow:0 2px 7px #001e1830;text-decoration:none}
+.hero-modes button[aria-expanded=true],.hero-modes button:hover,#hero-links a:hover,#hero-links a:focus-visible{color:#163e34;background:#fae4a4}
+.hero-modes button[aria-expanded=true] svg:last-child{transform:rotate(180deg)}
+#hero-links{position:absolute;bottom:calc(100% + 7px);left:12px;right:12px;max-height:min(150px,24dvh);overflow-y:auto;padding:2px;scrollbar-width:thin}
+#hero-links a,#hero-links small{font-size:12px;padding:7px 10px}
+@media(max-width:650px){#hero-links{max-height:107px}#hero-links a{font-size:11px;padding:6px 8px}}
+
+@media(min-width:1181px) and (min-height:800px){#hero-links{left:0;right:0}}

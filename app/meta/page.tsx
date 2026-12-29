@@ -3,10 +3,11 @@ import snapshot from '@/public/meta/teams.json';
 import MetaView from './meta-view';
 import './meta.css';
 import './analysis.css';
+import './pve.css';
 
 export const metadata = {
-  title: 'Meta đấu kỹ • Thức Thần Lục',
-  description: 'Tra cứu đội hình đấu kỹ Onmyoji theo thức thần, tỷ lệ thắng, số trận và thời gian đấu.',
+  title: 'Đội hình PvP và PvE • Thức Thần Lục',
+  description: 'Tra cứu đội hình PvP, PvE theo phó bản, ngự hồn, tốc độ và cách phối hợp thức thần Onmyoji.',
 };
 
 export default function Page() {

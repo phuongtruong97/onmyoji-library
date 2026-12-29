@@ -4,10 +4,13 @@ import { ArrowDown, ArrowUp, ArrowUpDown, ChevronLeft, ChevronRight, CircleMinus
 import { useEffect, useRef, useState } from 'react';
 import { MetaAnalysis, words, type Mode, type Snapshot } from './meta-analysis';
 import { Trophy, Shield, Users } from 'lucide-react';
+import PveView from './pve-view';
+import teams from '@/public/pve/teams.json';
+import OniMask from '../oni-mask';
 import DonateButton from '../donate-button';
 
 type Lang = 'vi'|'en'|'zh';
-type Hero = {id:number;name:Record<Lang,string>;rarity:string;assets:{headIconFile:string;portraitFile:string}};
+export type Hero = {id:number;name:Record<Lang,string>;rarity:string;assets:{headIconFile:string;portraitFile:string}};
 type Score = 'win'|'pick'|'battles'|'seconds';
 type Filter = {id:number;omit:boolean};
 const labels = {
@@ -19,6 +22,7 @@ const normalize = (s:string) => s.toLowerCase().normalize('NFD').replace(/[\u030
 const perPage = 12;
 
 export default function MetaView({initial,heroes}:{initial:Snapshot;heroes:Hero[]}) {
+  const [pve,setPve]=useState('');
   const [mode,setMode]=useState<Mode>('team');
   const [selected,select]=useState(initial.tiers.rows[0].id);
   const [single,choose]=useState(0);
@@ -27,11 +31,21 @@ export default function MetaView({initial,heroes}:{initial:Snapshot;heroes:Hero[
   useEffect(()=>{
     function fromLink(){
       const [key,hero]=location.hash.slice(1).split('/');
+      setPve(key==='pve'?location.hash:'');
+      show(false);
+      search('');
+      if(key==='pve')return;
       const id=Number(hero);
+      choose(0);
       if(key==='tier'||key==='counter'||key==='pair'){
         setMode(key);
         if(initial.names[id]){select(id);if(key==='tier')choose(id);}
-      }else setMode('team');
+      }else {
+        setMode('team');
+        if(key==='team' && initial.names[id]) {
+          filter([{id,omit:false}]);go(1);minimum('100');
+        } else if (!key || key==='pvp') reset();
+      }
     }
     fromLink();
     window.addEventListener('hashchange',fromLink);
@@ -116,18 +130,19 @@ export default function MetaView({initial,heroes}:{initial:Snapshot;heroes:Hero[
     <div className="scene" aria-hidden="true"/>
     <header className="topbar">
       <button className="icon-button" aria-label={t[2]} onClick={focus}><ListFilter/></button>
-      <div className="brand-lockup"><span>ONMYOJI • META</span><strong>{initial.teams.length} {t[1]}</strong></div>
+      <div className="brand-lockup"><span>ONMYOJI • ĐỘI HÌNH</span><strong>{pve?teams.length:initial.teams.length} {t[1]}</strong></div>
       <nav className="section-nav">
         <a className="section-link" href="/">Thức thần</a><a className="section-link" href="/onmyoji">Âm Dương Sư</a>
         <a className="section-link" href="/ngu-hon">Ngự Hồn</a><a className="section-link" href="/bondling">Khế Linh</a>
-        <a className="section-link active" aria-current="page" href="/meta">Meta</a>
+        <a className="section-link active" aria-current="page" href="/doi-hinh">Đội hình</a>
       </nav>
       <div className="searchbox meta-search" onBlur={e=>{if(!e.currentTarget.contains(e.relatedTarget))show(false)}}
         onKeyDown={e=>{if(e.key==='Escape'){show(false);input.current?.blur()}}}>
         <Search size={18}/><input ref={input} placeholder={t[2]} aria-label={t[2]} value={query} autoComplete="off"
           onFocus={()=>show(true)} onClick={()=>show(true)} onChange={e=>{search(e.target.value);show(true)}}
-          onKeyDown={e=>{if(e.key==='Enter'&&options[0])add(options[0].id,e.shiftKey)}}/>
-        {open&&<div className={'meta-options'+(mode==='team'?'':' mt-search')} onMouseDown={e=>e.preventDefault()}>
+          onKeyDown={e=>{if(!pve&&e.key==='Enter'&&options[0])add(options[0].id,e.shiftKey)}}/>
+        {pve&&query&&<button aria-label={t[9]} onClick={()=>search('')}><X size={16}/></button>}
+        {!pve&&open&&<div className={'meta-options'+(mode==='team'?'':' mt-search')} onMouseDown={e=>e.preventDefault()}>
           <div><strong>{t[2]}</strong>{mode==='team'&&<><span>{t[7]}</span><span>{t[8]}</span></>}</div>
           {!options.length&&<p>{t[17]}</p>}
           {options.map(h=><div key={h.id}>
@@ -143,11 +158,16 @@ export default function MetaView({initial,heroes}:{initial:Snapshot;heroes:Hero[
       <DonateButton/>
     </header>
     <section className="meta-board">
+      <nav className="battle-types" aria-label={words[lang].team}>
+        <a href="#pvp" aria-current={!pve?'page':undefined} onClick={e=>{if(!pve)e.preventDefault()}}><Swords size={19}/>PvP</a>
+        <a href="#pve" aria-current={pve?'page':undefined} onClick={e=>{if(pve)e.preventDefault()}}><OniMask size={20}/>PvE</a>
+      </nav>
+      {pve?<PveView heroes={heroes} hash={pve} lang={lang} query={query} clear={()=>search('')}/>:<>
       <div className="meta-heading">
         <div><HeaderIcon size={28} aria-hidden="true"/><h1>{mode==='team'?t[0]:words[lang][mode]}</h1><span>{t[18]}</span></div>
         <div className="meta-source"><span>{t[19]} {date} · {t[10]}</span><a href={useTier?'https://yysrank.win/shishen':'https://yysrank.win/query/team'} target="_blank" rel="noreferrer">YYSRank <ExternalLink size={13}/></a></div>
       </div>
-      <nav className="mt-tabs" aria-label="Meta">
+      <nav className="mt-tabs" aria-label="PvP">
         {(['team','tier','counter','pair'] as const).map(key=>{
           const Icon=modeIcons[key];
           return <button key={key} aria-pressed={mode===key} onClick={()=>switchTo(key)}><Icon size={17}/>{words[lang][key]}</button>
@@ -191,6 +211,7 @@ export default function MetaView({initial,heroes}:{initial:Snapshot;heroes:Hero[
           <span key={n}>{i>0&&n-a[i-1]>1?' … ':''}<button aria-current={page===n?'page':undefined} onClick={()=>changePage(n)}>{n}</button></span>)}
         <button disabled={page===pages} aria-label="→" onClick={()=>changePage(page+1)}><ChevronRight size={17}/></button></div>
       </footer>
+      </>}
       </>}
     </section>
     <dialog ref={dialog} className="meta-guest" onClick={e=>{if(e.target===e.currentTarget)dialog.current?.close()}}>
