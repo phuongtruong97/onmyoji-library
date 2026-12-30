@@ -82,12 +82,13 @@ export default function ShikigamiView({ previewTheme = false }: { previewTheme?:
   useEffect(() => {
     fetch('/data/shikigami_catalog.json', { cache: 'no-store' })
       .then(r => r.json())
-      .then(c => {
-        setCatalog(c);
+      .then((c: Catalog) => {
+        // The 400-series IDs are reserved for N units, outside the release sequence.
+        const heroes = [...c.heroes].sort((a,b) => Number(a.rarity === 'N') - Number(b.rarity === 'N') || b.id - a.id);
+        setCatalog({...c, heroes});
         const requestedId = Number(new URLSearchParams(location.search).get('hero'));
         const requestedHero = c.heroes.find((h: CatalogHero) => h.id === requestedId);
-        const newestHero = c.heroes.reduce((latest: CatalogHero | null, item: CatalogHero) => !latest || item.id > latest.id ? item : latest, null);
-        setSelectedId(requestedHero?.id ?? newestHero?.id ?? null);
+        setSelectedId(requestedHero?.id ?? heroes[0]?.id ?? null);
       })
       .catch(() => setLoading(false));
     fetch('/data/glossary.json', { cache: 'no-store' }).then(r => r.json()).then(setGlossary).catch(() => {});
@@ -180,7 +181,7 @@ export default function ShikigamiView({ previewTheme = false }: { previewTheme?:
       <div className="library-heading"><div><b>Danh sách thức thần</b><small>{filtered.length} kết quả</small></div><button onClick={() => setShowLibrary(false)}><X /></button></div>
       {showLibrary && <><div className="rarity-filter">{rarities.map(r => <button key={r} className={rarity === r ? 'active' : ''} onClick={() => setRarity(r)} aria-label={r} title={r}>{r === 'Tất cả' ? r : <UiIcon kind="rarities" name={r} className="rarity-filter-icon" />}</button>)}</div>
       <div className="hero-list">{filtered.map(h => <button key={h.id} className={h.id === selectedId ? 'selected' : ''} onClick={() => { setNavDirection(0); setSelectedId(h.id); setShowLibrary(false); }}>
-        <span className="hero-thumb-wrap"><span className="hero-thumb">{h.assets.headIconFile && <img src={`/head-icons/${h.assets.headIconFile}`} alt="" loading="lazy" decoding="async" onError={e => { e.currentTarget.style.display = 'none'; }} />}</span><UiIcon kind="rarities" name={h.rarity} className="hero-rarity-icon" />{pvpRank.has(h.name.zh)&&<b className="pvp-corner">T{pvpRank.get(h.name.zh)?.tier}</b>}</span>
+        <span className="hero-thumb-wrap"><span className="hero-thumb">{!h.assets.headIconFile && h.assets.portraitFile && h.id===613 && <img src={`/portraits/${h.assets.portraitFile}`} alt="" loading="lazy" />}{h.assets.headIconFile && <img src={`/head-icons/${h.assets.headIconFile}`} alt="" loading="lazy" decoding="async" onError={e => { e.currentTarget.style.display = 'none'; }} />}</span><UiIcon kind="rarities" name={h.rarity} className="hero-rarity-icon" />{pvpRank.has(h.name.zh)&&<b className="pvp-corner">T{pvpRank.get(h.name.zh)?.tier}</b>}</span>
         <span><strong>{h.name[language] || h.name.en || `#${h.id}`}</strong><small>{language === 'vi' ? h.name.en : h.name.vi} · #{h.id}</small></span>
       </button>)}</div></>}
     </aside>
@@ -193,7 +194,7 @@ export default function ShikigamiView({ previewTheme = false }: { previewTheme?:
           <div className="identity-copy">
             <HeroTeamTags key={hero.id} id={hero.id} lang={language} teamId={metaId ?? undefined} rank={pvp ?? undefined}/>
             <span>Thức thần #{hero.id}</span><h1>{hero.name[language]}</h1><p>{language === 'vi' ? hero.name.en : hero.name.vi}</p></div>
-          <button className="switch-arrow left" onClick={() => moveHero(-1)}><ChevronLeft /></button><button className="switch-arrow right" onClick={() => moveHero(1)}><ChevronRight /></button>
+          <button aria-label="Thức thần trước" className="switch-arrow left" onClick={() => moveHero(-1)}><ChevronLeft /></button><button aria-label="Thức thần tiếp theo" className="switch-arrow right" onClick={() => moveHero(1)}><ChevronRight /></button>
         </aside>
         <section className={`info-card shikigami-extra-host ${showShikigamiExtras ? 'tray-open' : ''}`}>
           <div className="card-heading"><div><span>THÔNG TIN THỨC THẦN</span><h2>Lv. <strong>{hero.level}</strong>/{hero.maxLevel}</h2></div><span className="status-chip">{hero.statState === 'EVOLVED' ? 'Evolved Lv.40' : hero.statState === 'SP_NO_EVO' ? 'SP · Lv.40' : 'Lv.40'}</span></div>

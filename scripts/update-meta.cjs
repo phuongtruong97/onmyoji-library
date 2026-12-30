@@ -34,19 +34,41 @@ async function collect() {
   const browser = await chromium.launch({headless:true,channel:process.env.META_BROWSER||undefined});
   try {
     const page = await browser.newPage({locale:'zh-CN', viewport:{width:1440,height:960}});
+    let result;
+    try {
+      result=await collectTeams(page,true);
+    } catch(error) {
+      if(/net::ERR_|browser has been closed/.test(error.message))throw error;
+      console.warn(error.message,'Đang tải lại từ trang đầu với số đội mặc định…');
+      try {
+        result=await collectTeams(page,false);
+      } catch(retry) {
+        throw Error('Lượt đầu: '+error.message.slice(0,300)+'\nLượt thử lại: '+retry.message.slice(0,400));
+      }
+    }
+    return {...result,tiers:await collectTiers(page)};
+  } finally { await browser.close(); }
+}
+
+async function openRanking(page,large){
     await page.goto(source,{waitUntil:'domcontentloaded',timeout:60000});
     const selector = 'table tbody tr a[href*="/shishen/"]';
     await page.locator(selector).first().waitFor({timeout:60000});
     const size = page.getByText('20条/页',{exact:true});
-    if (await size.count() && Number((await page.locator('body').innerText()).match(/共\s*(\d+)\s*个阵容/)?.[1])>=50) {
+    if (large && await size.count() && Number((await page.locator('body').innerText()).match(/共\s*(\d+)\s*个阵容/)?.[1])>=50) {
       await size.first().click();
       await page.getByRole('option',{name:'50条/页',exact:true}).first().click();
-      await page.waitForFunction(s=>document.querySelectorAll(s).length>=250,selector,{timeout:15000});
+      await page.waitForFunction(s=>document.querySelectorAll(s).length>=250,selector,{timeout:90000});
     }
+}
+
+async function collectTeams(page,large){
+    await openRanking(page,large);
     const rows = [];
-    let updated, reported;
-    for (let i=0;i<100;i++) {
-      const data = await page.evaluate(()=>{
+    const seen=new Set();
+    const teamKey=row=>row.h.map(([id])=>id).sort().join();
+    let updated, reported, pageSize;
+      const readPage = () => page.evaluate(()=>{
         const info = document.body.innerText.match(/共\s*(\d+)\s*个阵容[\s\S]*?(\d{4}-\d\d-\d\d \d\d:\d\d:\d\d)/);
         return {
           updated:info?.[2], reported:Number(info?.[1]),
@@ -56,23 +78,69 @@ async function collect() {
           }))
         };
       });
-      if (!i) ({updated,reported}=data);
-      assert(data.rows.length && updated && data.updated===updated && data.reported===reported,'Source changed while reading');
+
+    const next=page.getByRole('button',{name:'下一页',exact:true}).first();
+    const jump=page.getByRole('spinbutton',{name:'页',exact:true}).first();
+    for(let i=0;i<100;i++){
+      const expected=rows.length+1;
+      let data,observed,reason;
+      for(let attempt=0;attempt<3 && !data;attempt++){
+        if(attempt){
+          console.warn('PvP · Thử lại trang '+(i+1)+' · cần hạng '+expected+', thấy '+observed);
+          await page.waitForTimeout(3000*attempt);
+          if(i && await jump.isVisible()){
+            // Cancel outstanding responses before jumping back to the failed page.
+            await openRanking(page,large);
+            const first=await readPage();
+            assert(first.updated===updated && first.reported===reported &&
+              first.rows.length===pageSize && teamKey(first.rows[0])===teamKey(rows[0]),
+              'Bảng YYSRank đã thay đổi khi tải lại');
+            await jump.fill(String(i+1));
+            await jump.press('Enter');
+          }else if(i && +(await readPage()).rows[0]?.c[0]===expected-pageSize && await next.isEnabled()){
+            await next.click({timeout:10000});
+          }
+        }
+        // A page can briefly show new ranks with the preceding page's portraits.
+        // Accept only a stable, contiguous snapshot, then consume that exact copy.
+        let signature;
+        for(let poll=0;poll<90;poll++){
+          await page.waitForTimeout(poll<5?400:1000);
+          const snapshot=await readPage();
+          const batch=snapshot.rows;
+          observed=batch.length?batch[0].c[0]+'–'+batch.at(-1).c[0]:'bảng trống';
+          const invalid=batch.find(({c,h},j)=>+c[0]!==expected+j || h.length!==5 ||
+            h.some(([id,name])=>!id || !name) || !c[2]?.endsWith('%'));
+          const stale=batch.find(row=>seen.has(teamKey(row)));
+          reason=!snapshot.updated || !(snapshot.reported>0)?'thiếu mốc cập nhật':
+            !batch.length?'bảng trống':invalid?'dòng chưa đủ dữ liệu ở hạng '+invalid.c[0]:
+            stale?'đội cũ vẫn hiện ở hạng '+stale.c[0]:
+            i && parseFloat(batch[0].c[2])>parseFloat(rows.at(-1).c[2])?'tỷ lệ thắng chưa đổi đúng thứ tự':
+            i && batch.length!==pageSize && !await next.isDisabled()?'thiếu hàng':'';
+          if(poll===15 || poll===45)console.log('PvP · Chờ trang '+(i+1)+' · '+(reason||'đang đồng bộ'));
+          const key=reason?null:JSON.stringify(snapshot);
+          if(key && signature===key){ data=snapshot;break; }
+          signature=key;
+        }
+      }
+      if(!data)throw Error('YYSRank · trang '+(i+1)+' cần hạng '+expected+', thấy '+observed+
+        ' · '+reason+'. Đã đọc '+rows.length+' đội. Không ghi bảng thiếu.');
+      if(!i)({updated,reported}=data);
+      assert(data.updated===updated && data.reported===reported,'YYSRank đổi dữ liệu giữa lượt đọc ở trang '+(i+1));
+      if(!i)pageSize=data.rows.length;
+      for(const row of data.rows)seen.add(teamKey(row));
       rows.push(...data.rows);
-      const next = page.getByRole('button',{name:'下一页',exact:true}).first();
+      console.log('PvP · Trang '+(i+1)+' · Đã đọc '+rows.length+' đội (ước tính '+reported+')');
       await next.waitFor();
-      if (await next.isDisabled()) return {rows,updated,reported,tiers:await collectTiers(page)};
-      const previous = await page.locator(selector).evaluateAll(as=>as.slice(0,5).map(a=>a.href).join());
-      await page.waitForTimeout(1100);
-      await next.click();
-      await page.waitForFunction(({selector,previous})=>{
-        const links = [...document.querySelectorAll(selector)];
-        return links.length>=5 && links.slice(0,5).map(a=>a.href).join()!==previous;
-      },{selector,previous},{timeout:45000});
-      await page.waitForTimeout(600);
+      if(await next.isDisabled()){
+        assert(Math.abs(reported-rows.length)<=Math.min(50,Math.ceil(reported*0.05)),
+          'YYSRank kết thúc sớm ở trang '+(i+1)+' · '+rows.length+'/'+reported+' đội');
+        return {rows,updated,reported};
+      }
+      await page.waitForTimeout(1300);
+      await next.click({timeout:10000});
     }
     throw Error('Unexpected page count');
-  } finally { await browser.close(); }
 }
 
 function normalizeTiers(data,names) {

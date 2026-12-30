@@ -21,6 +21,7 @@
 .pv-nav>div{display:flex;flex-wrap:wrap;gap:5px 6px;padding:11px 22px;align-items:center}
 .pv-nav>div+div{border-top:1px solid #b4bd9980;background:#d9e7cc90}
 .pv-nav>div:nth-child(3){background:#f2f0d7}
+.pv-nav>div>a{flex:1 0 auto;max-width:100%;display:flex;align-items:center;justify-content:center;text-align:center;text-wrap:balance}
 .pv-nav strong{font-size:13px;padding-right:6px}
 .pv-nav a,.pv-related a{padding:6px 12px;border:1px solid #a9b99599;border-radius:8px;font-weight:700;background:#fffef3a3;line-height:1.4}
 .pv-nav>div+div a{font-size:13px;border-color:transparent;background:none}
@@ -126,4 +127,13 @@
  .pv-popover.recommend-soul-tooltip{width:min(355px,calc(100vw - 20px))}
  .pv-popover.recommend-soul-tooltip section p{font-size:14px}
  .pv-popover.recommend-soul-tooltip header strong{font-size:16px}
+}
+
+@media(max-width:700px){
+ .pv-nav>div{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));align-items:stretch}
+ .pv-nav>div>a{grid-column:span 3;min-width:0;min-height:36px;padding:6px 4px}
+ .pv-nav>div+div a{padding:6px 4px}
+ .pv-nav>div:first-child>a:nth-child(n+5):nth-child(-n+7){grid-column:span 2}
+ .pv-nav>div+div>a:last-child:nth-child(odd of a),.pv-nav>div>strong{grid-column:1/-1}
+ .pv-nav>div>strong{text-align:center}
 }

@@ -90,7 +90,10 @@ function references(heroes:Hero[],lang:Lang){
     const file=h.assets.headIconFile;
     const avatar=file?<img alt="" src={'/head-icons/'+file}/>:h.id===613?<img alt="" src={'/portraits/'+h.assets.portraitFile}/>:<Daruma id={h.id}/>;
     entries.set(url,{label:labels[0],name:h.name[lang]||h.name.vi,avatar});
-    if(h.name.vi)links.set(h.name.vi,url);
+    if(h.name.vi){
+      links.set(h.name.vi,url);
+      if(soulData.souls.some(s=>s.name.vi===h.name.vi))links.set('Thức thần '+h.name.vi,url);
+    }
   }
   for(const h of masters.characters){
     const url='/onmyoji?id='+h.id;

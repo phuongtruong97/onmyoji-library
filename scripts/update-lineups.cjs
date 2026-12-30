@@ -3,7 +3,6 @@ const fs=require('node:fs');
 const path=require('node:path');
 const assert=require('node:assert/strict');
 const pvp=require('./update-meta.cjs');
-const pve=require('./lineups/guide.cjs');
 
 const home='work/lineups';
 const filePvP='public/meta/teams.json';
@@ -74,7 +73,7 @@ async function duels(batch,log,review){
   saveJson(batch,filePvP,result,JSON.stringify(result).replaceAll('},{"ids"', '},\n{"ids"')+'\n');
 }
 async function guides(batch,log,review){
-  const result=await pve.load();
+  const result=await require('./lineups/guide.cjs').load();
   review.push(...result.review);
   if(result.error)throw Error(result.error);
   const old=read(filePvE);
@@ -95,7 +94,7 @@ const handlers={pvp:duels,pve:guides};
 const marker=name=>home+'/last-'+name+'.txt';
 function due(now=Date.now()){
   const slot=pvp.weeklySlot(now);
-  return Object.keys(handlers).filter(name=>!fs.existsSync(marker(name))||!(Number(fs.readFileSync(marker(name),'utf8'))>=slot));
+  return ['pvp'].filter(name=>!fs.existsSync(marker(name))||!(Number(fs.readFileSync(marker(name),'utf8'))>=slot));
 }
 function lock(){
   mkdir(home);
@@ -153,7 +152,7 @@ async function run(modes,check=false){
   }finally{release()}
 }
 async function watch(){
-  console.log('12h00 thứ Tư (Việt Nam). Giữ cửa sổ mở. Ctrl+C để dừng.');
+  console.log('Chỉ cập nhật PvP lúc 12h00 thứ Tư (Việt Nam). Giữ cửa sổ mở. Ctrl+C để dừng.');
   console.log('Nếu đã bỏ lỡ, công cụ kiểm tra bù ngay. Nguồn lỗi sẽ được thử lại sau 30 phút.');
   let retry=0;
   for(;;){
@@ -173,8 +172,12 @@ async function main(){
   process.chdir(path.resolve(__dirname,'..'));
   const mode=process.argv[2];
   if(mode==='--watch')return watch();
-  assert(['--pvp','--pve','--all','--check'].includes(mode),'Dùng --all, --pvp, --pve, --watch hoặc --check');
-  const modes=mode==='--all'||mode==='--check'?Object.keys(handlers):[mode.slice(2)];
+  if(mode==='--check-pvp'){
+    if((await run(['pvp'],true)).length)process.exitCode=1;
+    return;
+  }
+  assert(['--pvp','--pve','--check'].includes(mode),'Dùng --pvp, --pve, --watch hoặc --check');
+  const modes=mode==='--check'?Object.keys(handlers):[mode.slice(2)];
   if((await run(modes,mode==='--check')).length)process.exitCode=1;
 }
 if(require.main===module)main().catch(e=>{console.error(e.message);process.exitCode=1});
