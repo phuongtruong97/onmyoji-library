@@ -673,6 +673,42 @@ button { cursor:pointer; }
     font-size:11px;
   }
 }
+@media(min-width:1181px){
+  .shiki-shell .skills-dock{
+    grid-auto-flow:column;
+    grid-template-columns:none;
+    grid-auto-columns:minmax(0,1fr);
+    padding-block:clamp(10px,1.7dvh,18px);
+  }
+  .shiki-shell .skills-dock button{
+    container-type:inline-size;
+    padding-block:clamp(6px,1.2dvh,13px);
+  }
+  /* Size the portrait and both badges from the same radius, even in a four-slot row. */
+  .shiki-shell .skills-dock button>*{--radius:min(48cqi,clamp(34px,6dvh,62px))}
+  .shiki-shell .skills-dock .skill-glyph{
+    width:calc(2 * var(--radius));
+    height:calc(2 * var(--radius));
+  }
+  .shiki-shell .skills-dock :is(b,.variant-count){
+    top:calc(clamp(6px,1.2dvh,13px) + .25 * var(--radius));
+    left:calc(50% + .72 * var(--radius));
+    right:auto;
+    transform:translate(-50%,-50%);
+    box-shadow:0 1px 4px #30241040;
+  }
+  .shiki-shell .skills-dock .variant-count{left:calc(50% - .72 * var(--radius))}
+  .shiki-shell .skills-dock small{font-size:clamp(12px,.8vw,15px);margin-top:9px}
+  .shiki-shell .skill-scroll .skill-heading .large-glyph{
+    width:clamp(80px,15cqi,116px);
+    height:clamp(80px,15cqi,116px);
+  }
+}
+@media(min-width:1181px) and (max-height:760px){
+  .shiki-shell .skills-dock{padding-block:8px}
+  .shiki-shell .skills-dock button>*{--radius:min(48cqi,5.5dvh)}
+  .shiki-shell .info-card .card-heading{padding-block:6px}
+}
 .shiki-shell .skill-scroll.shikigami-extra-host{container-type:inline-size}
 @container (max-width:540px){
   .skill-scroll .skill-description-report-button{top:10px;right:11px;padding:5px 9px}

@@ -1,5 +1,194 @@
 {
-  "content": {},
+  "content": {
+    "s11": {
+      "description": [
+        "Giảm 2 quỷ hỏa cho mỗi kỹ năng. Một bộ Hỏa Linh thường đủ để bỏ vị trí cấp lửa. Đi đơn tốn 12 thể lực, tổ đội tốn 8.",
+        "Lượt 1 · Thanh Cơ (145 tốc), Lạc Tân Phụ (132) và Thủ Vô (150). Không có cơ chế đặc biệt.",
+        "Lượt 2 · Tuyết Nữ (150), Hắc Seimei (155) và Đại Thiên Cẩu (158). Hắc Seimei mở màn bằng Linh Ngôn · Ám Tinh, tăng 20% công cho cả hai bên và đưa phòng thủ về 0. Cuối mỗi lượt, Hắc Seimei hồi 25% máu tối đa. Cần trên 158 tốc để đi trước cả ba.",
+        "Lượt 3 · Hai Quỷ Thiết (156) và Vu Nữ Đại Xà (134). Khi hạ mục tiêu, Đại Xà hồi lửa và nhận thêm lượt chắc chắn chí mạng. Lúc thấp máu, rắn dùng Cuồng Loạn đánh ngẫu nhiên 8 lần hoặc Gào Thét gây sát thương diện rộng kèm choáng."
+      ],
+      "chapter": "Rắn 11"
+    },
+    "s12": {
+      "chapter": "Rắn 12"
+    },
+    "s13": {
+      "chapter": "Rắn 13"
+    },
+    "bond": {
+      "chapter": "Điều Tra"
+    },
+    "secret": {
+      "group": "Phụ Bản Bí Mật",
+      "chapter": "Dùng chung cho các PBBM cũ",
+      "vi": "PBBM cũ"
+    },
+    "snow0": {
+      "group": "Phụ Bản Bí Mật"
+    },
+    "snow1": {
+      "group": "Phụ Bản Bí Mật"
+    },
+    "snow2": {
+      "group": "Phụ Bản Bí Mật"
+    },
+    "snow3": {
+      "group": "Phụ Bản Bí Mật"
+    },
+    "snow4": {
+      "group": "Phụ Bản Bí Mật"
+    },
+    "snow5": {
+      "group": "Phụ Bản Bí Mật"
+    },
+    "snow6": {
+      "group": "Phụ Bản Bí Mật"
+    },
+    "snow7": {
+      "group": "Phụ Bản Bí Mật"
+    },
+    "snow8": {
+      "group": "Phụ Bản Bí Mật"
+    },
+    "ghost0": {
+      "group": "Phụ Bản Bí Mật"
+    },
+    "ghost1": {
+      "group": "Phụ Bản Bí Mật"
+    },
+    "ghost2": {
+      "group": "Phụ Bản Bí Mật"
+    },
+    "ghost3": {
+      "group": "Phụ Bản Bí Mật"
+    },
+    "ghost4": {
+      "group": "Phụ Bản Bí Mật"
+    },
+    "ghost5": {
+      "group": "Phụ Bản Bí Mật"
+    },
+    "ghost6": {
+      "group": "Phụ Bản Bí Mật"
+    },
+    "race0": {
+      "group": "Phụ Bản Bí Mật",
+      "chapter": "Đua Tốc",
+      "vi": "Đua Tốc · Hoang Xuyên"
+    },
+    "race1": {
+      "group": "Phụ Bản Bí Mật",
+      "chapter": "Đua Tốc",
+      "vi": "Đua Tốc · Cô Hoạch Điểu"
+    },
+    "race2": {
+      "group": "Phụ Bản Bí Mật",
+      "chapter": "Đua Tốc",
+      "vi": "Đua Tốc · Sơn Thố"
+    },
+    "race3": {
+      "group": "Phụ Bản Bí Mật",
+      "chapter": "Đua Tốc",
+      "vi": "Đua Tốc · Tiểu Lộc Nam"
+    },
+    "race4": {
+      "group": "Phụ Bản Bí Mật",
+      "chapter": "Đua Tốc",
+      "vi": "Đua Tốc · Thanh Hành Đăng"
+    },
+    "race5": {
+      "group": "Phụ Bản Bí Mật",
+      "chapter": "Đua Tốc",
+      "vi": "Đua Tốc · Hồng Diệp"
+    },
+    "race6": {
+      "group": "Phụ Bản Bí Mật",
+      "chapter": "Đua Tốc",
+      "vi": "Đua Tốc · Vũ Nữ"
+    },
+    "race7": {
+      "group": "Phụ Bản Bí Mật",
+      "chapter": "Đua Tốc",
+      "vi": "Đua Tốc · Liêm Dứu"
+    },
+    "race8": {
+      "group": "Phụ Bản Bí Mật",
+      "chapter": "Đua Tốc",
+      "vi": "Đua Tốc · Yêu Đao Cơ"
+    },
+    "race9": {
+      "group": "Phụ Bản Bí Mật",
+      "chapter": "Đua Tốc",
+      "vi": "Đua Tốc · Hà Đồng"
+    },
+    "race10": {
+      "group": "Phụ Bản Bí Mật",
+      "chapter": "Đua Tốc",
+      "vi": "Đua Tốc · Tự động dùng chung"
+    },
+    "guild0": {
+      "group": "Hoạt Động Hội",
+      "description": [
+        "Hiệp Gian Ám Vực · Độ khó 2x HP [Cực khó] ",
+        "Bảng xếp hạng phần thưởng và sát thương (Dữ liệu từ Bilibili @徐小侠丶)",
+        "Thời gian nhận phần thưởng ngẫu nhiên: Nhận ngẫu nhiên các phần thưởng như Mảnh Daruma/Thẻ Kết Giới/Bùa Xanh. Càng chơi nhiều lần, bạn càng có nhiều cơ hội nhận được Bùa Xanh/Mảnh Daruma Đen. Việc nhận được hay không hoàn toàn phụ thuộc vào may mắn!",
+        "Ví dụ: Cấp độ Tinh Anh 2 đánh trúng 6 lần + Cấp độ Thiếu tướng 3 đánh trúng 4 lần + Cấp độ Trùm 2 đánh trúng 2 lần = 2 lần × 6 + 2 lần × 4 + 2 lần × 2 = 24 lần nhận thưởng ngẫu nhiên",
+        "[Tinh Anh] Tối đa 6 lần đánh trúng",
+        "Cấp độ phần thưởng Cấp độ Sát thương tương ứng Vàng 4-6 Sao Ngẫu nhiên ngự hồn Số lần nhận thưởng ngẫu nhiên",
+        "Bậc 1: 1~874w 2.000 2 1",
+        "Bậc 2: 874w~3496w 4.000 4 2",
+        "Bậc 3: 3496w~6116w 6.000 6 2",
+        "Bậc 4: 6116w~12232w 8.000 8 2",
+        "Bậc 5: > 12232w 10.000 10 3",
+        "[Phó tướng] Có thể chiến đấu tối đa 4",
+        "Cấp độ phần thưởng Cấp độ Sát thương tương ứng Vàng 4-6 Sao Ngẫu nhiên ngự hồn Số lần nhận thưởng ngẫu nhiên",
+        "Bậc 1: 1~338w 2.000 2 1",
+        "Bậc 2: 338w~1682w 3.000 2 1",
+        "Bậc 3: 1682w~6722w 6,000 4 2",
+        "Bậc 4 67.22w~100.82w 9,000 6 2",
+        "Bậc 5 100.82w~218.42w 12,000 8 3",
+        "Bậc 6 > 218.42w 15,000 10 3",
+        "[Boss] Tối đa 2",
+        "Cấp độ phần thưởng Cấp độ Sát thương tương ứng Vàng 4-6 Sao Ngẫu nhiên ngự hồn Số lần nhận thưởng ngẫu nhiên",
+        "Bậc 1 1~5.80w 2,000 2 2",
+        "Bậc 2 5.80w~29.22w 5,000 2 2",
+        "Bậc 3 29.22w~87.62w 10,000 4 2",
+        "Bậc 4 87.62w~146.02w 15,000 6 3",
+        "Bậc 5 14602w~35042w 20,000 8 3",
+        "Bậc 6 > 35042w 25,000 10 3",
+        "Lưu ý: Bảng này chỉ áp dụng cho Độ khó Cực cao với 2x HP."
+      ]
+    },
+    "guild1": {
+      "group": "Hoạt Động Hội"
+    },
+    "guild2": {
+      "group": "Hoạt Động Hội",
+      "chapter": "Boss Hội",
+      "vi": "Boss Hội",
+      "description": [
+        "Cùng thành viên Liêu tập kết khiêu chiến Boss Hội. Chọn phương án theo thức thần và ngự đang có."
+      ]
+    },
+    "yor0": {
+      "chapter": "Minamoto no Yorimitsu"
+    },
+    "yor1": {
+      "chapter": "Minamoto no Yorimitsu"
+    },
+    "yor2": {
+      "chapter": "Minamoto no Yorimitsu"
+    },
+    "fuji0": {
+      "chapter": "Fujiwara no Michinaga"
+    },
+    "fuji1": {
+      "chapter": "Fujiwara no Michinaga"
+    },
+    "fuji2": {
+      "chapter": "Fujiwara no Michinaga"
+    }
+  },
   "teams": {
     "race1-23d475872b61": {
       "speed": [
@@ -22,6 +211,236 @@
         "Lưu ý về mã đội",
         "Mã trong hướng dẫn dành cho biến thể 18 giây ở tầng 1–8. Tầng 9–10 dùng đội khác."
       ]
+    },
+    "s11-1": {
+      "lineup": {
+        "master": 1,
+        "bond": 7005,
+        "instructions": [],
+        "members": [
+          {
+            "id": 591,
+            "souls": [
+              32,
+              49
+            ],
+            "stats": "Đủ chí mạng, Tốc > 158",
+            "goal": "Sát thương",
+            "alias": ""
+          },
+          {
+            "id": 579,
+            "souls": [
+              32,
+              36
+            ],
+            "stats": "Đủ chí mạng",
+            "goal": "Sát thương",
+            "alias": ""
+          },
+          {
+            "id": 602,
+            "souls": [
+              15
+            ],
+            "stats": "",
+            "goal": "",
+            "alias": ""
+          },
+          {
+            "id": 412,
+            "souls": [],
+            "stats": "",
+            "goal": "",
+            "alias": ""
+          },
+          {
+            "id": 412,
+            "souls": [],
+            "stats": "",
+            "goal": "",
+            "alias": ""
+          }
+        ]
+      },
+      "note": [
+        "Cách vượt ải",
+        "Cả ba lượt quái đều dùng kỹ năng 3 của Tuyết Ngự Tiền để dọn sân. Nội tại Dao Âm Khẩn Na La tăng sát thương. Đủ chỉ số thì hoàn thành trong 11 giây. Nếu cần vật triệu hồi của Tuyết Ngự Tiền kết liễu, thời gian tăng lên 13 giây.",
+        "Để chỉ một chủ lực ra tay, cần cả Tuyết Ngự Tiền và Dao Âm Khẩn Na La. Tuyết Ngự Tiền phải có công cao nhất đội để nhận tăng công từ Huyền Tượng. Âm Dương Sư mang Khế Linh tối đa có 8.824 công.",
+        "Thức thần thay thế",
+        "Có thể dùng Seimei hoặc Minamoto no Yorimitsu. Không có phương án thay trực tiếp cho Tuyết Ngự Tiền và Dao Âm Khẩn Na La trong cấu hình một chủ lực này.",
+        "Ba vị trí còn lại có thể dùng thức thần tăng sát thương không kích hoạt tiên cơ như Thiên Hỏa Mệnh Linh Ngạn Cơ, Họa Tân Thần, Lạc Thiên Y, Hatsune Miku hoặc Natsume.",
+        "Nhận xét",
+        "Đây là phương án Rắn 11 nhanh nhất trong nhóm mẫu của nguồn."
+      ]
+    },
+    "yor0-390de2d98b74": {
+      "lineup": {
+        "master": 5,
+        "bond": 0,
+        "instructions": [],
+        "members": [
+          {
+            "id": 557,
+            "souls": [
+              15
+            ],
+            "stats": "HP-HP-HP · Tối đa K2, K3 · chỉ số Nếu không đủ, hãy chuyển sang đơn vị nhanh hơn Nguyên Hưng Tự · tự động dùng kỹ năng",
+            "goal": "Máu",
+            "alias": ""
+          },
+          {
+            "id": 556,
+            "souls": [
+              54,
+              36
+            ],
+            "stats": "Công/Công/CM /CM · Đầy đủ 23 Kỹ năng · đủ chí mạng • Phiến Diệp/Hải Nguyệt/Ẩn Niệm/Hoang Khô Lâu/Ca Kỹ đều được chấp nhận · tự động dùng kỹ năng",
+            "goal": "",
+            "alias": ""
+          },
+          {
+            "id": 591,
+            "souls": [
+              54,
+              36
+            ],
+            "stats": "Công/Công/CM /Vụ nổ · Ít nhất 3 kỹ năng · đủ chí mạng • Phiến Diệp/Hải Nguyệt/Ẩn Niệm/Hoang Khô Lâu/Ca Kỹ đều được chấp nhận · 3 kỹ năng",
+            "goal": "",
+            "alias": ""
+          },
+          {
+            "id": 372,
+            "souls": [
+              -1
+            ],
+            "stats": "X · X · STCM · Tối đa K2 · Tự động",
+            "goal": "",
+            "alias": ""
+          },
+          {
+            "id": 379,
+            "souls": [
+              -1
+            ],
+            "stats": "Thủ · Thủ · Thủ · Tối đa K3 · Tự động",
+            "goal": "Thủ",
+            "alias": ""
+          }
+        ]
+      }
+    },
+    "yor0-fcebb1d7aeea": {
+      "lineup": {
+        "master": 5,
+        "bond": 0,
+        "instructions": [],
+        "members": [
+          {
+            "id": 200,
+            "souls": [
+              15
+            ],
+            "stats": "Tốc độ XX · Bất kỳ cấp độ sao nào · Bất kỳ kỹ năng nào · 2 kỹ năng",
+            "goal": "Máu",
+            "alias": ""
+          },
+          {
+            "id": 556,
+            "souls": [
+              54,
+              36
+            ],
+            "stats": "Công/Công/CM /CM · Đầy đủ 23 Kỹ năng · đủ chí mạng • Phiến Diệp/Hải Nguyệt/Ẩn Niệm/Hoang Khô Lâu/Ca Kỹ đều được chấp nhận · tự động dùng kỹ năng",
+            "goal": "",
+            "alias": ""
+          },
+          {
+            "id": 591,
+            "souls": [
+              54,
+              36
+            ],
+            "stats": "Công/Công/CM /Vụ nổ · Ít nhất 3 kỹ năng · đủ chí mạng • Phiến Diệp/Hải Nguyệt/Ẩn Niệm/Hoang Khô Lâu/Ca Kỹ đều được chấp nhận · 3 kỹ năng",
+            "goal": "",
+            "alias": ""
+          },
+          {
+            "id": 372,
+            "souls": [
+              -1
+            ],
+            "stats": "X · X · STCM · Tối đa K2 · Tự động",
+            "goal": "",
+            "alias": ""
+          },
+          {
+            "id": 379,
+            "souls": [
+              -1
+            ],
+            "stats": "Thủ · Thủ · Thủ · Tối đa K3 · Tự động",
+            "goal": "Thủ",
+            "alias": ""
+          }
+        ]
+      }
+    },
+    "yor0-a48ebfab5093": {
+      "lineup": {
+        "master": 5,
+        "bond": 0,
+        "instructions": [],
+        "members": [
+          {
+            "id": 237,
+            "souls": [
+              15
+            ],
+            "stats": "Tốc · X · X · Chỉ cần thức tỉnh, không yêu cầu cấp kỹ năng · K2",
+            "goal": "Máu",
+            "alias": ""
+          },
+          {
+            "id": 556,
+            "souls": [
+              54,
+              36
+            ],
+            "stats": "Công/Công/CM /CM · Đầy đủ 23 Kỹ năng · đủ chí mạng • Phiến Diệp/Hải Nguyệt/Ẩn Niệm/Hoang Khô Lâu/Ca Kỹ đều được chấp nhận · tự động dùng kỹ năng",
+            "goal": "",
+            "alias": ""
+          },
+          {
+            "id": 591,
+            "souls": [
+              54,
+              36
+            ],
+            "stats": "Công/Công/CM /Vụ nổ · Ít nhất 3 kỹ năng · đủ chí mạng • Phiến Diệp/Hải Nguyệt/Ẩn Niệm/Hoang Khô Lâu/Ca Kỹ đều được chấp nhận · 3 kỹ năng",
+            "goal": "",
+            "alias": ""
+          },
+          {
+            "id": 372,
+            "souls": [
+              -1
+            ],
+            "stats": "X · X · STCM · Tối đa K2 · Tự động",
+            "goal": "",
+            "alias": ""
+          },
+          {
+            "id": 379,
+            "souls": [
+              -1
+            ],
+            "stats": "Thủ · Thủ · Thủ · Tối đa K3 · Tự động",
+            "goal": "Thủ",
+            "alias": ""
+          }
+        ]
+      }
     }
   }
 }
