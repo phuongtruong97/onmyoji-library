@@ -67,7 +67,7 @@
         "zh": "坏蛋们，还敢不听话？"
       },
       "description": {
-        "vi": "Nghiêm túc giáng đòn! Dùng cú đá bay tấn công mục tiêu kẻ địch 2 lần, mỗi lần gây sát thương bằng 65% Tấn công.",
+        "vi": "Nghiêm túc giáng đòn! Dùng cú đá bay tấn công mục tiêu kẻ địch 2 lần, mỗi lần gây sát thương bằng 50% Tấn công.",
         "en": "Gets serious and launches a 2-strike attack on 1 enemy with flying kick, dealing damage equal to 65% of her ATK on each strike.",
         "zh": "认真一击！使用飞踢攻击敌方目标2次，每次造成攻击65%伤害。"
       },
@@ -125,7 +125,7 @@
         "zh": "真英雄从不回头看爆炸！！"
       },
       "description": {
-        "vi": "[tips_11]\n[Thi triển] Đặt 3 quả [tips_3772] dưới chân phe địch. Nếu khi [tips_3772] phát nổ bản thân đang ở [tips_27], liền thi triển [Thỏ Nhẫn Vũ!!] và nhận 1 chương [buff_3773_1].\nMục tiêu kẻ địch không phải vật triệu hồi sau khi tích lũy hành động 5 lượt xua tan 1 [tips_3] của bản thân, nếu bản thân không có [tips_3] để xua tan và chưa ở trạng thái [tips_17], liền thi triển miễn phí 1 lần [Mộng Tâm Mê Thố Trận!] đặt 2 quả [tips_3772].",
+        "vi": "[tips_11]\n[Thi triển] Đặt 3 quả [tips_3772] dưới chân phe địch. Nếu khi [tips_3772] phát nổ bản thân đang ở [tips_27], liền thi triển [Thỏ Nhẫn Vũ!!] và nhận 1 chương [buff_3773_1].\nMục tiêu kẻ địch không phải vật triệu hồi sau khi tích lũy hành động 6 lượt, xua tan 1 [tips_3] của bản thân, nếu bản thân không có [tips_3] để xua tan và chưa ở trạng thái [tips_17], liền thi triển miễn phí 1 lần [Mộng Tâm Mê Thố Trận!] đặt 2 quả [tips_3772].",
         "en": "[tips_11]\nActive skill: Places 3 [tips_3772]s by the enemies' feet. If [tips_3772] detonated while she is under [tips_27], she uses Ninja Dance!! and gains 1 [buff_3773_1] chapter.\nWhenever non-summoned enemy entities take 5 turns, dispels 1 [tips_3] from her; if there's no [tips_3] to dispel and she's not [tips_17], she uses Ninja Formation! that places 2 [tips_3772]s once free of orb cost.",
         "zh": "[tips_11]。\n【施放】在敌方脚下布置3颗[tips_3772]。若[tips_3772]引爆时自身处于[tips_27]，则施放[兔忍舞！！]并获得1篇[buff_3773_1]。\n非召唤物的敌方目标累计行动5回合后驱散自身1个[tips_3]，若自身没有[tips_3]可以驱散且未处于[tips_17]，则无消耗施放1次布置2颗[tips_3772]的[梦心迷兔阵！]。"
       },
@@ -167,6 +167,31 @@
       "iconFile": "3772.webp"
     },
     {
+      "id": 37721,
+      "number": 2,
+      "variantOrder": 1,
+      "parentSkillId": 3772,
+      "maxLevel": 1,
+      "name": {
+        "vi": "Thỏ Nhẫn Vũ!!",
+        "en": "",
+        "zh": ""
+      },
+      "intro": {
+        "vi": "",
+        "en": "",
+        "zh": ""
+      },
+      "description": {
+        "vi": "Tăng 10% Thanh Hành Động cho toàn bộ đồng minh, đồng thời tăng 10% Tấn công, duy trì 2 lượt.",
+        "en": "",
+        "zh": ""
+      },
+      "upgrades": [],
+      "orbCost": 0,
+      "iconFile": "37721.webp"
+    },
+    {
       "id": 3773,
       "number": 3,
       "variantOrder": 0,
@@ -183,7 +208,7 @@
         "zh": "此乃兔舞忍法的终极奥义！——大概吧？"
       },
       "description": {
-        "vi": "Đặt 1 quả [tips_3772] và tăng 30% Chính Xác Hiệu Ứng cho bản thân, duy trì 2 lượt; chọn mục tiêu kẻ địch, có 30% [tips_2] biến kẻ đó thành [tips_107] trong 1 lượt, sau đó triệu hồi bom tấn công toàn bộ phe địch, gây sát thương bằng 160% Tấn công.",
+        "vi": "Đặt 1 quả [tips_3772], chọn mục tiêu kẻ địch, có 10% [tips_2] biến kẻ đó thành [tips_107] trong 1 lượt, sau đó triệu hồi bom tấn công toàn bộ phe địch, gây sát thương bằng 160% Tấn công.",
         "en": "Places a [tips_3772] and increases her Effect HIT by 30% for 2 turns. Has a 30% (+Effect HIT) chance of inflicting [tips_107] lasting 1 turn on the enemy. Then summons mines to attack all enemies, dealing damage equal to 160% of her ATK.",
         "zh": "布置1颗[tips_3772]并提升自身30%效果命中，持续2回合；选择敌方目标，有30%（+效果命中）概率将其[tips_107]1回合，之后召唤炸弹攻击敌方全体，造成攻击160%的伤害。"
       },

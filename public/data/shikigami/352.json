@@ -67,7 +67,7 @@
         "zh": "除爱皆虚妄。"
       },
       "description": {
-        "vi": "Kích nổ sương độc tại vị trí mục tiêu, gây cho mục tiêu sát thương bằng 100% Tấn công.\nPhược Cốt Thanh Cơ mỗi khi tấn công, đính kèm [buff_99_1] cấp 5 duy trì 5 lượt cho mục tiêu, và giảm 50 điểm Phòng thủ vĩnh viễn (giới hạn 500 điểm).",
+        "vi": "Kích nổ sương độc tại vị trí mục tiêu, gây cho mục tiêu sát thương bằng 70% Tấn công.\nPhược Cốt Thanh Cơ mỗi khi tấn công, đính kèm [buff_99_1] cấp 5 duy trì 5 lượt cho mục tiêu, và giảm 20 điểm Phòng thủ vĩnh viễn (giới hạn 200 điểm).",
         "en": "Releases a cloud of poison mist at 1 enemy, dealing damage equal to 100% of her ATK.\nWhen Lovebound Kiyohime attacks, she inflicts [buff_99_1] V on the enemy for 5 turns and permanently reduces their DEF by 50 (DEF cannot be reduced by more than 500 in total).",
         "zh": "在目标处引爆毒雾，对目标造成攻击100%伤害。\n缚骨清姬每次攻击时，对目标附加持续5回合的5级[buff_99_1]，和永久的50点减防（上限500点）。"
       },
@@ -125,7 +125,7 @@
         "zh": "化为枯骨，也休想逃脱。"
       },
       "description": {
-        "vi": "Chọn 1 kẻ địch không phải vật triệu hồi, thi triển [buff_3522_1], và triệu hồi ra [tips_3522]. Mỗi đợt giới hạn thi triển 1 lần, [tips_11]\nKhi chịu sát thương chí tử, lao về phía mục tiêu mang [buff_3522_1], khiến kẻ đó sau này khi chịu sát thương sẽ tổn thất giới hạn HP tương đương (giảm tối đa xuống 20%), sau đó cùng Xà Linh tử trận.",
+        "vi": "[tips_11] Chọn 1 kẻ địch không phải vật triệu hồi, thi triển [buff_3522_1], và triệu hồi ra [tips_3522]. Mỗi trận giới hạn thi triển 1 lần.\nKhi chịu sát thương chí tử, [tips_3522] lao về phía mục tiêu mang [buff_3522_1], khiến kẻ đó sau này khi chịu sát thương sẽ tổn thất giới hạn HP tương đương (giảm tối đa xuống 20%), sau đó cùng Xà Linh tử trận.",
         "en": "Inflicts [buff_3522_1] on 1 non-summoned entity enemy and summons [tips_3522]. Can be only used up to once each round. [tips_11]\nWhen taking lethal damage, before she and Serpent are KO'd, pounces at an enemy with [buff_3522_1]. Next time this enemy takes damage, they will lose an amount of max HP equal to the damage (cannot be reduced below 20% of original max HP).",
         "zh": "选择一名非召唤物敌方，施加[buff_3522_1]，并召唤出[tips_3522]。每回目限施放1次，[tips_11]。\n受到致命伤害时，扑向带有[buff_3522_1]的目标，使其之后受到伤害时失去等量的生命上限（最多降低至20%），之后和蛇灵阵亡。"
       },
@@ -133,7 +133,7 @@
         {
           "level": 2,
           "text": {
-            "vi": "Sau khi Xà Linh tấn công tăng 30% Thanh Hành Động cho Phược Cốt Thanh Cơ",
+            "vi": "Sau khi [tips_3522] tấn công tăng 30% Thanh Hành Động cho Phược Cốt Thanh Cơ",
             "en": "After Serpent attacks, Lovebound Kiyohime's Move Bar is raised by 30%.",
             "zh": "蛇灵攻击后提升缚骨清姬30%行动条"
           }
@@ -141,7 +141,7 @@
         {
           "level": 3,
           "text": {
-            "vi": "Xà Linh sau khi được triệu hồi lập tức tấn công 1 lần",
+            "vi": "[tips_3522] sau khi được triệu hồi lập tức tấn công 1 lần",
             "en": "Serpent launches an attack immediately after being summoned.",
             "zh": "蛇灵被召唤后立即攻击1次"
           }
@@ -149,7 +149,7 @@
         {
           "level": 4,
           "text": {
-            "vi": "Khi Xà Linh có mặt trên sân, sát thương Phược Cốt Thanh Cơ gánh chịu giảm 40%",
+            "vi": "Khi [tips_3522] có mặt trên sân, sát thương Phược Cốt Thanh Cơ gánh chịu giảm 40%",
             "en": "As long as Serpent is on the battlefield, Lovebound Kiyohime's damage taken is reduced by 40%.",
             "zh": "蛇灵在场时，缚骨清姬受到的伤害降低40%"
           }
@@ -157,13 +157,13 @@
         {
           "level": 5,
           "text": {
-            "vi": "Khi mục tiêu mang Oán kết thúc lượt, Xà Linh sẽ tấn công thêm 1 lần",
+            "vi": "Khi mục tiêu mang [buff_3522_1] kết thúc lượt, [tips_3522] sẽ tấn công thêm 1 lần",
             "en": "When an enemy with Resentment ends their turn, the Serpent inflicts an attack on them.",
             "zh": "带有怨的目标回合结束后， 蛇灵将额外攻击1次"
           }
         }
       ],
-      "orbCost": 1,
+      "orbCost": 0,
       "iconFile": "3522.webp"
     },
     {
@@ -183,7 +183,7 @@
         "zh": "以你之身，将我铭记。"
       },
       "description": {
-        "vi": "Tấn công mục tiêu 3 lần, mỗi lần gây sát thương bằng 100% Tấn công và đính kèm 1 tầng [buff_3523_1], duy trì 2 lượt.\nSau khi Xà Linh trở về, kỹ năng thay thế thành [skill_3526_1].",
+        "vi": "Tấn công mục tiêu 3 lần, mỗi lần gây sát thương bằng 70% Tấn công và đính kèm 1 tầng [buff_3523_1], duy trì 2 lượt.\nSau khi Xà Linh trở về, kỹ năng thay thế thành [skill_3526_1].",
         "en": "Launches a 3-strike attack on 1 enemy. Each strike deals damage equal to 100% of her ATK and inflicts a stack of [buff_3523_1] for 2 turns on them.\n When the Serpent returns, the skill is changed to [skill_3526_1].",
         "zh": "攻击目标3次，每次造成攻击100%伤害并附加1层[buff_3523_1]，持续2回合。\n蛇灵返回后，技能替换为[[skill_3526_1]。"
       },
@@ -241,7 +241,7 @@
         "zh": "你也选择了去爱吗？"
       },
       "description": {
-        "vi": "Tấn công mục tiêu 3 lần, mỗi lần tấn công giảm 7% giới hạn HP tối đa của mục tiêu kẻ địch, đồng thời mỗi lần gây sát thương bằng 100% Tấn công và đính kèm 1 tầng [buff_3523_3], duy trì 2 lượt, sau đó đính kèm [buff_3526_1] cho toàn bộ phe địch, duy trì 3 lượt.\nThừa hưởng hiệu ứng nâng cấp kỹ năng của [skill_3523_1].",
+        "vi": "Tấn công mục tiêu 3 lần, mỗi lần tấn công giảm 7% giới hạn HP tối đa của mục tiêu kẻ địch, đồng thời mỗi lần gây sát thương bằng 70% Tấn công và đính kèm 1 tầng [buff_3523_3], duy trì 2 lượt, sau đó đính kèm [buff_3526_1] cho toàn bộ phe địch, duy trì 3 lượt.\nThừa hưởng hiệu ứng nâng cấp kỹ năng của [skill_3523_1].",
         "en": "Launches a 3-strike attack on 1 enemy. Each strick reduces the target's max HP by 7%, deals damage equal to 100% of her ATK and inflicts a stack of [buff_3523_3] on them for 2 turns. Then, inflicts [buff_3526_1] on all enemies for 3 turns.\nInherits the level-up effects of [skill_3523_1].",
         "zh": "攻击目标3次，每次攻击时降低敌方目标7%的最大生命上限，同时每次造成攻击100%伤害并附加1层[buff_3523_3]，持续2回合，之后对敌方全体附加[buff_3526_1]，持续3回合。\n继承[[skill_3523_1]的技能升级效果。"
       },

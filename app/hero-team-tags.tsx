@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import OniMask from './oni-mask';
 import { ChevronDown, Swords } from 'lucide-react';
-import content from '@/public/pve/content.json';
+import {content} from './meta/pve-data';
 
 type Props = {
   id:number; lang:'vi'|'en'|'zh'; teamId?:number;

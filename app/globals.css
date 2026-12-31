@@ -300,8 +300,16 @@ button { cursor:pointer; }
 .shikigami-extra-panel{position:absolute;z-index:8;inset:0;display:flex;flex-direction:column;padding:58px 18px 20px;color:#29483f;background:linear-gradient(155deg,#d5ebd3,#ecf2d3),url('/ui-theme/panel.webp') center/cover;border:0;opacity:0;visibility:hidden;transform:translateY(104%);pointer-events:none;transition:transform .42s cubic-bezier(.22,.8,.25,1),opacity .22s ease,visibility 0s linear .42s}
 .shikigami-extra-panel.open{opacity:1;visibility:visible;transform:none;pointer-events:auto;transition:transform .42s cubic-bezier(.22,.8,.25,1),opacity .22s ease}
 .shikigami-extra-title{padding:0 5px 13px;border-bottom:1px solid rgba(154,132,48,.38);font-size:19px;font-weight:800}
-.shikigami-extra-host .stats-grid{padding-bottom:34px}
-.shikigami-extra-handle{bottom:140px}
+/* Reserve a row above the skills, regardless of wrapped labels or extra rows. */
+.info-card.shikigami-extra-host{
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  grid-template-rows:auto minmax(0,1fr) 28px auto;
+}
+.info-card .skills-dock{grid-row:4}
+.info-card .shikigami-extra-handle{grid-row:1/4;bottom:0}
+.info-card.tray-open .shikigami-extra-handle{bottom:calc(100% - 28px)}
+.info-card .skill-variant-picker{grid-row:1/3;bottom:6px}
 .shikigami-review-panel{padding-top:28px}
 .shikigami-review-panel{overflow:hidden}
 .review-content{min-height:0;overflow:auto;padding:12px 5px 48px;scrollbar-color:#9f7954 transparent;scrollbar-width:thin}
@@ -406,8 +414,7 @@ button { cursor:pointer; }
 .recommend-soul-search{display:flex;align-items:center;gap:8px;margin:8px 10px;padding:7px 10px;color:#47695e;background:rgba(255,255,255,.4);border:1px solid #9eaa78;border-radius:7px}.recommend-soul-search svg{width:17px}.recommend-soul-search input{min-width:0;flex:1;color:#29483f;background:transparent;border:0;outline:0}.recommend-soul-search input::placeholder{color:#718079}
 .recommend-soul-picker-body{min-height:0;flex:1;padding:0 10px 10px}
 .recommend-soul-picker-body section{height:100%;overflow:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:112px;gap:7px;padding-right:3px}.recommend-soul-picker-body section button{display:flex;min-width:0;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:6px;color:#29483f;background:rgba(255,255,255,.35);border:1px solid rgba(154,132,48,.35);border-radius:8px;text-align:center}.recommend-soul-picker-body section button.selected{background:#f3e9a9;border-color:#b3952e}.recommend-soul-picker-body section img,.soul-picker-stat{flex:0 0 58px;width:58px;height:58px;object-fit:contain}.recommend-soul-picker-body section strong{width:100%;overflow:visible;white-space:normal;font-size:11px;line-height:1.15}.recommend-soul-picker-body section small{display:none}.soul-picker-stat{display:grid;place-items:center;color:#fff;background:#9f493c;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);font-size:9px;font-weight:900;text-align:center}.stat-hp{background:#8a4b9b}.stat-def{background:#a3416a}.stat-hit{background:#478a58}.stat-res{background:#438a9d}.stat-crit,.stat-crit-dmg{background:#9d493c}
-@media(max-width:1180px){.shikigami-extra-handle{bottom:136px}}
-@media(max-width:780px){.shikigami-extra-handle{bottom:130px}.shikigami-extra-panel{padding:54px 14px 16px}.shikigami-review-panel{padding-top:22px}.review-ratings,.review-columns{grid-template-columns:1fr}.review-meta{align-items:flex-start;flex-direction:column}.recommend-sets{grid-template-columns:1fr}.recommend-main-stats>div{grid-template-columns:1fr}}
+@media(max-width:780px){.shikigami-extra-panel{padding:54px 14px 16px}.shikigami-review-panel{padding-top:22px}.review-ratings,.review-columns{grid-template-columns:1fr}.review-meta{align-items:flex-start;flex-direction:column}.recommend-sets{grid-template-columns:1fr}.recommend-main-stats>div{grid-template-columns:1fr}}
 @keyframes recommend-switch-pvp{from{opacity:.25;transform:translateY(16px);filter:saturate(.7)}to{opacity:1;transform:none;filter:none}}
 @keyframes recommend-switch-pve{from{opacity:.25;transform:translateY(-16px);filter:saturate(.7)}to{opacity:1;transform:none;filter:none}}
 @media(prefers-reduced-motion:reduce){.recommend-board.switch-to-pvp,.recommend-board.switch-to-pve{animation:none}}
@@ -647,6 +654,25 @@ button { cursor:pointer; }
 .shiki-shell .skills-dock button{display:flex;flex-direction:column;align-items:center}
 .shiki-shell .skills-dock .skill-glyph{margin:0 auto}
 .shiki-shell .skills-dock small{white-space:normal;overflow:visible;overflow-wrap:anywhere;line-height:1.35;text-wrap:balance}
+@media(max-width:780px){
+  .shiki-shell .skills-dock:has(>button:nth-child(4):last-child){
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    column-gap:4px;
+    padding-inline:6px;
+  }
+  .shiki-shell .skills-dock:has(>button:nth-child(4):last-child) .skill-glyph{
+    width:min(100%,58px);
+    height:auto;
+    aspect-ratio:1;
+    border-width:3px;
+  }
+  .shiki-shell .skills-dock:has(>button:nth-child(4):last-child) b{
+    right:3%;
+    width:20px;
+    height:20px;
+    font-size:11px;
+  }
+}
 .shiki-shell .skill-scroll.shikigami-extra-host{container-type:inline-size}
 @container (max-width:540px){
   .skill-scroll .skill-description-report-button{top:10px;right:11px;padding:5px 9px}

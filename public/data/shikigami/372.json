@@ -67,7 +67,7 @@
         "zh": "露华凝晖。"
       },
       "description": {
-        "vi": "Trích ánh trăng ngưng thành lưu ly, gây cho mục tiêu kẻ địch sát thương bằng 125% Tấn công.",
+        "vi": "Trích ánh trăng ngưng thành lưu ly, gây cho mục tiêu kẻ địch sát thương bằng 100% Tấn công.",
         "en": "Forms moonlight into a crystal and attacks 1 enemy, dealing damage equal to 125% of her ATK.",
         "zh": "撷月光凝成琉璃，对敌方目标造成攻击125%伤害。"
       },
@@ -125,7 +125,7 @@
         "zh": "长明如愿。"
       },
       "description": {
-        "vi": "[tips_11] Tạo ra Huyễn Cảnh tồn tại 2 lượt và nhận 3 điểm [buff_3722_1]. Trong Huyễn Cảnh Kháng Hiệu Ứng bản thân tăng 80%, Thức Thần phe ta ngoại trừ bản thân khi thi triển kỹ năng, nhận [buff_3723_1], duy trì 1 lượt; nếu không đủ Quỷ Hỏa, dùng Nguyện Lực tương đương thay thế.",
+        "vi": "[tips_11] \nTạo ra Huyễn Cảnh tồn tại 1 lượt và nhận 3 điểm [buff_3722_1]. Trong Huyễn Cảnh, Kháng Hiệu Ứng bản thân tăng 80%, Thức Thần phe ta ngoại trừ bản thân khi thi triển kỹ năng, nhận [buff_3723_1], duy trì 1 lượt; nếu không đủ Quỷ Hỏa, dùng Nguyện Lực tương đương thay thế.",
         "en": "[tips_11] Creates a field that lasts 2 turns and gains 3 points of [buff_3722_1]. In the field, she gains 80% Effect RES and other allies gain [buff_3723_1] that's sustainable for 1 turn whenever they use a skill. If you don't have enough orbs, you can use an equal amount of Wish Power.",
         "zh": "[tips_11]。创造存在2回合的幻境并获得3点[buff_3722_1]。幻境中自身效果抵抗增加80%，除自身外的友方式神施放技能时，获得[buff_3723_1]，维持1回合；若鬼火不足，则使用等量的愿力代替。"
       },
@@ -157,7 +157,7 @@
         {
           "level": 5,
           "text": {
-            "vi": "Tiên Cơ: Thi triển [Nguyện Mãn Dạ]",
+            "vi": "[tips_7]: Thi triển [Nguyện Mãn Dạ]",
             "en": "Upper Hand: Uses Wishful Night.",
             "zh": "先机：施放[愿满夜]"
           }
@@ -183,7 +183,7 @@
         "zh": "步入寂灭之幻月。"
       },
       "description": {
-        "vi": "Ánh sáng huyễn diệu của Nguyệt Chi Kén chiếu rọi thành Kính Vạn Hoa Lưu Ly, gây cho toàn bộ phe địch sát thương bằng 138% Tấn công, [tips_10] mục tiêu phe ta mang [buff_3723_1], và khiến lần thi triển [Nguyện Mãn Dạ] tiếp theo giảm 1 điểm Quỷ Hỏa tiêu hao. Mỗi khi cung cấp 1 điểm Nguyện Lực cho phe ta, Sát Thương Bạo Kích bản thân tăng 5%, tăng tối đa 120%, và nhận Lá chắn bằng 12% HP tối đa. Nếu khi thi triển tích lũy cung cấp 12 điểm Nguyện Lực, bỏ qua hiệu ứng Ngự Hồn và Nội Tại của kẻ địch. Nếu khi thi triển tích lũy cung cấp 24 điểm Nguyện Lực, triệu hồi Nhân Phiên Thố gây cho toàn bộ phe địch thêm một lần sát thương bằng 138% Tấn công.",
+        "vi": "Ánh sáng huyễn diệu của Nguyệt Chi Kén chiếu rọi thành Kính Vạn Hoa Lưu Ly, gây cho toàn bộ phe địch sát thương bằng 138% Tấn công, [tips_10] mục tiêu phe ta mang [buff_3723_1], và khiến lần thi triển [Nguyện Mãn Dạ] tiếp theo giảm 1 điểm Quỷ Hỏa tiêu hao. ",
         "en": "Turns the glowing moon cocoon into a crystal kaleidoscope and attacks all enemies, dealing damage equal to 138% of her ATK and issuing a [tips_10] to allies under [buff_3723_1]. Also reduces the orb cost of Wishful Night the next time she uses it by 1. Each time she provides Wish Power, her own Crit DMG increases by 5% (Max 120% Crit DMG boost) for each point of Wish Power provided, and creates a shield that absorbs damage equal to 12% of her max HP for each point of Wish Power provided. Ignores the enemy's Souls and passive skills if 12 points of Wish Power have been provided. Summons Inaba Rabbit to launch another attack on all enemies, dealing damage equal to 138% of Inaba Kaguya's ATK if 24 points of Wish Power have been provided.",
         "zh": "月之茧的幻光辉映作琉璃万华镜，对敌方全体造成攻击138%伤害，[tips_10]带有[buff_3723_1]的友方目标，并使下次「愿满夜]鬼火消耗减少1点。每为友方提供1点愿力，自身暴击伤害增加5%，最多增加120%，并获得等量于最大生命值12%的护盾。若施放时累计提供12点愿力，无视敌方御魂和被动效果。若施放时累计提供24点愿力，召唤因幡兔再次对敌方全体造成攻击138%伤害。"
       },
@@ -191,7 +191,7 @@
         {
           "level": 2,
           "text": {
-            "vi": "Mỗi khi cung cấp 1 điểm Nguyện Lực, Sát Thương Bạo Kích bản thân tăng 5%, tăng tối đa 120%",
+            "vi": "Mỗi khi cung cấp 1 điểm [buff_3722_1], Sát Thương Bạo Kích bản thân tăng 5%, tăng tối đa 120%",
             "en": "Each 1 point of Wish Power provided increases her own Crit DMG by 5%. Max 120% Crit DMG boost.",
             "zh": "每提供1点愿力，自身暴击伤害增加5%，最多增加120%"
           }
@@ -199,7 +199,7 @@
         {
           "level": 3,
           "text": {
-            "vi": "Mỗi khi cung cấp 1 điểm Nguyện Lực, bản thân nhận Lá chắn bằng 12% HP tối đa, dồn tích tối đa 8 tầng, duy trì 2 lượt",
+            "vi": "Mỗi khi cung cấp 1 điểm [buff_3722_1], bản thân nhận Lá chắn bằng 12% HP tối đa, dồn tích tối đa 8 tầng, duy trì 2 lượt",
             "en": "Each time she provides Wish Power, creates a shield that absorbs damage equal to 12% of her max HP for each point of Wish Power provided. Max 8 stacks. Lasts 2 turns.",
             "zh": "每提供1点愿力，自身获得等量于最大生命值12%的护盾，最多叠加8层，持续2回合"
           }
@@ -207,7 +207,7 @@
         {
           "level": 4,
           "text": {
-            "vi": "Nếu khi thi triển tích lũy cung cấp 12 điểm Nguyện Lực, bỏ qua hiệu ứng Ngự Hồn và Nội Tại của kẻ địch",
+            "vi": "Nếu khi thi triển tích lũy cung cấp 12 điểm [buff_3722_1] bỏ qua hiệu ứng Ngự Hồn và Nội Tại của kẻ địch",
             "en": "Ignores enemy Souls and passive skills if 12 points of Wish Power have been provided.",
             "zh": "若施放时累计提供12点愿力，无视敌方御魂和被动效果"
           }
@@ -215,14 +215,39 @@
         {
           "level": 5,
           "text": {
-            "vi": "Nếu khi thi triển tích lũy cung cấp 24 điểm Nguyện Lực, triệu hồi Nhân Phiên Thố thi triển [skill_3724_1]",
+            "vi": "Nếu khi thi triển tích lũy cung cấp 24 điểm [buff_3722_1], triệu hồi Nhân Phiên Thố thi triển [skill_3724_1]",
             "en": "Summons Inaba Rabbit to use [skill_3724_1] if 24 points of Wish Power have been provided.",
             "zh": "若施放时累计提供24点愿力，召唤因幡兔施放[skill_3724_1]"
           }
         }
       ],
-      "orbCost": 1,
+      "orbCost": 3,
       "iconFile": "3723.webp"
+    },
+    {
+      "id": 37231,
+      "number": 3,
+      "variantOrder": 1,
+      "parentSkillId": 3723,
+      "maxLevel": 1,
+      "name": {
+        "vi": "Nguyệt Chi Tẩy Lễ",
+        "en": "",
+        "zh": ""
+      },
+      "intro": {
+        "vi": "",
+        "en": "",
+        "zh": ""
+      },
+      "description": {
+        "vi": "Nhân Phiên Thố hóa thành Nguyệt Chi Vũ Cơ, gây cho toàn bộ phe địch thêm một lần sát thương bằng 153% Tấn công, sát thương lần này bỏ qua hiệu ứng Ngự Hồn và Nội Tại của kẻ địch.",
+        "en": "",
+        "zh": ""
+      },
+      "upgrades": [],
+      "orbCost": 0,
+      "iconFile": "37231.webp"
     }
   ],
   "assets": {

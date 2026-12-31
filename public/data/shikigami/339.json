@@ -16,25 +16,25 @@
     {
       "key": "atk",
       "label": "CÔNG",
-      "value": 3216,
+      "value": 3511,
       "grade": "S"
     },
     {
       "key": "hp",
       "label": "MÁU",
-      "value": 11393,
+      "value": 12532,
       "grade": "A"
     },
     {
       "key": "def",
       "label": "THỦ",
-      "value": 353,
+      "value": 388,
       "grade": "C"
     },
     {
       "key": "speed",
       "label": "TỐC ĐỘ",
-      "value": 105,
+      "value": 115,
       "grade": "A"
     },
     {
@@ -67,7 +67,7 @@
         "zh": "你的一切被我看穿了哦。"
       },
       "description": {
-        "vi": "Tấn công mục tiêu kẻ địch, gây sát thương bằng 125% Tấn công.",
+        "vi": "Tấn công mục tiêu kẻ địch, gây sát thương bằng 100% Tấn công.",
         "en": "Attacks 1 enemy, dealing damage equal to 125% of his ATK.",
         "zh": "攻击敌方目标，造成攻击125%伤害。"
       },
@@ -125,7 +125,7 @@
         "zh": "你还配不上这力量。"
       },
       "description": {
-        "vi": "Trước khi thi triển [Tẫn Thiên Cửu Vĩ], đánh cắp trước 6% Tấn công của tất cả đơn vị trên sân (mỗi mục tiêu đánh cắp tối đa 10 lần), tổng giá trị đánh cắp không vượt quá 100% Tấn công ban đầu của bản thân (bao gồm tổng Tấn công cơ bản và Tấn công từ Ngự Hồn cung cấp).\nKhi tử vong, hoàn trả toàn bộ Tấn công đã đánh cắp.",
+        "vi": "Trước khi thi triển [Tẫn Thiên Cửu Vĩ], đánh cắp 3% Tấn công của tất cả đơn vị trên sân (mỗi mục tiêu đánh cắp tối đa 10 lần), tổng giá trị đánh cắp không vượt quá 60% Tấn công ban đầu của bản thân (bao gồm tổng Tấn công cơ bản và Tấn công từ Ngự Hồn cung cấp).\nKhi tử vong, hoàn trả toàn bộ Tấn công đã đánh cắp.",
         "en": "Before using Blazing Tails, drains the ATK of each unit on the battlefield by 6% (each target can be drained up to 10 times). Total ATK drained cannot exceed 100% of his initial ATK (this includes his base ATK plus the ATK bonus he received from Souls).\nWhen he's KO'd, returns all the ATK he drained.",
         "zh": "施放[焚天九尾]前，先偷取场上全体6%攻击力（每个目标最多偷取10次），偷取总值不超过自身初始（包含基础攻击和御魂提供的攻击总和）攻击100%。\n阵亡时，将偷取的攻击全部归还。"
       },
@@ -163,7 +163,7 @@
           }
         }
       ],
-      "orbCost": 1,
+      "orbCost": 0,
       "iconFile": "3392.webp"
     },
     {
@@ -183,7 +183,7 @@
         "zh": "传说的火焰，去改变命运之流吧！"
       },
       "description": {
-        "vi": "Tấn công 12 lần, mỗi lần gây sát thương bằng 104% Tấn công lên mục tiêu kẻ địch ngẫu nhiên.\nKhi tấn công lặp lại cùng một mục tiêu, sát thương giảm dần 15%.",
+        "vi": "Tấn công 12 lần, mỗi lần gây sát thương bằng 80% Tấn công lên mục tiêu kẻ địch ngẫu nhiên.\nKhi tấn công lặp lại cùng một mục tiêu, sát thương giảm dần 20%.",
         "en": "Launches 12 random attacks on enemies, dealing damage equal to 104% of his ATK with each strike.\nDamage is reduced by 15% for each subsequent attack on the same target.",
         "zh": "攻击12次，每次对随机敌方目标造成攻击104%伤害。\n重复攻击同一目标时，伤害依次递减15%。"
       },

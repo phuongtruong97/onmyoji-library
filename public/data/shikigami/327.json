@@ -67,7 +67,7 @@
         "zh": "风之灭，如刃之坚。"
       },
       "description": {
-        "vi": "Dùng sức mạnh phong long tấn công mục tiêu kẻ địch, gây sát thương bằng 100% Tấn công, đồng thời giúp bản thân nhận [tips_3271], có thể hấp thụ lượng sát thương bằng 60% Tấn công của bản thân, duy trì 3 lượt.\nNếu bản thân đã sở hữu [tips_3271], chuyển thành giúp đồng minh có tỷ lệ HP thấp nhất và chưa sở hữu [tips_3271] nhận lấy.",
+        "vi": "Dùng sức mạnh phong long tấn công mục tiêu kẻ địch, gây sát thương bằng 80% Tấn công, đồng thời giúp bản thân nhận [tips_3271], có thể hấp thụ lượng sát thương bằng 60% Tấn công của bản thân, duy trì 3 lượt.\nNếu bản thân đã sở hữu [tips_3271], chuyển thành giúp đồng minh có tỷ lệ HP thấp nhất và chưa sở hữu [tips_3271] nhận lấy.",
         "en": "Attacks 1 enemy with his wind dragon power, dealing damage equal to 100% of his ATK, and creates a [tips_3271] to protect himself that lasts 3 turns, absorbing damage equal to 60% of his ATK.\nIf he already has a [tips_3271], creates a [tips_3271] to protect an unprotected ally with the lowest proportion of HP.",
         "zh": "以风龙之力攻击敌方目标，造成攻击100%伤害，并使自身获得[tips_3271]，能吸收等同自身攻击60%的伤害，持续3回合。\n若自身已拥有[tips_3271]，改为使生命比例最低、且未拥有[tips_3271]的友方获得。"
       },
@@ -125,7 +125,7 @@
         "zh": "风之守，如心之固。"
       },
       "description": {
-        "vi": "[tips_11]\nKhi kết thúc mỗi hành động (bất kể địch ta), nếu bản thân trong [tips_27], giúp mục tiêu phe ta có tỷ lệ HP dưới 40% nhận [tips_3271], có thể hấp thụ lượng sát thương bằng 217% Tấn công, hồi chiêu 2 lượt. Khi đồng minh khác nhận Lá chắn, Thương Phong Nhất Mục Liên sẽ tự thêm cho bản thân một [tips_3271] bằng 50% lượng hấp thụ Lá chắn của đồng minh. Mỗi khi có một đơn vị phe ta sở hữu Lá chắn, Thương Phong Nhất Mục Liên nhận 5% giảm sát thương, tăng tối đa đến 30%. Mỗi 1% Bạo kích ban đầu dư thừa của Thương Phong Nhất Mục Liên, Phong Thuẫn cung cấp 2% giảm sát thương (giới hạn 40%), bản thân tăng 2% Sát Thương Bạo Kích.\n[Thi triển] Giúp mục tiêu phe ta cùng một đồng minh khác có tỷ lệ HP thấp nhất và chưa sở hữu [tips_3271] nhận [tips_3271], có thể hấp thụ lượng sát thương bằng 217% Tấn công, duy trì 3 lượt.",
+        "vi": "[tips_11]\nKhi kết thúc mỗi hành động (bất kể địch ta), nếu bản thân trong [tips_27], giúp mục tiêu phe ta có tỷ lệ HP dưới 40% nhận [tips_3271], CD: hồi chiêu 3 lượt. \n[Thi triển] Tạo một [tips_3271] cho một đồng minh, có thể hấp thụ sát thương bằng 20% HP tối đa của Thương Phong Nhất Mục Liên và tạo [tips_3271] cho tất cả đồng minh còn lại, có thể hấp thụ sát thương bằng 6% HP tối đa của Thương Phong Nhất Mục Liên, duy trì 3 lượt.",
         "en": "[tips_11]\nAt the end of each action (either ally's or enemy's), if he's under [tips_27], creates a [tips_3271] to protect an ally with HP below 40%, absorbing damage equal to 217% of his ATK. CD: 2 turns. When another ally gains a shield, Azurestorm Ichimokuren creates a [tips_3271] to protect himself, absorbing damage equal to 50% of the shield capacity of the ally's shield. Each ally with a shield increases Azurestorm Ichimokuren's damage reduction by 5%, up to 30% damage reduction. For each 1% of excess Crit Azurestorm Ichimokuren has for his starting Crit, the Wind Shield grants a 2% damage reduction (max 40%) and increases his Crit DMG by 2%.\nActive skill: Creates two [tips_3271]s, each lasting 3 turns, to protect the target ally and the ally with the lowest proportion of HP who doesn't have a [tips_3271] on them, absorbing damage equal to 217% of his ATK.",
         "zh": "[tips_11]\n在每个行动（不论敌我）结束时，若自身处于[tips_27]，使生命比例低于40%的友方目标获得[tips_3271]，能吸收攻击217%的伤害，2回合冷却。其他友方获得护盾时，苍风一目连会为自己添加一个等同友方护盾吸收量50%的[tips_3271]。每存在一名拥有护盾的友方单位，苍风一目连获得5%减伤，最多增至30%。苍风一目连初始暴击每溢出1%,风盾提供2%的减伤（上限40%），自身增加2%的暴击伤害。\n【施放】使友方目标及另一生命比例最低、且未拥有[tips_3271]的友方获得[tips_3271]，能吸收攻击217%的伤害，持续3回合。"
       },
@@ -133,7 +133,7 @@
         {
           "level": 2,
           "text": {
-            "vi": "Lượng hấp thụ của [tips_3271] tăng lên 217%",
+            "vi": "Lượng hấp thụ của [tips_3271] cho đồng minh được chọn tăng lên 25%",
             "en": "Increases damage absorbed by [tips_3271] to 217%.",
             "zh": "[tips_3271]吸收量增至217%"
           }
@@ -141,7 +141,7 @@
         {
           "level": 3,
           "text": {
-            "vi": "Tỷ lệ HP kích hoạt [Phong Phù · Thủ] tăng lên 40%, số lượt không kích hoạt lặp lại giảm xuống 2",
+            "vi": "Lượng hấp thụ của [tips_3271] lên các mục tiêu đồng minh còn lại tăng lên 9%",
             "en": "Increases the proportion of HP required to trigger Wind Amulet: Shield to 40% and reduces the cooldown to 2 turns.",
             "zh": "触发[风符·守]的生命比例提高至40%，不重复触发的回合数减至2"
           }
@@ -157,7 +157,7 @@
         {
           "level": 5,
           "text": {
-            "vi": "Mỗi 1% Bạo kích ban đầu dư thừa của Thương Phong Nhất Mục Liên, Phong Thuẫn cung cấp 2% giảm sát thương (giới hạn 40%), bản thân tăng 2% Sát Thương Bạo Kích",
+            "vi": "Thời gian hồi chiêu giảm 1 lượt.",
             "en": "For each 1% of excess Crit Azurestorm Ichimokuren has for his starting Crit, the Wind Shield grants a 2% damage reduction(max 40%) and increases his Crit DMG by 2%.",
             "zh": "苍风一目连初始暴击每溢出1%，风盾提供2%的减伤(上限40%）)，自身增加2%的暴击伤害"
           }
@@ -183,7 +183,7 @@
         "zh": "风尽为盾，风起为刃，仅在一念之间。"
       },
       "description": {
-        "vi": "Thần long lao thẳng lên tầng mây, gọi giông bão oanh kích toàn bộ phe địch, gây sát thương bằng 174% Tấn công.\nSau đó mỗi khi phe ta sở hữu một [tips_3271], liền gây cho mục tiêu kẻ địch ngẫu nhiên sát thương bằng 174% Tấn công, khi tấn công lặp lại cùng một mục tiêu, sát thương giảm dần 20%. Khi thi triển kỹ năng, sẽ hồi phục cho Thức Thần phe ta sở hữu [tips_3271] lượng HP bằng 35% lượng hấp thụ còn lại của Phong Thuẫn, sau khi thi triển kỹ năng, đặt lại số lượt duy trì của [tips_3271], đồng thời đặt lại [tips_3271] có lượng hấp thụ còn lại dưới 72% thành 72% lượng hấp thụ ban đầu.",
+        "vi": "Thần long lao thẳng lên tầng mây, gọi giông bão oanh kích toàn bộ phe địch, gây sát thương bằng 16% HP.\nSau đó mỗi khi phe ta sở hữu một [tips_3271], liền gây cho mục tiêu kẻ địch ngẫu nhiên sát thương bằng 16% HP, khi tấn công lặp lại cùng một mục tiêu, sát thương giảm dần 20%. ",
         "en": "The Dragon soars into the clouds and calls forth a storm to attack all enemies, dealing damage equal to 174% of his ATK.\nThen for each [tips_3271] on an ally, inflicts damage equal to 174% of his ATK on a random enemy. Damage dealt is reduced by 20% for each subsequent strike on the same enemy. Upon use, recovers the HP of allies with the [tips_3271] by 35% of their Wind Shield's remaining shield capacity. After use, resets the duration of all [tips_3271]s, and resets the shield capacity of a [tips_3271] to 72% if it's below 72%.",
         "zh": "神龙直冲云霄，召唤风暴轰击敌方全体，造成攻击174%伤害。\n然后友方全体每拥有一个[tips_3271]，便对随机敌方目标造成攻击174%伤害，重复攻击同一目标时，伤害依次递减20%。施放技能时，会为拥有[tips_3271]的友方式神恢复等同于剩余风盾吸收量35%的生命，施放技能后，重置[tips_3271]的持续回合，同时将剩余吸收量不足72%的[tips_3271]重置为初始吸收量的72%。"
       },
@@ -191,7 +191,7 @@
         {
           "level": 2,
           "text": {
-            "vi": "Sát thương đều tăng lên 166%",
+            "vi": "Sát thương đều tăng lên 20%",
             "en": "Increases both damage amounts to 166%.",
             "zh": "伤害均增加至166%"
           }
@@ -199,7 +199,7 @@
         {
           "level": 3,
           "text": {
-            "vi": "Sát thương đều tăng lên 174%",
+            "vi": "Tạo [tips_3271] cho tất cả đồng minh sở hữu [tips_3271], hấp thụ sát thương bằng 9% HP, duy trì 3 lượt.",
             "en": "Increases both damage amounts to 174%.",
             "zh": "伤害均增加至174%"
           }
@@ -207,7 +207,7 @@
         {
           "level": 4,
           "text": {
-            "vi": "Khi thi triển kỹ năng, sẽ hồi phục cho Thức Thần phe ta sở hữu [tips_3271] lượng HP bằng 35% lượng hấp thụ còn me của Phong Thuẫn",
+            "vi": "Khi thi triển kỹ năng, sẽ hồi phục cho Thức Thần phe ta sở hữu [tips_3271] lượng HP bằng 35% lượng hấp thụ còn lại của [tips_3271]",
             "en": "Using the skill also restores the HP of allies with the [tips_3271] by 35% of their Wind Shield's remaining shield capacity.",
             "zh": "施放技能时，会为拥有[tips_3271]的友方式神恢复等同于剩余风盾吸收量35%的生命"
           }
@@ -215,7 +215,7 @@
         {
           "level": 5,
           "text": {
-            "vi": "Sau khi thi triển kỹ năng, đặt lại số lượt duy trì của [tips_3271], đồng thời đặt lại [tips_3271] có lượng hấp thụ còn lại dưới 72% thành 72% lượng hấp thụ ban đầu",
+            "vi": "Sau khi thi triển kỹ năng, thời gian hồi chiêu của [Phong Phù · Thủ] giảm 1 lượt.",
             "en": "Resets the duration of all [tips_3271]s, and resets the shield capacity of a [tips_3271] to 72% if it's below 72%.",
             "zh": "施放技能后，重置[tips_3271]的持续回合，同时将剩余吸收量不足72%的[tips_3271]重置为初始吸收量的72%"
           }

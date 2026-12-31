@@ -67,7 +67,7 @@
         "zh": "寒梅借春一枝回，好看吗？"
       },
       "description": {
-        "vi": "Vẽ cành hoa ngưng tụ từ màu mực để tấn công mục tiêu kẻ địch, gây sát thương 125%, đồng thời áp đặt Tí Hộ cho bản thân trong 1 lượt.",
+        "vi": "Vẽ cành hoa ngưng tụ từ màu mực để tấn công mục tiêu kẻ địch, gây sát thương 100%.",
         "en": "Paints a colorful flower branch to attack 1 enemy, dealing damage equal to 125% of her ATK and grants Shelter to herself for 1 turn.",
         "zh": "绘出彩墨凝成的花枝攻击敌方目标，对敌方目标造成攻击125%伤害，并为自身施加庇护1回合。"
       },
@@ -125,7 +125,7 @@
         "zh": "笔墨流转，一瞬几载春秋。"
       },
       "description": {
-        "vi": "[tips_11]\nKhi [Phù Sinh Họa Ảnh] biến mất ngoài lượt của bản thân, tăng 30% thanh hành động cho bản thân; khiến toàn thể đồng minh nhận [buff_3672_1].",
+        "vi": "[tips_11]\nKhiến toàn thể đồng minh nhận [buff_3672_1].",
         "en": "[tips_11]\nWhen Lifelike Image disappears outside her turn, her Move Bar raises by 30% and grants [buff_3672_1] to all allies.",
         "zh": "[tips_11]。\n[浮生画影]在自身回合外消失时，增加自身30%行动条；使友方全体获得[buff_3672_1]。"
       },
@@ -183,7 +183,7 @@
         "zh": "眼前繁花，不过是一卷旧梦前尘。"
       },
       "description": {
-        "vi": "Triệu hồi [tips_3673] tồn tại [tips_15] 4 lượt, đưa chiến trường của kẻ địch cuốn vào cảnh tranh và chọn 1 mục tiêu kẻ địch không phải vật triệu hồi để áp đặt [buff_3674_1].\nKhi [Phù Sinh Họa Ảnh] tồn tại sẽ thay thế thành [Phồn Hoa Trụy Lộ], cấp độ tăng theo cường hóa của [Họa Mộng Phù Sinh].",
+        "vi": "Triệu hồi [tips_3673] tồn tại [tips_15] 4 lượt, đưa chiến trường của kẻ địch cuốn vào cảnh tranh và chọn 1 mục tiêu kẻ địch không phải vật triệu hồi để áp đặt [buff_3674_1].\nKhi [tips_3673] tồn tại sẽ thay thế thành [Phồn Hoa Trụy Lộ], cấp độ tăng theo cường hóa của [Họa Mộng Phù Sinh].",
         "en": "Summons a [tips_3673] that's [tips_15] for 4 turns to drag all enemies in a picturesque realm, then inflicts [buff_3674_1] on 1 non-summoned enemy entity.\nAs long as Lifelike Image is on the battlefield, the skill is changed to Blossom Rain, with its skill level equal to the skill level of Picturesque Life.",
         "zh": "召唤[tips_15]4回合的[tips_3673]将敌方场地卷入画境中并选择一个非召唤物敌方目标施加[buff_3674_1]。\n当[浮生画影]存在时替换为[繁花坠露]，等级随[绘梦浮生]强化。"
       },
@@ -191,7 +191,7 @@
         {
           "level": 2,
           "text": {
-            "vi": "Tỷ lệ truyền dẫn sát thương của [Phù Sinh Họa Ảnh] tăng đến 15%.",
+            "vi": "Tỷ lệ truyền dẫn sát thương của [tips_3673] tăng đến 15%.",
             "en": "Increases Lifelike Image's transferred damage to 15%.",
             "zh": "[浮生画影]伤害传导比例提升至15%"
           }
@@ -199,7 +199,7 @@
         {
           "level": 3,
           "text": {
-            "vi": "Khi [Phù Sinh Họa Ảnh] tồn tại, sát thương diện rộng do toàn thể đồng minh gây ra tăng 10%.",
+            "vi": "Khi [tips_3673] tồn tại, sát thương diện rộng do toàn thể đồng minh gây ra tăng 10%.",
             "en": "As long as Lifelike Image is on the battlefield, all allies deal 10% more AoE damage.",
             "zh": "[浮生画影]存在时，全体友方造成的群体伤害提升10%"
           }
@@ -207,7 +207,7 @@
         {
           "level": 4,
           "text": {
-            "vi": "Tỷ lệ truyền dẫn sát thương của [Phù Sinh Họa Ảnh] tăng đến 20%.",
+            "vi": "Tỷ lệ truyền dẫn sát thương của [tips_3673] tăng đến 20%.",
             "en": "Increases Lifelike Image's transferred damage to 20%.",
             "zh": "[浮生画影]伤害传导比例提升至20%"
           }
@@ -215,7 +215,7 @@
         {
           "level": 5,
           "text": {
-            "vi": "Khi [Phù Sinh Họa Ảnh] tồn tại, sát thương diện rộng do toàn thể đồng minh gây ra tăng đến 20%.",
+            "vi": "Khi [tips_3673] tồn tại, sát thương diện rộng do toàn thể đồng minh gây ra tăng đến 20%.",
             "en": "As long as Lifelike Image is on the battlefield, AoE damage boost to all allies to 20%.",
             "zh": "[浮生画影]存在时，全体友方造成的群体伤害提升增至20%"
           }
@@ -223,6 +223,64 @@
       ],
       "orbCost": 2,
       "iconFile": "3673.webp"
+    },
+    {
+      "id": 36731,
+      "number": 3,
+      "variantOrder": 1,
+      "parentSkillId": 3673,
+      "maxLevel": 5,
+      "name": {
+        "vi": "Phồn Hoa Trụy Lộ",
+        "en": "",
+        "zh": ""
+      },
+      "intro": {
+        "vi": "",
+        "en": "",
+        "zh": ""
+      },
+      "description": {
+        "vi": "Họa Thế Hoa Điểu Quyển hồi phục HP cho một đồng minh (không bao gồm bản thân) bằng 8% giới hạn HP của chính cô. Hiệu ứng hồi phục này sau đó sẽ lan sang 2 đồng minh khác, ưu tiên những người đang có lượng HP thấp nhất.\nNếu hiệu ứng hồi phục tạo ra hồi máu chí mạng, [tips_3673] sẽ gây [tips_12] lên kẻ địch đang chịu ấn [buff_3674_1], với lượng sát thương bằng 20% lượng HP đã hồi phục. Nếu mục tiêu là quái vật, [tips_3673] sẽ gây [tips_12] bằng 100% lượng HP đã hồi phục.\nKhi [tips_3673] biến mất, kỹ năng này sẽ chuyển đổi thành [Họa Mộng Phù Sinh]",
+        "en": "",
+        "zh": ""
+      },
+      "upgrades": [
+        {
+          "level": 2,
+          "text": {
+            "vi": "HP hồi phục tăng 10%",
+            "en": "",
+            "zh": ""
+          }
+        },
+        {
+          "level": 3,
+          "text": {
+            "vi": "Số lần hồi phục kích hoạt tăng lên 3",
+            "en": "",
+            "zh": ""
+          }
+        },
+        {
+          "level": 4,
+          "text": {
+            "vi": "HP hồi phục tăng 12%",
+            "en": "",
+            "zh": ""
+          }
+        },
+        {
+          "level": 5,
+          "text": {
+            "vi": "Số lần hồi phục kích hoạt tăng lên 4",
+            "en": "",
+            "zh": ""
+          }
+        }
+      ],
+      "orbCost": 0,
+      "iconFile": "36731.webp"
     }
   ],
   "assets": {

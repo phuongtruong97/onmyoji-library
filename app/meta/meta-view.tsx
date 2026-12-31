@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from 'react';
 import { MetaAnalysis, words, type Mode, type Snapshot } from './meta-analysis';
 import { Trophy, Shield, Users } from 'lucide-react';
 import PveView from './pve-view';
-import teams from '@/public/pve/teams.json';
+import {teams} from './pve-data';
 import OniMask from '../oni-mask';
 import DonateButton from '../donate-button';
 
@@ -49,7 +49,11 @@ export default function MetaView({initial,heroes}:{initial:Snapshot;heroes:Hero[
     }
     fromLink();
     window.addEventListener('hashchange',fromLink);
-    return ()=>window.removeEventListener('hashchange',fromLink);
+    window.addEventListener('popstate',fromLink);
+    return ()=>{
+      window.removeEventListener('hashchange',fromLink);
+      window.removeEventListener('popstate',fromLink);
+    };
   },[initial]);
   const [lang,language] = useState<Lang>('vi');
   const [query,search] = useState('');
@@ -162,7 +166,10 @@ export default function MetaView({initial,heroes}:{initial:Snapshot;heroes:Hero[
         <a href="#pvp" aria-current={!pve?'page':undefined} onClick={e=>{if(!pve)e.preventDefault()}}><Swords size={19}/>PvP</a>
         <a href="#pve" aria-current={pve?'page':undefined} onClick={e=>{if(pve)e.preventDefault()}}><OniMask size={20}/>PvE</a>
       </nav>
-      {pve?<PveView heroes={heroes} hash={pve} lang={lang} query={query} clear={()=>search('')}/>:<>
+      {pve?<PveView heroes={heroes} hash={pve} lang={lang} query={query} clear={()=>search('')} navigate={hash=>{
+        if(location.hash!==hash)history.pushState(null,'',hash);
+        setPve(hash);
+      }}/>:<>
       <div className="meta-heading">
         <div><HeaderIcon size={28} aria-hidden="true"/><h1>{mode==='team'?t[0]:words[lang][mode]}</h1><span>{t[18]}</span></div>
         <div className="meta-source"><span>{t[19]} {date} · {t[10]}</span><a href={useTier?'https://yysrank.win/shishen':'https://yysrank.win/query/team'} target="_blank" rel="noreferrer">YYSRank <ExternalLink size={13}/></a></div>

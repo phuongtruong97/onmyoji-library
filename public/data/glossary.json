@@ -1005,7 +1005,7 @@
       "en": "Increases SPD by 100%.",
       "zh": "提升100%速度。"
     },
-    "iconFile": ""
+    "iconFile": "buff_3152_1.webp"
   },
   "buff_3161_1": {
     "kind": "buff",
@@ -1239,7 +1239,7 @@
       "zh": "仇恨蔓延"
     },
     "description": {
-      "vi": "Tăng 50% Bạo kích, giảm -35% sát thương.",
+      "vi": "Giảm 35% sát thương gây ra.",
       "en": "Increases Crit by 50% and reduces damage by -35%.",
       "zh": "提升50%暴击，降低-35%伤害。"
     },
@@ -1267,7 +1267,7 @@
       "zh": "屹立不倒"
     },
     "description": {
-      "vi": "Không thể kích hoạt hiệu ứng hồi sinh, không thể được hồi sinh, không thể bị chiếm vị trí. Khiến toàn thể đồng minh giảm 10% sát thương, mỗi 300 điểm Tấn Công ban đầu cung cấp thêm 1% giảm thương, giảm thương cộng thêm tối đa không vượt quá 30%. Sau khi chết tiếp tục tồn tại dưới dạng linh hồn, khi hành động sóng biển chấn động gây cho toàn thể kẻ địch sát thương bằng 20% tổng Tấn Công ban đầu của các Thức thần phe đồng minh. (đòn tấn công này cao nhất không vượt quá 120% Tấn Công ban đầu của bản thân; sát thương này không kích hoạt hiệu ứng Ngự Hồn của người mang cũng như kẻ địch, Hiệu ứng duy nhất)",
+      "vi": "Không thể kích hoạt hiệu ứng hồi sinh, không thể được hồi sinh, không thể bị chiếm vị trí. Khiến toàn thể đồng minh giảm 10% sát thương, mỗi 300 điểm Tấn Công ban đầu cung cấp thêm 1% giảm thương, giảm thương cộng thêm tối đa không vượt quá 30%. Sau khi chết tiếp tục tồn tại dưới dạng linh hồn, khi hành động Chấn Động Sóng Biển gây cho toàn thể kẻ địch sát thương bằng 20% tổng Tấn Công ban đầu của các Thức thần phe đồng minh. (đòn tấn công này cao nhất không vượt quá 120% Tấn Công ban đầu của bản thân; sát thương này không kích hoạt hiệu ứng Ngự Hồn của người mang cũng như kẻ địch, Hiệu ứng duy nhất)",
       "en": "Prevents revival effects from triggering on him. Prevents him from being revived. Prevents his spot from being taken. Reduces all allies' damage taken by 10%. Each 300 starting ATK he has grants an additional 1% damage reduction, up to a total of 30% damage reduction. He continues to exist as a soul upon being KO'd. On his action turn, he harnesses sea waves to attack all enemies, dealing damage equal to 20% of allies shikigami's total starting ATK(the total ATK counted this way won't exceed 120% of his starting ATK; the skill is an exclusive effect; the damage doesn't trigger his Soul effects or the enemies').",
       "zh": "无法触发复活效果，无法被复活，无法被占位。使全体友方减伤10%，每300点初始攻击额外提供1%减伤，额外减伤至多不超过30%。死亡后以灵魂姿态继续存在，行动时海浪振动对敌方全体造成友方式神总初始攻击20%的伤害。(该攻击至多不超过自身初始攻击的120%；该伤害不触发携带者以及敌方的御魂效果、唯一效果)"
     },
@@ -1285,7 +1285,7 @@
       "en": "Each stack increases damage by 20% and SPD by 30. Stacks up to 3 times.",
       "zh": "每层提高20%伤害和30点速度，上限3层。"
     },
-    "iconFile": ""
+    "iconFile": "buff_3342_1.webp"
   },
   "buff_3350_1": {
     "kind": "buff",
@@ -1341,7 +1341,7 @@
       "en": "Set the world ablaze. An ally has 24% of their current HP burned away at the start of their turn and becomes immune to damage until the start of the next turn. Burning counts as losing HP and can remove Sleep.",
       "zh": "燃起火海，使友方在回合开始时被灼烧自身24%当前生命，并免疫伤害直至下一回合开始；灼烧视同失去生命，且可以解除睡眠状态。"
     },
-    "iconFile": ""
+    "iconFile": "buff_3413_1.webp"
   },
   "buff_3413_3": {
     "kind": "buff",
@@ -1355,7 +1355,7 @@
       "en": "Set the world ablaze. An ally has 24% of their current HP burned away at the start of their turn and becomes immune to damage until the start of the next turn. Burning counts as losing HP and can remove Sleep.",
       "zh": "燃起火海，使友方在回合开始时被灼烧自身24%当前生命，并免疫伤害直至下一回合开始；灼烧视同失去生命，且可以解除睡眠状态。"
     },
-    "iconFile": ""
+    "iconFile": "buff_3413_3.webp"
   },
   "buff_3423_2": {
     "kind": "buff",
@@ -1383,7 +1383,7 @@
       "en": "Grants immunity to controlling effects. While he has this, the enemy with Shadow Cut cannot counter-attack him, assist an attack against him, or receive Call to Arms against him. At the start of his turn, if the enemy's Shadow Cut is removed, Blade of the Mind is also removed.",
       "zh": "免疫控制效果，期间与带有 [影切] 印记的目标都不会发动反击、协战或受到邀战；回合开始时，若敌方的 [影切] 印记已解除，则心剑立即解除。"
     },
-    "iconFile": ""
+    "iconFile": "buff_3433_1.webp"
   },
   "buff_3434_1": {
     "kind": "buff",
@@ -1397,7 +1397,7 @@
       "en": "Reduces healing received by 75%, slows SPD by 20, and reduces DEF by 20%. The next 3 damages from normal attacks or skills dealt to the enemy ignore shields, cannot be shared, and won't trigger the enemy's Soul effects or passive skills. This mark will then be removed. Endangered can be inflicted to up to 1 enemy.",
       "zh": "减疗75%，减速20点，降低20%防御；目标接下来受到的3次普攻和技能伤害将无视护盾、无法分担、不触发自身的御魂及被动，之后移除此印记，最多对1名敌人施加危。"
     },
-    "iconFile": ""
+    "iconFile": "buff_3434_1.webp"
   },
   "buff_3435_1": {
     "kind": "buff",
@@ -1411,7 +1411,7 @@
       "en": "The enemy marked by Shadow Cut is locked on by the Shadowy Double, cannot be affected by Move Bar-changing effects, and can remove it by using normal attack on Onikiri Reforged or when Onikiri Reforged takes 5 normal attacks. If the enemy's Shadow Cut is not removed, at the end of Onikiri Reforged's turn, increases Shadow Cut Count by 3. Shadow Cut Count maxes out at 5.",
       "zh": "被影之分身锁定，被影切标记的敌人无法受到改变行动条的效果，普攻命中天剑韧心鬼切或天剑韧心鬼切累计被普攻5次后方可解除；若敌方的影切印记未解除，自身回合结束后，影切计数器增加3次，影切计数器最多为5次。"
     },
-    "iconFile": ""
+    "iconFile": "buff_3435_1.webp"
   },
   "buff_3444_1": {
     "kind": "buff",
@@ -1509,7 +1509,7 @@
       "en": "Up to 3 stacks. In Fishtail Cluster, Surge targets the bearer first, deals damage equal to 100% of Seawatch Kingyo's ATK, and costs 1 stack of Grudge.",
       "zh": "上限3层。鱼尾之簇中浪涌会优先攻击携带者，造成聆海金鱼姬攻击100%的伤害并消耗1层结怨。"
     },
-    "iconFile": ""
+    "iconFile": "buff_3461_1.webp"
   },
   "buff_3462_1": {
     "kind": "buff",
@@ -1519,11 +1519,11 @@
       "zh": "凝神"
     },
     "description": {
-      "vi": "Giới hạn 8 tầng. Khi đạt giới hạn, tiêu hao toàn bộ số tầng, giải trừ toàn bộ [tips_3] của bản thân, gắn Xuyên Lưu Chi Phược kéo dài 2 lượt lên toàn thể kẻ địch và mở Ngư Vĩ Chi Thao kéo dài 1 lượt, nếu Ngư Vĩ Chi Thao đã mở thì đổi thành tăng 25% Thanh Hành Động cho toàn thể đồng minh.",
+      "vi": "Giới hạn 8 tầng. Khi đạt giới hạn, tiêu hao toàn bộ số tầng, giải trừ toàn bộ [tips_3] của bản thân, gắn [buff_3462_2] kéo dài 2 lượt lên toàn thể kẻ địch và mở Ngư Vĩ Chi Thao kéo dài 1 lượt, nếu Ngư Vĩ Chi Thao đã mở thì đổi thành tăng 25% Thanh Hành Động cho toàn thể đồng minh.",
       "en": "Max 8 stacks. Upon reaching the limit, consumes all stacks, removes all [tips_3] from self, inflicts River's Binding on all enemies for 2 turns, and activates Fishtail Cluster for 1 turn. If Fishtail Cluster is already active, raises all allies' Move Bars by 25% instead.",
       "zh": "上限8层。当达到上限时，消耗全部层数，解除自身所有 [tips_3] ，为敌方全体施加持续2回合的川流之缚并开启持续1回合的鱼尾之簇，若鱼尾之簇已开启则改为提升友方全体25%行动条。"
     },
-    "iconFile": ""
+    "iconFile": "buff_3462_1.webp"
   },
   "buff_3464_1": {
     "kind": "buff",
@@ -1537,7 +1537,7 @@
       "en": "",
       "zh": ""
     },
-    "iconFile": ""
+    "iconFile": "buff_3464_1.webp"
   },
   "buff_3470_1": {
     "kind": "buff",
@@ -1593,7 +1593,7 @@
       "en": "Using skills the first time costs an extra 1 orb. Lasts 2 turns. Ineffective on monsters and summoned entities.",
       "zh": "首次施放技能额外消耗1点鬼火并解除此状态，持续2回合，对怪物、召唤物无效。"
     },
-    "iconFile": ""
+    "iconFile": "buff_3481_1.webp"
   },
   "buff_3483_1": {
     "kind": "buff",
@@ -1607,7 +1607,7 @@
       "en": "She gains 1 stack for each orb she collects. Max 100 stacks. The stacks don't reset when she's revived after being KO'd. Each stack increases the ATK and DEF of all allies by 1%.",
       "zh": "每收集过1点鬼火获得1层，上限100层。复活后维持死亡前层数，层数不清零。每层提升全体友方1%攻击和1%防御。"
     },
-    "iconFile": ""
+    "iconFile": "buff_3483_1.webp"
   },
   "buff_3491_1": {
     "kind": "buff",
@@ -1719,7 +1719,7 @@
       "en": "Before the turn starts, take indirect damage equal to 99% of the inflictor's ATK.",
       "zh": "回合开始前受到施加者攻击99%间接伤害。"
     },
-    "iconFile": ""
+    "iconFile": "buff_3526_1.webp"
   },
   "buff_3532_1": {
     "kind": "buff",
@@ -1757,11 +1757,11 @@
       "zh": "麓蚀"
     },
     "description": {
-      "vi": "Tổng Tấn công giảm 15%, hiệu ứng hồi phục gánh chịu giảm 30%, sau khi kết thúc lượt của người mang sẽ chuyển hóa thành Lộc Áp.",
+      "vi": "Tổng Tấn công giảm 15%, hiệu ứng hồi phục nhận được giảm 30%, sau khi kết thúc lượt của người mang sẽ chuyển hóa thành [buff_3553_2]",
       "en": "Reduces overall ATK by 15% and healing effects received by 30%. Converts to Mountain's Crush after the bearer's turn ends.",
       "zh": "总攻击降低15%，受到治疗的效果下降30%，携带者回合结束后转化为麓压。"
     },
-    "iconFile": ""
+    "iconFile": "buff_3551_1.webp"
   },
   "buff_3553_1": {
     "kind": "buff",
@@ -1775,7 +1775,7 @@
       "en": "Max 4 stacks. Each stack reduces Forgotten End's orb cost by 1 orb. After using Forgotten End, all Mountain's Boon stacks are consumed.",
       "zh": "上限4层，每层使 [断末无铭] 的鬼火消耗降低1点，施放 [断末无铭] 后消耗所有麓泽。"
     },
-    "iconFile": ""
+    "iconFile": "buff_3553_1.webp"
   },
   "buff_3562_1": {
     "kind": "buff",
@@ -1813,7 +1813,7 @@
       "zh": "溟花"
     },
     "description": {
-      "vi": "Khi nhận được, mỗi tầng hồi phục lượng HP bằng 10% giới hạn HP của bản thân, giới hạn 10 tầng; khi mang Minh Hoa, sau khi tấn công thi triển [Hỏa Chiếu Chi Lộ] .",
+      "vi": "Khi nhận được, mỗi tầng hồi phục lượng HP bằng 10% giới hạn HP của bản thân, giới hạn 10 tầng; khi mang [buff_3581_1], sau khi tấn công thi triển [Hỏa Chiếu Chi Lộ] .",
       "en": "Upon collection, each stack heals her HP by 10% of her max HP. Up to 10 stacks can be collected. If she has Nether Flower, she uses Path of Flames after launching an attack.",
       "zh": "获得时每层治疗自身生命上限10%的生命，上限10层；携带溟花时，攻击后施放 [火照之路] 。"
     },
@@ -1827,7 +1827,7 @@
       "zh": "溟种"
     },
     "description": {
-      "vi": "Vào cuối lượt, mỗi tầng Minh Chủng gây sát thương bằng 100% tấn công của SP Bỉ Ngạn Hoa. Nếu lượng sát thương này bị hấp thụ bởi khiên chắn hoặc bị vô hiệu hóa bởi miễn nhiễm sát thương, SP Bỉ Ngạn Hoa nhận thêm 1 đóa Minh Hoa..",
+      "vi": "Vào cuối lượt, mỗi tầng [buff_3582_1] gây sát thương bằng 100% tấn công của SP Bỉ Ngạn Hoa. Nếu lượng sát thương này bị hấp thụ bởi khiên chắn hoặc bị vô hiệu hóa bởi miễn nhiễm sát thương, SP Bỉ Ngạn Hoa nhận thêm 1 đóa [buff_3581_1]",
       "en": "",
       "zh": ""
     },
@@ -1939,7 +1939,7 @@
       "zh": "未面"
     },
     "description": {
-      "vi": "Nhận tối đa 7 lá, mỗi lá giúp bản thân khi tấn công bỏ qua 50 điểm Phòng ngự.",
+      "vi": "Nhận tối đa 7 tầng, mỗi tầng giúp bản thân khi tấn công bỏ qua 50 điểm Phòng ngự.",
       "en": "She can have up to 7 masks. Each mask allows her to ignore DEF by 50 when she attacks.",
       "zh": "最多可获得7张，每张使自身攻击时无视50点防御。"
     },
@@ -1953,11 +1953,11 @@
       "zh": "一线目"
     },
     "description": {
-      "vi": "Hiệu ứng duy nhất. Giảm 20% Phòng ngự của mục tiêu. Sau khi châm ngòi sẽ xóa bỏ, gây sát thương gián tiếp bằng 100% giá trị Oán Ngân trong Nhất Tuyến Mục, tối đa không vượt quá 4000% tổng Tấn Công ban đầu của các Thức thần phe đồng minh ra trận. Tự động châm ngòi sau khi duy trì 3 lượt.",
+      "vi": "[tips_11] Giảm 20% Phòng ngự của mục tiêu. Sau khi châm ngòi sẽ xóa bỏ, gây sát thương gián tiếp bằng 100% giá trị Oán Ngân trong Nhất Tuyến Mục, tối đa không vượt quá 4000% tổng Tấn Công ban đầu của các Thức thần phe đồng minh ra trận. Tự động châm ngòi sau khi duy trì 3 lượt.",
       "en": "Effective exclusively. Reduces target's DEF by 20%. Removed after ignited, dealing indirect damage equal to 100% of the Rancor marked in the Watchful Eye (max 4,000% of the total starting ATK of all deployed allied shikigami). Ignited automatically after 3 turns.",
       "zh": "唯一效果。降低目标20%防御。引燃后移除，造成等同一线目中怨痕值100%的间接伤害，最多不超过友方出场式神初始总攻击的4000%。持续3个回合后自动引燃。"
     },
-    "iconFile": ""
+    "iconFile": "buff_3663_2.webp"
   },
   "buff_3664_1": {
     "kind": "buff",
@@ -1985,7 +1985,7 @@
       "en": "When healed, increases the healing amount by 20%.",
       "zh": "受到治疗时，治疗量提升20%。"
     },
-    "iconFile": ""
+    "iconFile": "buff_3672_1.webp"
   },
   "buff_3674_1": {
     "kind": "buff",
@@ -1995,11 +1995,11 @@
       "zh": "逐墨"
     },
     "description": {
-      "vi": "Mỗi khi có đơn vị địch khác chịu sát thương không phải truyền dẫn, [Phù Sinh Họa Ảnh] sẽ gây 10% sát thương truyền dẫn của sát thương đó lên mục tiêu.",
+      "vi": "Mỗi khi có đơn vị địch khác chịu sát thương không phải truyền dẫn, [Phù Sinh Họa Ảnh] sẽ gây 10% [tips_12] của sát thương đó lên mục tiêu.",
       "en": "Whenever another enemy takes non-transferred damage, Lifelike Image deals transferred damage to the target equal to 10% of the non-transferred damage.",
       "zh": "每当有其他敌方目标受到非传导伤害时， [浮生画影] 会对目标造成此伤害10%的传导伤害。"
     },
-    "iconFile": ""
+    "iconFile": "buff_3674_1.webp"
   },
   "buff_3675_1": {
     "kind": "buff",
@@ -2247,7 +2247,7 @@
       "zh": "梦忍法"
     },
     "description": {
-      "vi": "Giới hạn 9 quyển, mỗi quyển khiến sát thương gây ra bởi [Thú Mộng Chi Loạn Vũ!] tăng 20%, sau khi thi triển [Thú Mộng Chi Loạn Vũ!] tiêu hao toàn bộ [Mộng Nhẫn Pháp] .",
+      "vi": "Giới hạn 9 quyển, mỗi quyển khiến sát thương gây ra bởi [Thú Mộng Chi Loạn Vũ!] tăng 20%, sau khi thi triển [Thú Mộng Chi Loạn Vũ!] tiêu hao toàn bộ [buff_3773_1]",
       "en": "Max 9 chapters. Each chapter increases the damage of Ninja Scurrying Steps! by 20%. After using Ninja Scurrying Steps! all chapters are consumed.",
       "zh": "上限9篇，每篇使 [狩梦之乱舞！] 造成的伤害提升20%，施放 [狩梦之乱舞！] 后消耗所有 [梦忍法] 。"
     },
@@ -2317,11 +2317,11 @@
       "zh": "堕化"
     },
     "description": {
-      "vi": "Tăng 40% Tốc độ, khi bắt đầu hiệp ăn mòn 24% HP hiện tại của bản thân, ăn mòn xem như mất HP, đồng thời có thể giải trừ trạng thái ngủ say. Khi người mang tử trận, Thần Đọa Bát Kỳ Đại Xà tăng 40% Thanh Hành Động, đồng thời hiến tế người mang thành 1 thanh Kiếm Sa Ngã. Lúc này nếu số thanh Thiên Vũ Vũ Trảm tích lũy phá giải chưa đủ 5 thanh, lập tức phá bỏ phong ấn của 1 thanh Thiên Vũ Vũ Trảm.",
+      "vi": "Tăng 40% Tốc độ, khi bắt đầu hiệp ăn mòn 24% HP hiện tại của bản thân, ăn mòn xem như mất HP, đồng thời có thể giải trừ trạng thái ngủ say. Khi người mang tử trận, Thần Đọa Bát Kỳ Đại Xà tăng 40% Thanh Hành Động, đồng thời hiến tế người mang thành 1 thanh [buff_38321_1]. Lúc này nếu số thanh [buff_3832_1] tích lũy phá giải chưa đủ 5 thanh, lập tức phá bỏ phong ấn của 1 thanh [buff_3832_1].",
       "en": "Increases SPD by 40%. At the beginning of the turn, corrupts 24% of the current HP. Having HP corrupted counts as losing HP and removes Sleep. When the unit is KO'd, raises Fallen God Orochi's Move Bar by 40% and turns the unit to a Corrupted Sword. If the number of Ame-no-Habakiri removed is fewer than 5, removes 1 Ame-no-Habakiri immediately.",
       "zh": "提升40%速度，回合开始时腐蚀自身当前24%生命，腐蚀视为失去生命，且可解除睡眠状态。携带者阵亡时，神堕八岐大蛇提升40%行动条，并将携带者献祭成1把堕落之剑。此时若累计破除天羽羽斩不满5把，立刻破除1把天羽羽斩封印。"
     },
-    "iconFile": ""
+    "iconFile": "buff_3833_1.webp"
   },
   "buff_3843_1": {
     "kind": "buff",
@@ -2517,7 +2517,7 @@
       "en": "A shield that cannot be dispelled. Increases Effect RES by 30%. When it fails, [tips_20] s the HP of the ally by 25% of the shield's remaining shield amount and increases Zen Ungaikyo's SPD by 10 for 1 turn.",
       "zh": "护盾，不可驱散。提升30%效果抵抗。消失时为携带者 [tips_20] 剩余护盾量25%的生命；并为禅心云外镜自身提升10点速度，持续1个回合。"
     },
-    "iconFile": ""
+    "iconFile": "buff_3931_1.webp"
   },
   "buff_3941_1": {
     "kind": "buff",
@@ -2573,7 +2573,7 @@
       "en": "Orb Bar cannot be filled up at the end of the turn.",
       "zh": "回合结束后无法推进鬼火行动条。"
     },
-    "iconFile": ""
+    "iconFile": "buff_3954_1.webp"
   },
   "buff_3961_1": {
     "kind": "buff",
@@ -3693,7 +3693,7 @@
       "en": "Slows SPD by 10%. When taking [tips_5] , the effect reduces DEF by 10x the Poison's grade. Multiple Poisons can be stacked.",
       "zh": "降低10%速度，受到 [tips_5] 时，视同降低 10点×中毒等级 防御，多个中毒可叠加计算。"
     },
-    "iconFile": ""
+    "iconFile": "buff_99_1.webp"
   },
   "skill_1004_1": {
     "kind": "skill",
@@ -4613,11 +4613,11 @@
       "zh": "封印"
     },
     "description": {
-      "vi": "Hiệu ứng Ngự Hồn trang bị của Thức thần mất hiệu lực.",
+      "vi": "Hiệu ứng Ngự Hồn và Bị Động của Thức thần mất hiệu lực.",
       "en": "Prevents the effects of shikigami's souls.",
       "zh": "式神所配戴御魂效果失效。"
     },
-    "iconFile": "Debuff43.webp"
+    "iconFile": "tips_105.webp"
   },
   "tips_109": {
     "kind": "tip",
@@ -5159,7 +5159,7 @@
       "zh": "封印结界"
     },
     "description": {
-      "vi": "Khiến toàn bộ kỹ năng bị động của phe địch bị thay thế thành [Oán Hận Khu Trừ] , hiệu ứng bộ Ngự Hồn bị thay thế thành [Thù Quỷ] , hiệu ứng bị động và Ngự Hồn ban đầu xem như phải chịu Áp Chế và Phong Ấn, vô hiệu với quái vật.\nTrong kết giới, Ngự Oán Bát Nhã tăng 30 điểm Tốc độ. Mỗi kẻ địch không phải vật triệu hồi sau khi kết thúc lượt sẽ làm vỡ 1 Quỷ Diện.",
+      "vi": "Giảm 20% Tốc Độ của toàn bộ kẻ địch.\nKhiến toàn bộ kỹ năng bị động của phe địch bị thay thế thành [Oán Hận Khu Trừ] , hiệu ứng bộ Ngự Hồn bị thay thế thành [buff_33121_1], hiệu ứng bị động và Ngự Hồn ban đầu xem như phải chịu Áp Chế và Phong Ấn, vô hiệu với quái vật.Mỗi kẻ địch không phải vật triệu hồi sau khi kết thúc lượt sẽ làm vỡ 1 [buff_33121_1]",
       "en": "Substitutes the passive skills of all enemies to Grudge Forsaken and their Soul Set effects to Vengeful Demon. The passive skill and Soul Set effects they originally have are deemed as Suppressed and Sealed. Monsters are immune to the skill.\nWhen the field is on, Vengeful Hannya has 30 increased SPD. Each non-summoned entity enemy shatters a demon mask when their turn ends.",
       "zh": "使敌方全体被动技能替换为 [怨恨袪除] ，御魂套装效果替换为 [仇鬼] ，原有被动、御魂效果视同受到压制及封印，对怪物无效。\n结界中，御怨般若提升30点速度。每个非召唤物的敌方，在其回合结束后将使1个鬼面破碎。"
     },
@@ -5355,11 +5355,11 @@
       "zh": "迷兔炸弹"
     },
     "description": {
-      "vi": "Giới hạn 9 viên. Cố định tại vị trí 50% của Thanh Hành Động, khi mục tiêu kẻ địch đi qua sẽ kích nổ gây cho mục tiêu lượng sát thương bằng 150% Tấn công. Số lượng giảm 1 viên sau khi nổ.",
+      "vi": "Giới hạn 9 viên. Cố định tại vị trí 50% của Thanh Hành Động, khi mục tiêu kẻ địch đi qua sẽ kích nổ gây cho mục tiêu lượng sát thương bằng 120% Tấn công. Số lượng giảm 1 viên sau khi nổ.",
       "en": "Max 9 mines. Placed on the 50% position of the turn order gauge. Detonated when an enemy passes by, dealing damage equal to 150% of her ATK. A mine is removed after it's detonated.",
       "zh": "上限9颗。固定在行动条50%的位置，当敌方目标经过时引爆对其造成攻击150%的伤害。引爆后数量减少1颗。"
     },
-    "iconFile": ""
+    "iconFile": "tips_3772.webp"
   },
   "tips_3831": {
     "kind": "tip",
@@ -5863,7 +5863,7 @@
       "en": "Up to 3 stacks. Each stack deals Indirect Damage equal to 50% of ATK to 1 random enemy, prioritizing different targets. Each trigger increases the damage multiplier by 3%, up to 80%.",
       "zh": "上限3层。每有1层，对1名随机敌方造成攻击50%间接伤害（优先攻击不同的敌方）。每次触发伤害系数提升3%，系数上限80%。"
     },
-    "iconFile": ""
+    "iconFile": "tips_6006.webp"
   },
   "tips_6032": {
     "kind": "tip",
@@ -6433,7 +6433,7 @@
       "zh": ""
     },
     "description": {
-      "vi": "Cơ chế đặc biệt của Ngự Oán Bát Nhã, giới hạn 9 tầng, mỗi tầng tăng 10% Kháng Hiệu Ứng và 5% giảm sát thương cho bản thân. Khi đạt giới hạn, giải trừ toàn bộ hiệu ứng khống chế của bản thân và tăng 45% Thanh Hành Động.\nKhi mở Phong Ấn Kết Giới, không thể nhận ấn ký Thù Hận.",
+      "vi": "Cơ chế đặc biệt của Ngự Oán Bát Nhã, giới hạn 9 tầng, mỗi tầng giảm 5% sát thương cho bản thân. Khi đạt giới hạn, giải trừ toàn bộ hiệu ứng khống chế của bản thân và tăng 45% Thanh Hành Động.\nKhi mở [tips_3312], không thể nhận ấn ký [buff_3312_1].",
       "en": "Vengeful Hannya's special mechanic. Stacks up to 9 times. Each stack increases his Effect RES by 10% and damage reduction by 5%. When stacked the maximum number of times, removes all controlling effects on him and raises his Move Bar by 45%.\nWhile Sealing Field is active, he cannot gain Hatred Marks.",
       "zh": "御怨般若的特殊机制，上限9层，每层自身提升10%效果抵抗和5%伤害减免。当达到上限时，解除自身所有控制效果并增加45%行动条。\n开启封印结界时，无法获得仇恨印记。"
     },
@@ -6713,7 +6713,7 @@
       "zh": ""
     },
     "description": {
-      "vi": "Lá chắn do Thương Phong Nhất Mục Liên tạo ra có thể hấp thụ một lượng sát thương nhất định (không vượt quá 600% Tấn Công ban đầu của Thương Phong Nhất Mục Liên), không thể giải trừ. Mỗi Phong Thuẫn tồn tại giúp người thi triển tăng 15 điểm Tốc độ sau khi trận chiến bắt đầu; khi biến mất, tăng 12% Thanh Hành Động cho người thi triển.",
+      "vi": "Lá Chắn được tạo bởi Thương Phong Nhất Mục Liên, có thể hấp thụ sát thương, có thể cộng dồn (tối đa 60% HP khởi điểm của Thương Phong Nhất Mục Liên), không thể giải trừ. Mỗi [tips_3271] tăng 10 Tốc Độ cho người thi triển sau khi trận đấu bắt đầu.",
       "en": "Shield created by Azurestorm Ichimokuren that absorbs damage (max 600% of Azurestorm Ichimokuren's starting ATK) and cannot be dispelled. Each Wind Shield increases the shield creator's SPD by 15 after the battle starts. When a Wind Shield fails, raises the shield creator's Move Bar by 12%.",
       "zh": "苍风一目连创造的护盾，能吸收一定量伤害（不超过苍风一目连初始攻击的600%），无法驱散。每个存在的风盾使施加者在战斗开始后增加15点速度；当失去时，增加施加者12%行动条。"
     },
@@ -7376,5 +7376,173 @@
       "zh": ""
     },
     "iconFile": "buff_6131.webp"
+  },
+  "buff_3152_2": {
+    "kind": "buff",
+    "title": {
+      "vi": "Trục Phong",
+      "en": "",
+      "zh": ""
+    },
+    "description": {
+      "vi": "Mỗi tầng tăng 1 Tốc Độ. Tối đa 80 tầng.",
+      "en": "",
+      "zh": ""
+    },
+    "iconFile": "buff_3152_2.webp"
+  },
+  "skill_3152_1": {
+    "kind": "skill",
+    "title": {
+      "vi": "Vũ Nhẫn Chi Phong",
+      "en": "",
+      "zh": ""
+    },
+    "description": {
+      "vi": "",
+      "en": "",
+      "zh": ""
+    },
+    "iconFile": ""
+  },
+  "buff_33121_1": {
+    "kind": "buff",
+    "title": {
+      "vi": "Mặt Nạ Quỷ",
+      "en": "",
+      "zh": ""
+    },
+    "description": {
+      "vi": "",
+      "en": "",
+      "zh": ""
+    },
+    "iconFile": "buff_33121_1.webp"
+  },
+  "buff_3462_2": {
+    "kind": "buff",
+    "title": {
+      "vi": "Xuyên Lưu Chi Phược",
+      "en": "",
+      "zh": ""
+    },
+    "description": {
+      "vi": "Khi một kẻ địch đang chịu trạng thái bất lợi nhận được hiệu ứng tăng thanh hành động đơn thể, SP Kingyo Hime sẽ tập trung năng lượng linh ngư để đảo ngược dòng chảy, khiến tốc độ của kẻ đó giảm 40% khi kết thúc lượt đi của chúng.",
+      "en": "",
+      "zh": ""
+    },
+    "iconFile": "buff_3462_2.webp"
+  },
+  "buff_3553_2": {
+    "kind": "buff",
+    "title": {
+      "vi": "Lộc Áp",
+      "en": "",
+      "zh": ""
+    },
+    "description": {
+      "vi": "Tổng Tốc Độ giảm 30% và nhận [tips_108], tồn tại đến khi bắt đầu lượt tiếp theo",
+      "en": "",
+      "zh": ""
+    },
+    "iconFile": "buff_3553_2.webp"
+  },
+  "buff_3572_1": {
+    "kind": "buff",
+    "title": {
+      "vi": "Liệp Mục",
+      "en": "",
+      "zh": ""
+    },
+    "description": {
+      "vi": "Giảm 35% chỉ số Tấn công, Phòng thủ và Tốc độ trong 1 lượt.",
+      "en": "",
+      "zh": ""
+    },
+    "iconFile": "buff_3572_1.webp"
+  },
+  "buff_35721_1": {
+    "kind": "buff",
+    "title": {
+      "vi": "Lá Chắn",
+      "en": "",
+      "zh": ""
+    },
+    "description": {
+      "vi": "Lá Chắn được tạo bởi Sơ Vũ Sơn Phong, hấp thụ sát thương bằng 75% Tấn Công của Sơ Vũ Sơn Phong, nhận 100% Kháng Chí Mạng",
+      "en": "",
+      "zh": ""
+    },
+    "iconFile": "buff_35721_1.webp"
+  },
+  "buff_3832_1": {
+    "kind": "buff",
+    "title": {
+      "vi": "Thiên Vũ Vũ Trảm",
+      "en": "",
+      "zh": ""
+    },
+    "description": {
+      "vi": "",
+      "en": "",
+      "zh": ""
+    },
+    "iconFile": "buff_3832_1.webp"
+  },
+  "buff_38321_1": {
+    "kind": "buff",
+    "title": {
+      "vi": "Đọa Lạc Chi Kiếm",
+      "en": "",
+      "zh": ""
+    },
+    "description": {
+      "vi": "Đóng vai trò là vật hiến tế để đánh thức sức mạnh bị phong ấn của Tà Thần. Vật hiến tế kế thừa các chỉ số của đồng minh bị hy sinh, ngoại trừ HP được thiết lập bằng 310% chỉ số Tấn công của SP Orochi. Đến lượt mình, vật hiến tế hồi phục 20% HP của bản thân, cung cấp 1 Quỷ hỏa và đẩy thanh hành động của SP Orochi lên 15%. Mỗi [buff_38321_1] trên sân giúp giảm 20% sát thương mà SP Orochi phải chịu.",
+      "en": "",
+      "zh": ""
+    },
+    "iconFile": ""
+  },
+  "buff_38321_2": {
+    "kind": "buff",
+    "title": {
+      "vi": "Hiến Tế",
+      "en": "",
+      "zh": ""
+    },
+    "description": {
+      "vi": "Được tính là đã bị hạ gục. Các đồng minh bị hy sinh không thể quay trở lại trạng thái ban đầu, không kích hoạt các hiệu ứng hồi sinh và cũng không thể được hồi sinh.\n",
+      "en": "",
+      "zh": ""
+    },
+    "iconFile": ""
+  },
+  "buff_38321_3": {
+    "kind": "buff",
+    "title": {
+      "vi": "Chung Yên Thẩm Phán",
+      "en": "",
+      "zh": ""
+    },
+    "description": {
+      "vi": "Khi trạng thái chiến trường này đang hoạt động, SP Orochi miễn nhiễm với các hiệu ứng xấu và những hiệu ứng đặc biệt như Trục xuất.",
+      "en": "",
+      "zh": ""
+    },
+    "iconFile": ""
+  },
+  "buff_3903_2": {
+    "kind": "buff",
+    "title": {
+      "vi": "Tinh Bộc",
+      "en": "",
+      "zh": ""
+    },
+    "description": {
+      "vi": "Gây cho toàn bộ phe địch Sát Thương Gián Tiếp bằng 72% Tấn công, và hồi phục lượng HP bằng 8% giới hạn HP của bản thân",
+      "en": "",
+      "zh": ""
+    },
+    "iconFile": "buff_3903_2.webp"
   }
 }

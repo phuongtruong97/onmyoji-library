@@ -1,9 +1,9 @@
 import {Preview,PreviewScope,type Entry} from './pve-preview';
-import manual from '@/public/pve/chinh-sua.json';
+import {teams,content,edits} from './pve-data';
 import { useEffect, useMemo, useState } from 'react';
 import { CirclePlay, ChevronDown, Clock3, Copy, ExternalLink, QrCode } from 'lucide-react';
-import content from '@/public/pve/content.json';
-import teams from '@/public/pve/teams.json';
+
+
 import soulData from '@/public/data/souls.json';
 import OniMask from '../oni-mask';
 import masters from '@/public/data/onmyoji_catalog.json';
@@ -13,7 +13,7 @@ import type { Hero } from './meta-view';
 
 type Team=typeof teams[number];
 type Lang='vi'|'en'|'zh';
-type Props={heroes:Hero[];lang:Lang;hash:string;query:string;clear:()=>void};
+type Props={heroes:Hero[];lang:Lang;hash:string;query:string;clear:()=>void;navigate:(hash:string)=>void};
 const souls=new Map(soulData.souls.map(s=>[s.id,s]));
 const normalize=(s:string)=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\s]/g,'').replace(/đ/g,'d');
 const labels={
@@ -60,11 +60,11 @@ function Build({team,lang,url}:{team:Team;lang:Lang;url:string}){
       {team.qr?<button aria-expanded={qr} onClick={()=>show(!qr)}><QrCode size={16}/>QR</button>:
         null}
     </div>:!team.warning&&<p>{text[lang][5]}</p>}
-    <div className="pv-credit">
+    {!team.id.startsWith('local-')&&<div className="pv-credit">
       <a href={url} target="_blank" rel="noreferrer">YYS Guide <ExternalLink size={13}/></a>
       {team.video&&<a href={team.video} target="_blank" rel="noreferrer"><CirclePlay size={16}/>Bilibili</a>}
       {team.credit&&<span>{team.credit}</span>}
-    </div>
+    </div>}
     {qr&&<TeamQR id={team.id} url={url} t={t}/>}
   </div>
 }
@@ -76,8 +76,6 @@ const extra:Record<number,string>={576:'Natsume & Nyanko-sensei',553:'Văn Nhân
 type Stage=typeof content[number];
 const stageLink=(c:Stage)=>'#pve/'+c.id;
 const unique=(items:Stage[],key:keyof Stage)=>items.filter((c,i)=>items.findIndex(x=>x[key]===c[key])===i);
-type Edits={content:Record<string,{description?:string|string[]}>;teams:Record<string,{note?:string|string[];speed?:string|string[]}>};
-const edits:Edits=manual;
 function edited(value:string|string[]|undefined,original:string){
   return Array.isArray(value)?value.join('\n'):value??original;
 }
@@ -87,8 +85,7 @@ function references(heroes:Hero[],lang:Lang){
   const labels={vi:['THỨC THẦN','ÂM DƯƠNG SƯ','KHẾ LINH','NGỰ HỒN'],en:['SHIKIGAMI','ONMYOJI','BONDLING','SOUL'],zh:['式神','阴阳师','契灵','御魂']}[lang];
   for(const h of heroes){
     const url='/?hero='+h.id;
-    const file=h.assets.headIconFile;
-    const avatar=file?<img alt="" src={'/head-icons/'+file}/>:h.id===613?<img alt="" src={'/portraits/'+h.assets.portraitFile}/>:<Daruma id={h.id}/>;
+    const avatar=<MemberAvatar hero={h} id={h.id}/>;
     entries.set(url,{label:labels[0],name:h.name[lang]||h.name.vi,avatar});
     if(h.name.vi){
       links.set(h.name.vi,url);
@@ -102,7 +99,7 @@ function references(heroes:Hero[],lang:Lang){
   }
   for(const b of bondData.bondlings){
     const url='/bondling?id='+b.id;
-    entries.set(url,{label:labels[2],name:b.name[lang]||b.name.vi,avatar:<img alt="" src={'/bondlings/chibi/'+b.assets.chibiFile}/>});
+    entries.set(url,{label:labels[2],name:b.name[lang]||b.name.vi,avatar:<BondIcon key={b.id} pet={b}/>});
     links.set('Khế Linh '+b.name.vi,url);
     links.set(b.name.vi+' Khế Linh',url);
   }
@@ -123,6 +120,26 @@ function references(heroes:Hero[],lang:Lang){
   const rich=(value:string)=>value.split(pattern).map((part,i)=>i%2&&links.has(part)?<Preview key={i} url={links.get(part)!}>{part}</Preview>:part);
   return {entries,rich};
 }
+function BondIcon({pet}:{pet:typeof bondData.bondlings[number]}){
+  // During local sync the source catalogue may still list PNGs already converted to WebP.
+  const {chibiFile,fullImageFile}=pet.assets;
+  const base='/bondlings/chibi/'+chibiFile.replace(/\.(png|webp)$/i,'');
+  const sources=[base+'.webp',base+'.png','/bondlings/full/'+fullImageFile.replace(/\.png$/i,'.webp')];
+  const [attempt,retry]=useState(0);
+  if(attempt>=sources.length)return <span className="pv-bond-placeholder" aria-hidden="true">{pet.name.vi[0]}</span>;
+  return <img key={attempt} src={sources[attempt]} alt="" className={attempt===2?'pv-full-bond':undefined}
+    onError={()=>retry(attempt+1)}/>;
+}
+
+function MemberAvatar({hero,id}:{hero?:Hero;id:number}){
+  const icon=hero?.assets.headIconFile||(id<0?(-id)+'a.webp':'');
+  if(icon)return <img loading="lazy" src={'/head-icons/'+icon} alt=""/>;
+  if(hero?.assets.portraitFile)return <span className="pv-portrait" data-hero={id}>
+    <img loading="lazy" alt="" src={'/portraits/'+hero.assets.portraitFile}/>
+  </span>;
+  return <Daruma id={id}/>;
+}
+
 function Daruma({id}:{id:number}){
   return <svg viewBox="0 0 80 80" aria-hidden="true">
     <circle cx="40" cy="40" r="40" fill="#ebe4cb"/>
@@ -146,8 +163,8 @@ function Squad({team,heroes,name,lang,open}:{team:Team;heroes:Map<number,Hero>;n
         <a className="pv-head" href={'/onmyoji?id='+leader.id} aria-label={leader.name.vi}>
           <img src={'/portraits/'+leader.assets.portraitFile} alt=""/>
         </a>
-        {pet&&<a className="pv-bond" title={pet.name.vi} href={'/bondling?id='+pet.id}>
-          <img src={'/bondlings/chibi/'+pet.assets.chibiFile} alt={pet.name.vi}/>
+        {pet&&<a className="pv-bond" title={pet.name.vi} aria-label={pet.name.vi} href={'/bondling?id='+pet.id}>
+          <BondIcon key={pet.id} pet={pet}/>
         </a>}
       </div>
       <Preview url={'/onmyoji?id='+leader.id}>{leader.name[lang]||leader.name.vi}</Preview>
@@ -158,17 +175,17 @@ function Squad({team,heroes,name,lang,open}:{team:Team;heroes:Map<number,Hero>;n
     </div>
     {team.members.map((m,i)=>{
       const h=heroes.get(m.id);
+      const memberName=m.alias||name(m.id);
       const href=h?'/?hero='+h.id:undefined;
-      const icon=h?.assets.headIconFile||(m.id<0?(-m.id)+'a.webp':'');
       const stats=m.stats.split(' · ').filter(part=>
         !(m.souls.includes(-2)&&/^không ngự( hồn)?$/i.test(part))&&
         !(m.souls.includes(-1)&&/^ngự lẻ$/i.test(part))
       ).join(' · ');
-      const alts='altQrSouls'in m?m.altQrSouls as number[]:undefined;
+      const alts=(m as {altQrSouls?:number[]}).altQrSouls;
       return <div className="pv-slot" key={i}>
         <div className="pv-face">
-          <a className="pv-head" href={href} aria-label={name(m.id)}>
-            {icon?<img loading="lazy" src={'/head-icons/'+icon} alt=""/>:<Daruma id={m.id}/>}
+          <a className="pv-head" href={href} aria-label={memberName}>
+            <MemberAvatar hero={h} id={m.id}/>
           </a>
           {m.souls.some(id=>id!==-2)&&<div className="pv-sets">{m.souls.map((id,j)=>{
             const s=souls.get(id);
@@ -177,7 +194,7 @@ function Squad({team,heroes,name,lang,open}:{team:Team;heroes:Map<number,Hero>;n
             </Preview>:id===-1?<span key={j} className="pv-mix" title={t[11]}><img src="/ui-theme/empty-soul-flower.webp" alt={t[11]}/></span>:null
           })}</div>}
         </div>
-        {href?<Preview url={href}>{name(m.id)}</Preview>:<span>{name(m.id)}</span>}
+        {href?<Preview url={href}>{memberName}</Preview>:<span>{memberName}</span>}
         {open&&<div className="pv-stats">
           {m.souls.some(id=>id!==-2)&&<div>{m.souls.filter(id=>id!==-2).map((id,j)=>{
             const s=souls.get(id);
@@ -200,13 +217,13 @@ const text={
   en:['Speed order','Notes','Walkthrough','Guide only, no teams yet.','Speed not specified.','No team code provided.'],
   zh:['配速','要点','通关攻略','仅有攻略，暂无阵容。','暂无配速。','暂无阵容码。']
 };
-export default function PveView({heroes,lang,hash,query,clear}:Props){
+export default function PveView({heroes,lang,hash,query,clear,navigate}:Props){
   const [,cat,id]=hash.split('/');
   const stage=content.find(c=>c.id===cat)??content[0];
-  const groups=unique(content,'group');
-  const section=content.filter(c=>c.group===stage.group);
-  const chapters=unique(section,'chapter');
-  const variants=section.filter(c=>c.chapter===stage.chapter);
+  const groups=unique(content,'groupKey');
+  const section=content.filter(c=>c.groupKey===stage.groupKey);
+  const chapters=unique(section,'chapterKey');
+  const variants=section.filter(c=>c.chapterKey===stage.chapterKey);
   const t=labels[lang],u=text[lang];
   const map=useMemo(()=>new Map(heroes.map(h=>[h.id,h])),[heroes]);
   const {entries,rich}=useMemo(()=>references(heroes,lang),[heroes,lang]);
@@ -214,13 +231,16 @@ export default function PveView({heroes,lang,hash,query,clear}:Props){
   const match=(id:number)=>normalize([name(id),...Object.values(map.get(id)?.name||{}),map.get(id)?.rarity,id].join(' ')).includes(normalize(query));
   const selected=stage.heroes.includes(Number(id))?Number(id):0;
   const pool=teams.filter(r=>r.cat===stage.id);
-  const filtered=pool.filter(row=>row.members.some(m=>match(m.id))&&(!selected||row.members.some(m=>m.id===selected)));
+  const filtered=pool.filter(row=>row.members.some(m=>match(m.id)||normalize(m.alias||'').includes(normalize(query)))&&(!selected||row.members.some(m=>m.id===selected)));
   const [expanded,expand]=useState('');
   const others=query?content.filter(s=>s!==stage&&s.heroes.some(match)):[];
   const category=(c:Stage,key:'group'|'chapter'|'variant')=>{
     const zh=c.zh.split(' / ');
     return <a href={stageLink(c)} key={c.id} aria-current={c[key]===stage[key]?'page':undefined}
-      onClick={()=>{clear();expand('')}}>{lang==='zh'?zh[key==='group'?0:key==='chapter'&&c.variant?zh.length-2:zh.length-1]:c[key]}</a>
+      onClick={e=>{
+        if(e.ctrlKey||e.metaKey||e.altKey||e.shiftKey||e.button!==0)return;
+        e.preventDefault();clear();expand('');navigate(stageLink(c));
+      }}>{lang==='zh'?zh[key==='group'?0:key==='chapter'&&c.variant?zh.length-2:zh.length-1]:c[key]}</a>
   }
   return <PreviewScope entries={entries} lang={lang} key={hash}><section className="pv-pane">
     <div className="meta-heading">
@@ -230,7 +250,7 @@ export default function PveView({heroes,lang,hash,query,clear}:Props){
     <nav className="pv-nav" aria-label={t[1]}>
       <div>{groups.map(c=>category(c,'group'))}</div>
       {chapters.length>1&&<div>
-        {stage.group==='Bí Văn'&&<strong>{u[2]}</strong>}
+        {stage.groupKey==='Bí Văn'&&<strong>{u[2]}</strong>}
         {chapters.map(c=>category(c,'chapter'))}
       </div>}
       {variants.length>1&&<div>{variants.map(c=>category(c,'variant'))}</div>}
@@ -243,7 +263,7 @@ export default function PveView({heroes,lang,hash,query,clear}:Props){
       </details>
       <div className="pv-summary">
         <strong>{stage.vi} · {filtered.length} {t[2]}</strong>
-        {stage.heroes.length>0&&<select value={selected} aria-label={t[15]} onChange={e=>{clear();expand('');location.hash=stageLink(stage)+(e.target.value==='0'?'':'/'+e.target.value)}}>
+        {stage.heroes.length>0&&<select value={selected} aria-label={t[15]} onChange={e=>{clear();expand('');navigate(stageLink(stage)+(e.target.value==='0'?'':'/'+e.target.value))}}>
           <option value={0}>{t[15]}</option>
           {[...stage.heroes].sort((a,b)=>name(a).localeCompare(name(b),'vi')).map(id=><option value={id} key={id}>{name(id)}</option>)}
         </select>}

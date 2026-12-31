@@ -16,19 +16,19 @@
     {
       "key": "atk",
       "label": "CÔNG",
-      "value": 3082,
+      "value": 3377,
       "grade": "S"
     },
     {
       "key": "hp",
       "label": "MÁU",
-      "value": 9114,
+      "value": 9912,
       "grade": "C"
     },
     {
       "key": "def",
       "label": "THỦ",
-      "value": 353,
+      "value": 384,
       "grade": "C"
     },
     {
@@ -67,7 +67,7 @@
         "zh": "你们，没有活着的意义。"
       },
       "description": {
-        "vi": "Sử dụng Đại Thái Đao tấn công mục tiêu kẻ địch, gây sát thương bằng 125% Tấn công.",
+        "vi": "Sử dụng Đại Thái Đao tấn công mục tiêu kẻ địch, gây sát thương bằng 100% Tấn công.",
         "en": "Uses her long katana to attack one target, dealing damage equal to 125%of her ATK.",
         "zh": "使用大太刀攻击敌方目标，造成攻击125%伤害。"
       },
@@ -183,7 +183,7 @@
         "zh": "源氏的怒火与裁决。"
       },
       "description": {
-        "vi": "Kéo Đại Thái Đao ra từ kẽ hở xé rách thời không, dốc toàn lực chém xuống mục tiêu kẻ địch gây sát thương bằng 295% Tấn công. Khi hạ gục kẻ địch không phải vật triệu hồi nhận thêm lượt mới, nhưng không kích hoạt khóa, trong lượt mới Trảm Không Viêm có thể thi triển miễn phí, đồng thời nhận trạng thái Hơi Thở Xích Ảnh, tăng 15% sát thương, giới hạn 0%.",
+        "vi": "Kéo Đại Thái Đao ra từ kẽ hở xé rách thời không, dốc toàn lực chém xuống mục tiêu kẻ địch gây sát thương bằng 295% Tấn công.",
         "en": "Draws her blade from the rift where the space is torn open and channels all of her power to slash one enemy, dealing damage equal to 295% of her ATK. When the attack KO's a non-summoned enemy entity, she gains a new turn that does not trigger Locked; using Slashing Flame costs no orbs in the new turn; also gains Crimson Breath status, increasing her damage by 15% to a max of 0% increased.",
         "zh": "从撕裂时空的裂隙之间拔出大太刀，全力砍击对敌方目标造成攻击295%伤害。击败非召唤物的敌人时获得新的回合，但不触发锁定，新回合中斩空炎将可免消耗施放，且获得赤影之息状态，提升15%伤害，上限0%。"
       },
@@ -223,6 +223,31 @@
       ],
       "orbCost": 3,
       "iconFile": "3283.webp"
+    },
+    {
+      "id": 3284,
+      "number": 4,
+      "variantOrder": 0,
+      "parentSkillId": null,
+      "maxLevel": 1,
+      "name": {
+        "vi": "Truy Liệp Tân Chương",
+        "en": "",
+        "zh": ""
+      },
+      "intro": {
+        "vi": "",
+        "en": "",
+        "zh": ""
+      },
+      "description": {
+        "vi": "Sát thương gánh chịu giảm 40%; nếu không ở trạng thái [tips_17], khi chịu hiệu quả khống chế có 50% xác suất miễn nhiễm. Khi kích hoạt hiệu quả này sẽ phản công (giới hạn 1 lần mỗi hiệp)\n[Liên kết chuyển đổi] Chỉ có hiệu lực đối với các Thức thần phẩm giai khác được liên kết. Có thể thi triển sau khi bất kỳ mục tiêu không phải vật triệu hồi nào tử trận. Chuyển đổi thành Yêu Đao Cơ · Phi Dạ Liệp Nhận được liên kết, khi ra trận nhận 1 hiệp, tăng 100% sát thương bạo kích và lập tức gắn [buff_5931_1]cho mục tiêu địch có HP thấp nhất.",
+        "en": "",
+        "zh": ""
+      },
+      "upgrades": [],
+      "orbCost": 0,
+      "iconFile": "3284.webp"
     }
   ],
   "assets": {

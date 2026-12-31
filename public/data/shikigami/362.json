@@ -163,8 +163,33 @@
           }
         }
       ],
-      "orbCost": 1,
+      "orbCost": 0,
       "iconFile": "3622.webp"
+    },
+    {
+      "id": 36221,
+      "number": 2,
+      "variantOrder": 1,
+      "parentSkillId": 3622,
+      "maxLevel": 1,
+      "name": {
+        "vi": "Xuân Cáo",
+        "en": "",
+        "zh": ""
+      },
+      "intro": {
+        "vi": "",
+        "en": "",
+        "zh": ""
+      },
+      "description": {
+        "vi": "Nơi làn gió xuân thổi qua, vạn vật đều bừng tỉnh sức sống. Tất cả đồng minh được tăng 25% sát thương gây ra, đồng thời chỉ số Tốc độ được tăng thêm 20.",
+        "en": "",
+        "zh": ""
+      },
+      "upgrades": [],
+      "orbCost": 0,
+      "iconFile": "36221.webp"
     },
     {
       "id": 3623,
@@ -183,7 +208,7 @@
         "zh": "山巅的冰雪，不会融化。"
       },
       "description": {
-        "vi": "Hóa thành ngọn giáo băng giá buốt xâm nhập mục tiêu kẻ địch, gây sát thương bằng 450% Phòng Thủ, khiến kẻ đó rơi vào trạng thái [tips_3621]. Bản thân nhận [buff_3622_1], nếu mất [buff_3622_1] sẽ kết thúc [tips_3621]. \n[tips_7]: Nhận Thiền Dực.\nKhi phe địch có mục tiêu [tips_3621], không thể thi triển kỹ năng này.",
+        "vi": "Hóa thành ngọn giáo băng giá buốt xâm nhập mục tiêu kẻ địch, gây sát thương bằng 450% Phòng Thủ, khiến kẻ đó rơi vào trạng thái [tips_3621]. Bản thân nhận [buff_3622_1], nếu mất [buff_3622_1] sẽ kết thúc [tips_3621]. \nKhi phe địch có mục tiêu [tips_3621], không thể thi triển kỹ năng này.",
         "en": "Turns into a cold ice lancer to attack 1 enemy, dealing damage equal to 100% of her ATK and causes them to be [tips_3621]. She gains [buff_3622_1]. [tips_3621] ends when she loses [buff_3622_1]. Upper Hand: Gains Thin Ice.\nThe skill cannot be used if there's a [tips_3621] enemy on the battlefield.",
         "zh": "化作凛冽的冰枪侵袭敌方目标，造成攻击100%伤害，使其[tips_3621]。自身获得[buff_3622_1]，若失去[buff_3622_1]则结束[tips_3621]。先机：获得蝉翼。\n敌方存在[tips_3621]目标时，无法施放此技能。"
       },
@@ -191,7 +216,7 @@
         {
           "level": 2,
           "text": {
-            "vi": "Sương Đông đính kèm khóa vị trí Thanh Hành Động",
+            "vi": "[tips_3621] đính kèm khóa vị trí Thanh Hành Động",
             "en": "Frostbound also inflicts Move Bar-locking effect.",
             "zh": "霜冻附加行动条位置锁定"
           }
@@ -199,7 +224,7 @@
         {
           "level": 3,
           "text": {
-            "vi": "Lượng Lá chắn Thiền Dực tăng lên 585% Phòng Thủ",
+            "vi": "Lượng Lá chắn [buff_3622_1] tăng lên 585% Phòng Thủ",
             "en": "Increases Thin Ice's shield volume to 135% of her ATK.",
             "zh": "蝉翼护盾量增加至攻击135%"
           }
@@ -207,7 +232,7 @@
         {
           "level": 4,
           "text": {
-            "vi": "Khi Thiền Dực tồn tại, nhận 100% kháng Bạo kích",
+            "vi": "Khi [buff_3622_1] tồn tại, nhận 100% Kháng Bạo kích",
             "en": "Thin Ice grants 100% Crit RES.",
             "zh": "蝉翼存在时，获得100%暴击抵抗"
           }
@@ -215,7 +240,7 @@
         {
           "level": 5,
           "text": {
-            "vi": "Tiên Cơ: Nhận Thiền Dực",
+            "vi": "[tips_7]: Nhận [buff_3622_1]",
             "en": "Upper Hand: Gains Thin Ice.",
             "zh": "先机：获得蝉翼"
           }

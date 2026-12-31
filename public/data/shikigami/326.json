@@ -16,25 +16,25 @@
     {
       "key": "atk",
       "label": "CÔNG",
-      "value": 2787,
+      "value": 3082,
       "grade": "A"
     },
     {
       "key": "hp",
       "label": "MÁU",
-      "value": 10254,
+      "value": 11393,
       "grade": "B"
     },
     {
       "key": "def",
       "label": "THỦ",
-      "value": 437,
+      "value": 485,
       "grade": "B"
     },
     {
       "key": "speed",
       "label": "TỐC ĐỘ",
-      "value": 99,
+      "value": 109,
       "grade": "C"
     },
     {
@@ -67,7 +67,7 @@
         "zh": "以吾之铃，护此一方。"
       },
       "description": {
-        "vi": "Rung chuông ban phúc, phái 1 con cáo ngẫu nhiên tấn công mục tiêu kẻ địch, gây sát thương bằng 95% Tấn công, và có 100% [tips_2] đính kèm cho kẻ đó một trong các hiệu ứng [tips_104], [tips_105], [tips_106], [tips_117], duy trì 1 lượt.",
+        "vi": "Rung chuông ban phúc, phái 1 con cáo ngẫu nhiên tấn công mục tiêu kẻ địch, gây sát thương bằng 95% Tấn công, và có 50% [tips_2] đính kèm cho kẻ đó một trong các hiệu ứng [tips_104], [tips_105], [tips_106], [tips_117], duy trì 1 lượt.",
         "en": "Rings her blessing bell to send out 1 random fox and attack 1 enemy, dealing damage equal to 95% of her ATK, with a 100% [tips_2] of inflicting [tips_104], [tips_105], [tips_106], or [tips_117] lasting 1 turn.",
         "zh": "摇响赐福的铃铛，派出随机1只狐狸攻击敌方目标，造成攻击95%伤害，并有100%[tips_2]为其附加[tips_104]、[tips_105]、[tips_106]、[tips_117]其中之一，持续1回合。"
       },
@@ -125,7 +125,7 @@
         "zh": "吾所希冀的，是人类在阳光下得以安稳。"
       },
       "description": {
-        "vi": "[tips_11]\nTạo ra Nhật Diệu kết giới tồn tại trong 1 hiệp. Trong thời gian này, toàn bộ đồng đội tăng 20 điểm tốc độ và 20% kháng hiệu ứng.\nMỗi khi kết thúc hiệp của đồng đội, khiến đồng đội khác ở vị trí đứng đầu thanh hành động được tăng 25% thanh hành động, đồng thời có 100% xác suất xua tan 1 trạng thái debuff hoặc [tips_3] mà đồng đội đó đang mang.",
+        "vi": "[tips_11]\nTạo ra Nhật Diệu kết giới tồn tại trong 1 hiệp. Trong thời gian này, toàn bộ đồng đội tăng 20 điểm tốc độ và 20% kháng hiệu ứng.\nMỗi khi kết thúc hiệp của đồng đội, khiến đồng đội khác ở vị trí đứng đầu thanh hành động được tăng 20% thanh hành động.",
         "en": "[tips_11]。\n创造存在1回合的日曜结界，此期间，友方全体提升20点速度、20%效果抵抗。\n每当友方回合结束后，使行动条最前端的另一友方增加25%行动条，并有100%概率驱散其带有的1个减益状态或[tips_3]。",
         "zh": "[tips_11]。\n创造存在1回合的日曜结界，此期间，友方全体提升20点速度、20%效果抵抗。\n每当友方回合结束后，使行动条最前端的另一友方增加25%行动条，并有100%概率驱散其带有的1个减益状态或[tips_3]。"
       },
@@ -133,7 +133,7 @@
         {
           "level": 2,
           "text": {
-            "vi": "Khi phe ta tăng Thanh Hành Động, 40% xác suất giải trừ 1 trạng thái tiêu cực hoặc [tips_3] kẻ đó mang",
+            "vi": "Khi phe ta tăng Thanh Hành Động, 40% xác suất [tips_8] 1 trạng thái bất lợi hoặc [tips_3] kẻ đó mang",
             "en": "When the Move Bar of an ally is raised, has a (n) 40% chance of dispelling a debuff or [tips_3] on them.",
             "zh": "友方增加行动条时，40%概率驱散其带有的1个减益状态或[tips_3]"
           }
@@ -141,7 +141,7 @@
         {
           "level": 3,
           "text": {
-            "vi": "Xác suất giải trừ tăng lên 60%",
+            "vi": "Xác suất [tips_8] tăng lên 60%",
             "en": "Increases dispelling chance to 60%.",
             "zh": "驱散概率增至60%"
           }
@@ -149,7 +149,7 @@
         {
           "level": 4,
           "text": {
-            "vi": "Xác suất giải trừ tăng lên 100%",
+            "vi": "Xác suất [tips_8] tăng lên 100%",
             "en": "Increases dispelling chance to 100%.",
             "zh": "驱散概率增至100%"
           }
@@ -183,7 +183,7 @@
         "zh": "黑夜来临之际，希望依旧永存。"
       },
       "description": {
-        "vi": "Tạo ra Kết giới Nguyệt Ảnh tồn tại trong 1 lượt, trong thời gian này, toàn bộ phe ta tăng 30% Tấn công, 30% Phòng thủ; bản thân tăng thêm 30 điểm Tốc độ và 30% Kháng Hiệu Ứng.\nSau khi lượt của kẻ địch kết thúc, dùng [Hồ Linh] tấn công kẻ địch đó, không kích hoạt Ngự Hồn và Nội tại của kẻ đó, đồng thời thời gian duy trì trạng thái tiêu cực kèm theo tăng lên 2 lượt.\n[tips_7]: Thi triển [Hồ Thụ · Nguyệt Ảnh Giới].",
+        "vi": "Tạo ra Kết giới Nguyệt Ảnh tồn tại trong 1 lượt, trong thời gian này, toàn bộ phe ta tăng 20% Tấn công, 20% Phòng Thủ.\nSau khi lượt của kẻ địch kết thúc, dùng [Hồ Linh] tấn công kẻ địch đó, không kích hoạt Ngự Hồn và Nội tại của kẻ đó, đồng thời thời gian duy trì trạng thái tiêu cực kèm theo tăng lên 2 lượt.\n[tips_7]: Thi triển [Hồ Thụ · Nguyệt Ảnh Giới].",
         "en": "Creates a moonlit realm that lasts 1 turn. While the realm is active, increases the ATK and DEF of all allies by 30% and her own SPD and Effect RES by 30%.\nAt the end of an enemy's turn, attacks the enemy with her Fox Bell. The attack doesn't trigger their Soul effects or passive skills, and increases the duration of the debuffs affecting them to 2 turns.\n[tips_7]: Uses Moonlit Fox Realm.",
         "zh": "创造存在1回合的月影结界，此期间，友方全体提升30%攻击、30%防御；自身额外增加30速度和30%效果抵抗。\n敌方回合结束后，使用[狐铃]攻击该敌方，不触发其御魂及被动，并且附带的减益效果持续时间增至2回合。\n[tips_7]：施放[狐狩·月影界]。"
       },

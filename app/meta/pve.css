@@ -53,6 +53,12 @@
 .pv-face{position:relative;width:min(var(--face),82%);aspect-ratio:1;margin:0 auto 14px}
 .pv-head,.pv-bond,.pv-sets>*{border-radius:50%;overflow:hidden;display:block;box-shadow:0 2px 5px #72552c36,0 0 0 1.5px #b99952;background:#ede9d0;border:2px solid #fffae3}
 .pv-head{height:100%}
+.pv-portrait{display:block;overflow:hidden;border-radius:50%;width:100%;height:100%;background:#ede9d0}
+.pv-popover header>.pv-portrait{width:48px;height:48px;flex-shrink:0}
+.pv-portrait img{display:block;width:100%;height:100%;object-fit:cover}
+.pv-portrait:is([data-hero="410"],[data-hero="411"],[data-hero="412"]) img{transform:translate(-5%,5%) scale(2.05)}
+.pv-portrait[data-hero="413"] img{transform:translate(-2%,10%) scale(1.55)}
+.pv-portrait[data-hero="499"] img{transform:translate(-2%,12%) scale(1.7)}
 .pv-head img,.pv-face svg,.pv-sets img,.pv-bond img{width:100%;height:100%;object-fit:cover}
 .pv-leader .pv-head{position:relative}
 .pv-leader .pv-head img{position:absolute;top:50%;left:50%;height:auto;width:370%;max-width:none;transform:translate(-60%,-33%)}
@@ -66,7 +72,11 @@
 .pv-sets:has(>:nth-child(3))>*{width:44%;margin-bottom:0}
 .pv-sets:has(>:nth-child(3))>*+*{margin-left:-9%}
 .pv-bond,.pv-sets{position:absolute;bottom:-6%;right:-6%;width:42%;aspect-ratio:1}
-.pv-bond img{object-fit:contain}
+.pv-bond img{display:block;object-fit:contain}
+.pv-bond img.pv-full-bond{transform:none;object-fit:cover}
+.pv-bond-placeholder{display:grid;place-items:center;border-radius:50%;background:#ede9d0;color:#245749;font-weight:700}
+.pv-bond .pv-bond-placeholder{width:100%;height:100%}
+.pv-popover header>.pv-bond-placeholder{width:48px;height:48px;flex-shrink:0}
 .pv-sets{display:flex;align-items:end;justify-content:end;width:57%;aspect-ratio:auto}
 .pv-sets>*{width:72%;aspect-ratio:1;display:grid;place-items:center;flex-shrink:0;border-width:1px}
 .pv-sets>*+*{width:49%;margin-left:-16%;margin-bottom:-5%}
@@ -111,7 +121,8 @@
 .pv-sets .pv-reference{padding:0}
 .pv-sets .pv-reference:hover,.pv-sets .pv-reference:focus-visible{transform:scale(1.14);z-index:2}
 .pv-sets .pv-mix{border:none;background:transparent;box-shadow:none;overflow:visible}
-.pv-sets .pv-mix img{object-fit:contain;filter:drop-shadow(0 1px 1px #70491b3b)}
+/* The flower occupies 870 of 1254 px in the transparent source. */
+.pv-sets .pv-mix img{object-fit:contain;transform:scale(1.45);pointer-events:none;filter:drop-shadow(0 1px 1px #70491b3b)}
 .pv-popover.recommend-soul-tooltip{pointer-events:auto;z-index:10000;box-sizing:border-box;width:min(310px,calc(100vw - 20px));max-height:calc(100dvh - 20px);overflow:auto;overscroll-behavior:contain;line-height:1.45;font-family:inherit}
 .pv-popover header{padding-right:34px}
 .pv-popover:has(.pv-close) header{padding-right:72px}

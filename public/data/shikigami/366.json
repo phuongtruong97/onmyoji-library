@@ -67,7 +67,7 @@
         "zh": "脸上的面具，还摘得下来吗？"
       },
       "description": {
-        "vi": "Mặt nạ vỡ bay ra, gây lượng sát thương gián tiếp bằng 125% tấn công cho mục tiêu kẻ địch.",
+        "vi": "Mặt nạ vỡ bay ra, gây lượng sát thương gián tiếp bằng 100% tấn công cho mục tiêu kẻ địch.",
         "en": "Casts a broken mask at 1 enemy, dealing indirect damage equal to 125% of her ATK.",
         "zh": "破碎的面具飞出，对敌方目标造成攻击125%的间接伤害。"
       },
@@ -125,7 +125,7 @@
         "zh": "我再也不会把自己弄丢了。"
       },
       "description": {
-        "vi": "Khi mục tiêu không phải vật triệu hồi tử trận, ngưng tụ linh hồn của chúng hóa thành [buff_3661_1]. Khi chịu sát thương chí tử, bước vào tư thế [buff_3664_1].\n[Thi triển] Có thể [Thi Triển] khi tích lũy thu thập không ít hơn 4 tấm [buff_3661_1], gỡ bỏ Nhất Tuyến Mục của mục tiêu kẻ địch, bước vào tư thế [buff_3664_1]. Sau Khi thi triển nhận lượt mới.",
+        "vi": "Khi mục tiêu không phải vật triệu hồi tử trận, ngưng tụ linh hồn của chúng hóa thành [buff_3661_1]. Khi chịu sát thương chí tử, bước vào tư thế [buff_3664_1].\n[Thi triển] Có thể thi triển khi tích lũy thu thập không ít hơn 4 tầng [buff_3661_1], gỡ bỏ [buff_3663_2] của mục tiêu kẻ địch, bước vào tư thế [buff_3664_1]. ",
         "en": "When a non-summoned entity is KO'd, converges their soul into a [buff_3661_1]. When she takes lethal damage, she becomes [buff_3664_1].\nActive skill: Can use when she has collected at least 4 [buff_3661_1]s. Removes the Watchful Eye on the enemy and she becomes [buff_3664_1]. Grants a new turn after using the skill.",
         "zh": "非召唤物的目标阵亡时，凝聚其灵魂化作[buff_3661_1]。受到致命伤害时，进入[buff_3664_1]姿态。\n【施放】累计收集不少于4张[buff_3661_1]时可施放，移除敌方目标的一线目，进入[buff_3664_1]姿态。施放后获得新回合。"
       },
@@ -133,7 +133,7 @@
         {
           "level": 2,
           "text": {
-            "vi": "Ở trạng thái Hắc Quang, mỗi tấm Vị Diện tăng 5 điểm tốc độ cho toàn thể đồng minh.",
+            "vi": "Ở trạng thái [buff_3664_1], mỗi tấng [buff_3661_1] tăng 5 điểm tốc độ cho toàn thể đồng minh.",
             "en": "When she's Darkened, each Void Mask increases the SPD of all allies by 5.",
             "zh": "黑光姿态下，每张未面为全体友方增加5点速度"
           }
@@ -141,7 +141,7 @@
         {
           "level": 3,
           "text": {
-            "vi": "Mỗi tấm Vị Diện bổ sung 1 đoạn sát thương cho [Luân Hồi Nhất Tức].",
+            "vi": "Mỗi tầng [buff_3661_1] bổ sung 1 đoạn sát thương cho [Luân Hồi Nhất Tức].",
             "en": "Each Void Mask adds a strike to Recurrence Strike.",
             "zh": "每张未面为[轮回一息]追加1段伤害"
           }
@@ -149,7 +149,7 @@
         {
           "level": 4,
           "text": {
-            "vi": "Nếu cho đến khi bắt đầu lượt sau vẫn không nhận Vị Diện, sẽ nhận 1 tấm Vị Diện khi kết thúc lượt sau.",
+            "vi": "Nếu cho đến khi bắt đầu lượt sau vẫn không nhận [buff_3661_1], sẽ nhận 1 tấng [buff_3661_1] khi kết thúc lượt sau.",
             "en": "If she hasn't collected any Void Masks until the start of her next turn, she collects a Void Mask at the end of her next turn.",
             "zh": "若直到下回合开始时未获得未面，则下回合结束时获得1张未面"
           }
@@ -157,7 +157,7 @@
         {
           "level": 5,
           "text": {
-            "vi": "Sau Khi thi triển nhận lượt mới.",
+            "vi": "Sau khi thi triển nhận lượt mới.",
             "en": "Grants a new turn after using the skill",
             "zh": "施放后获得新回合"
           }
@@ -183,7 +183,7 @@
         "zh": "梦境的尽头，我邀请自己共舞。"
       },
       "description": {
-        "vi": "Nở rộ giấc mộng, [buff_3663_2] ám nhập mục tiêu kẻ địch, đồng thời tăng 25% thanh hành động cho toàn thể đồng minh. Nếu kẻ địch đã bị [buff_3663_2] ám nhập, đốt cháy trước rồi mới ám nhập lại, lặp lại ám nhập phong ấn bị động cho đến khi kết thúc lượt tiếp theo của Menreiki Không Tướng.",
+        "vi": "Nở rộ giấc mộng, [buff_3663_2] ám nhập mục tiêu kẻ địch, đồng thời tăng 25% thanh hành động cho toàn thể đồng minh. Nếu kẻ địch đã bị [buff_3663_2] ám nhập, đốt cháy trước rồi mới ám nhập lại.",
         "en": "Opens up a dreamland, inflicts [buff_3663_2] on 1 enemy and raises the Move Bar of all allies by 25%. If the enemy is already inflicted with [buff_3663_2], ignites it before inflicting it on the enemy again. Inflicting it on the same enemy also seals their passive skills until the end of Void Menreiki's next turn.",
         "zh": "绽开梦境，[buff_3663_2]附身敌方目标，并为全体友方增加25%行动条。若敌方被[buff_3663_2]附身，先引燃再重新附身，重复附身封印被动直到空相面灵气下一回合结束。"
       },
@@ -191,7 +191,7 @@
         {
           "level": 2,
           "text": {
-            "vi": "Khi bắt đầu lượt, khắc vết oán hận tương đương 131% tấn công của bản thân vào Nhất Tuyến Mục.",
+            "vi": "Khi bắt đầu lượt, khắc Oán Ngân tương đương 131% tấn công của bản thân vào [buff_3663_2]",
             "en": "At the start of the turn, mark Rancor equal to 131% of her ATK to the Watchful Eye.",
             "zh": "回合开始时，将等同于自身攻击131%的怨痕印刻于一线目中"
           }
@@ -199,7 +199,7 @@
         {
           "level": 3,
           "text": {
-            "vi": "Khắc vết oán hận tương đương 20% sát thương do đồng minh gây ra vào Nhất Tuyến Mục.",
+            "vi": "Khắc Oán Ngân tương đương 20% sát thương do đồng minh gây ra vào [buff_3663_2].",
             "en": "20% of the damage dealt by allies is marked as Rancor in the Watchful Eye.",
             "zh": "将等同于友方造成伤害的20%的怨痕印刻于一线目中"
           }
@@ -207,7 +207,7 @@
         {
           "level": 4,
           "text": {
-            "vi": "Khi chịu sát thương, khắc 30% sát thương này vào Nhất Tuyến Mục đồng thời giảm nhẹ.",
+            "vi": "Khi chịu sát thương, khắc 30% sát thương này vào [buff_3663_2] đồng thời giảm nhẹ.",
             "en": "When taking damage, marks 30% of the damage taken as Rancor in the Watchful Eye.",
             "zh": "受到伤害时，将此伤害的30%印刻于一线目中并减免"
           }
@@ -215,7 +215,7 @@
         {
           "level": 5,
           "text": {
-            "vi": "Khi Nhất Tuyến Mục lặp lại ám nhập cùng một mục tiêu, khiến bị động của mục tiêu mất hiệu lực cho đến khi kết thúc lượt tiếp theo của Menreiki Không Tướng, và không thể bị giải trừ.",
+            "vi": "Khi [buff_3663_2] lặp lại ám nhập cùng một mục tiêu, khiến bị động của mục tiêu mất hiệu lực cho đến khi kết thúc lượt tiếp theo của Không Tướng Diện Linh Khí, và không thể bị giải trừ.",
             "en": "When Watchful Eye is inflicted on the same target, causes their passive skills to fail until the end of Void Menreiki's next turn. This cannot be dispelled.",
             "zh": "一线目重复附身同一目标时，使其被动失效直到空相面灵气下一回合结束，且不可被驱散"
           }
@@ -223,6 +223,31 @@
       ],
       "orbCost": 3,
       "iconFile": "3663.webp"
+    },
+    {
+      "id": 36631,
+      "number": 3,
+      "variantOrder": 1,
+      "parentSkillId": 3663,
+      "maxLevel": 1,
+      "name": {
+        "vi": "Luân Hồi Nhất Kích",
+        "en": "",
+        "zh": ""
+      },
+      "intro": {
+        "vi": "",
+        "en": "",
+        "zh": ""
+      },
+      "description": {
+        "vi": "Không Tương Diện Linh Khí tấn công kẻ dịch, gây sát thương gián tiếp bằng 63% Tấn Công. Nếu mục tiêu bị hạ gục, tiếp tục tấn công mục tiêu có HP thấp nhất.",
+        "en": "",
+        "zh": ""
+      },
+      "upgrades": [],
+      "orbCost": 0,
+      "iconFile": "36631.webp"
     }
   ],
   "assets": {

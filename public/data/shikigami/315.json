@@ -16,26 +16,26 @@
     {
       "key": "atk",
       "label": "CÔNG",
-      "value": 3216,
+      "value": 3484,
       "grade": "S"
     },
     {
       "key": "hp",
       "label": "MÁU",
-      "value": 8545,
-      "grade": "D"
+      "value": 9684,
+      "grade": "C"
     },
     {
       "key": "def",
       "label": "THỦ",
-      "value": 331,
-      "grade": "D"
+      "value": 375,
+      "grade": "C"
     },
     {
       "key": "speed",
       "label": "TỐC ĐỘ",
-      "value": 112,
-      "grade": "A"
+      "value": 122,
+      "grade": "S"
     },
     {
       "key": "crit",
@@ -67,7 +67,7 @@
         "zh": "风啊，请听命于我！"
       },
       "description": {
-        "vi": "Tụ gió tạo thành vũ nhẫn xoay tròn tấn công mục tiêu kẻ địch, gây sát thương bằng 125% Tấn công.",
+        "vi": "Tụ gió tạo thành vũ nhẫn xoay tròn tấn công mục tiêu kẻ địch, gây sát thương bằng 100% Tấn công.",
         "en": "Forms the wind into a vortex of feathers to assault the enemy, dealing damage equal to 125% of his ATK.",
         "zh": "聚风形成旋转羽刃攻击敌方目标，造成攻击125%伤害。"
       },
@@ -125,7 +125,7 @@
         "zh": "吾必定成为崇天高云最强之羽翼。"
       },
       "description": {
-        "vi": "Khi thi triển kỹ năng tiến hành tấn công, nếu gây sát thương trùng lặp lên cùng một mục tiêu, sát thương kỹ năng tăng dần từng đòn 10%.\nKhi gánh chịu [tips_3], nhận [buff_3152_1], duy trì 2 lượt.",
+        "vi": "Khi thi triển kỹ năng tiến hành tấn công, nếu gây sát thương trùng lặp lên cùng một mục tiêu, sát thương kỹ năng tăng dần từng đòn 10%.\nKhi gánh chịu [tips_3], nhận [buff_3152_1], duy trì 2 lượt. Khi gây sát thương, nhận 1 tầng [buff_3152_2](Tối đa 80 tầng). Với mỗi 40 tầng [buff_3152_2], Quỷ Hỏa tiêu hao của [Vũ Nhẫn Chi Phong] giảm 1.",
         "en": "When he attacks with his skill, increases the damage from the skill by 10% for each consecutive amount of damage dealt to the same target.\nGains [buff_3152_1] lasting 2 turns when inflicted with a [tips_3].",
         "zh": "施放技能进行攻击时，若对同一目标重复造成伤害，则技能伤害逐次递增10%。\n承受[tips_3]时，获得[buff_3152_1]，持续2回合。"
       },
@@ -150,7 +150,7 @@
         "zh": "将这风之力，化作吾之利刃！"
       },
       "description": {
-        "vi": "Triệu hồi cuồng phong tạo thành vòng xoáy vũ nhẫn tấn công mục tiêu kẻ địch 5 lần, mỗi lần gây sát thương bằng 50% Tấn công, và căn cứ theo số lượng kẻ địch khác, phân tách ra tối đa 2 cuồng phong nhỏ, tấn công ngẫu nhiên mục tiêu kẻ địch khác, mỗi cuồng phong gây sát thương bằng 50% Tấn công. Mỗi khi có 1 kẻ địch không phải vật triệu hồi tử trận, số đòn tấn công ban đầu tăng 2 lần, tăng tối đa 4 lần.",
+        "vi": "Triệu hồi cuồng phong tạo thành vòng xoáy vũ nhẫn tấn công mục tiêu kẻ địch 5 lần, mỗi lần gây sát thương bằng 40% Tấn công, và căn cứ theo số lượng kẻ địch khác, phân tách ra tối đa 2 cuồng phong nhỏ, tấn công ngẫu nhiên mục tiêu kẻ địch khác, mỗi cuồng phong gây sát thương bằng 40% Tấn công. ",
         "en": "Commands a hurricane to rain blades onto 1 enemy and inflict 5 continuous strikes, dealing damage equal to 50% of his ATK on each strike. The hurricane then splits into up to 2 small hurricanes based on the number of enemies to inflict random strikes on other enemies, dealing damage equal to 50% of his ATK on each strike. Each non-summoned enemy entity KO'd increases the starting strikes by 2, up to 4 strikes.",
         "zh": "召唤飓风形成羽刃旋涡攻击敌方目标5次，每次造成攻击50%伤害，并根据其他敌方数量，分裂出至多2个小型飓风，随机攻击其他敌方目标，每个造成攻击50%伤害。每有1名非召唤物的敌方阵亡，初始攻击次数增加2次，最多增加4次。"
       },
@@ -182,7 +182,7 @@
         {
           "level": 5,
           "text": {
-            "vi": "Hiệu ứng duy nhất, mỗi khi có 1 kẻ địch không phải vật triệu hồi tử trận, số đòn tấn công ban đầu tăng 2 lần, tăng tối đa 4 lần.",
+            "vi": "[tips_11] Mmỗi khi có 1 kẻ địch không phải vật triệu hồi tử trận, số đòn tấn công ban đầu tăng 2 lần, tăng tối đa 4 lần.",
             "en": "Effective effect. Each non-summoned enemy entity KO'd increases the starting strikes by 2, up to 4 strikes.",
             "zh": "唯一效果，每有1名非召唤物的敌方阵亡，初始攻击次数增加2次，最多增加4次。"
           }

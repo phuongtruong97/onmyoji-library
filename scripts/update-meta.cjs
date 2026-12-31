@@ -18,14 +18,26 @@ function readTiers(){
 }
 
 async function collectTiers(page){
-  await page.goto(ranking,{waitUntil:'domcontentloaded',timeout:60000});
-  await page.waitForFunction(()=>document.body.innerText.includes('受制于') &&
-    document.querySelectorAll('table tbody tr a[href*="/shishen/"]').length>=4,null,{timeout:60000});
-  const first=await page.evaluate(readTiers);
-  await page.waitForTimeout(1200);
-  const result=await page.evaluate(readTiers);
-  assert(result.total>=first.total && result.updated,'Incomplete tier list');
-  return result;
+  for(let attempt=1;attempt<=3;attempt++){
+    console.log('PvP · Tier List và khắc chế · lần '+attempt+'/3');
+    try{
+      await page.goto(ranking,{waitUntil:'domcontentloaded',timeout:60000});
+      await page.waitForFunction(()=>document.body.innerText.includes('受制于') &&
+        document.querySelectorAll('table tbody tr a[href*="/shishen/"]').length>=4,null,{timeout:90000});
+      const first=await page.evaluate(readTiers);
+      await page.waitForTimeout(1500);
+      const result=await page.evaluate(readTiers);
+      assert(result.total>=first.total && result.updated,'Bảng chưa tải đủ');
+      normalizeTiers(result,{});
+      return result;
+    }catch(error){
+      const message='Tier List và khắc chế · lần '+attempt+' · '+error.message.split('\n')[0];
+      if(attempt===3||/ERR_NETWORK_ACCESS_DENIED|browser has been closed/.test(error.message))
+        throw Error(message);
+      console.warn(message+' · Tải lại riêng bảng xếp hạng.');
+      await page.waitForTimeout(5000*attempt);
+    }
+  }
 }
 
 // Read only the public ranking. No login, private endpoints or VIP detail requests.
@@ -46,7 +58,12 @@ async function collect() {
         throw Error('Lượt đầu: '+error.message.slice(0,300)+'\nLượt thử lại: '+retry.message.slice(0,400));
       }
     }
-    return {...result,tiers:await collectTiers(page)};
+    console.log('PvP · Đã đọc '+result.rows.length+' đội. Đang kiểm tra Tier List…');
+    try{
+      return {...result,tiers:await collectTiers(page)};
+    }catch(error){
+      throw Error('Đã đọc '+result.rows.length+' đội · '+error.message);
+    }
   } finally { await browser.close(); }
 }
 

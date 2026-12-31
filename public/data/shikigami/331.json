@@ -16,20 +16,20 @@
     {
       "key": "atk",
       "label": "CÔNG",
-      "value": 2841,
-      "grade": "A"
+      "value": 1876,
+      "grade": "D"
     },
     {
       "key": "hp",
       "label": "MÁU",
-      "value": 10482,
-      "grade": "B"
+      "value": 13785,
+      "grade": "S"
     },
     {
       "key": "def",
       "label": "THỦ",
-      "value": 344,
-      "grade": "D"
+      "value": 481,
+      "grade": "A"
     },
     {
       "key": "speed",
@@ -67,7 +67,7 @@
         "zh": "将这怨恨，加倍奉还！"
       },
       "description": {
-        "vi": "Tấn công mục tiêu kẻ địch, gây sát thương 125%.\nNếu mở kết giới phong ấn, kỹ năng này đổi thành tấn công mục tiêu kẻ địch 2 lần, mỗi lần gây sát thương 100%, 15% hút máu.\n([tips_11]) Nhận 1 tầng [buff_3312_1].",
+        "vi": "Tấn công mục tiêu kẻ địch, gây sát thương 100% Tấn Công.\nNếu mở [tips_3312], kỹ năng này đổi thành tấn công mục tiêu kẻ địch 2 lần, mỗi lần gây sát thương 80% Tấn Công, 15% hút máu.\n[tips_11] Nhận 1 tầng [buff_3312_1].",
         "en": "Attacks 1 enemy, dealing damage equal to 125% of his ATK.\nIf Sealing Field is on, it inflicts a 2-strike attack instead, dealing damage equal to 100% of his ATK and inflicting a 15% HP Steal for each strike.\n[tips_11] Gains a layer of [buff_3312_1].",
         "zh": "攻击敌方目标，造成攻击125%伤害。\n若开启封印结界，则此技能改为攻击敌方目标2次，每次造成攻击100%伤害，15%吸血。\n（[tips_11]）获得1层[buff_3312_1]。"
       },
@@ -125,7 +125,7 @@
         "zh": "以怨报怨，永无止尽。"
       },
       "description": {
-        "vi": "[tips_11]\nKhi kẻ địch gây sát thương bạo kích, có xác suất 100% nhận 1 tầng [buff_3312_1], tối đa kích hoạt 1 lần trong một lần hành động.\n[Thi triển] Cần tiêu hao 9 tầng [buff_3312_1] để [Thi Triển]. Mở [tips_3312] đính kèm 9 mặt quỷ bao trùm kẻ địch; khi tất cả mặt quỷ vỡ vụn sẽ tự động đóng kết giới, đồng thời có 100% [tips_2] đính kèm [buff_3318_1] cho toàn thể kẻ địch, duy trì 1 lượt. Mỗi khi tấn công 1 mục tiêu kẻ địch mang [buff_3318_1], lập tức nhận 1 tầng [buff_3312_1].",
+        "vi": "[tips_11]\nKhi kẻ địch kích hoạt Ngự Hồn, nhận 1 tầng [buff_3312_1] sau khi trận đấu bắt đầu hoặc sau khi hành động.\n[Thi triển] Có thể thi triển khi có 9 tầng [buff_3312_1] và không có [tips_3312]. Mở [tips_3312] đính kèm 9 [buff_33121_1] bao trùm kẻ địch; khi tất cả mặt quỷ vỡ vụn sẽ tự động đóng kết giới, đồng thời có 100% [tips_2] đính kèm [buff_3318_1] cho toàn thể kẻ địch, duy trì 1 lượt. Mỗi khi tấn công 1 mục tiêu kẻ địch mang [buff_3318_1], lập tức nhận 1 tầng [buff_3312_1].",
         "en": "[tips_11]\nWhenever an enemy deals critical damage, he has a 100% chance of gaining 1 [buff_3312_1]. Triggers only once per action taken.\nActive skill: Using the skill costs 9 [buff_3312_1]s. Creates a [tips_3312] with 9 Demon Masks to shadow all enemies. The field closes when all Demon Masks are shattered, with a 100% [tips_2] of inflicting [buff_3318_1] lasting 1 turn on all enemies. For each enemy with [buff_3318_1] he attacks, immediately gains him 1 [buff_3312_1].",
         "zh": "[tips_11]。\n当敌方造成伤害暴击时，100%概率获得1层[buff_3312_1]，每个行动内最多触发一次。\n【施放】需消耗9层[buff_3312_1]来施放。开启附有9个鬼面的[tips_3312]笼罩敌方；所有鬼面破碎时自动关闭结界，并有100%[tips_2]为敌方全体附加[buff_3318_1]，持续1回合。每攻击1个带有[buff_3318_1]的敌方目标时，立即获得1层[buff_3312_1]。"
       },
@@ -149,7 +149,7 @@
         {
           "level": 4,
           "text": {
-            "vi": "Xác suất kích hoạt tăng đến 100%.",
+            "vi": "Khi đạt 9 tầng [buff_3312_1], nhận [tips_14]trong 1 lượt.",
             "en": "Increases chance of triggering to 100%.",
             "zh": "触发概率增至100%"
           }
@@ -167,13 +167,38 @@
       "iconFile": "3312.webp"
     },
     {
+      "id": 33121,
+      "number": 2,
+      "variantOrder": 1,
+      "parentSkillId": 3312,
+      "maxLevel": 1,
+      "name": {
+        "vi": "Oán Hận Khu Trừ",
+        "en": "",
+        "zh": ""
+      },
+      "intro": {
+        "vi": "",
+        "en": "",
+        "zh": ""
+      },
+      "description": {
+        "vi": "Trong [tips_3312], kỹ năng bị động của kẻ địch chuyển thành [Giải Trừ Oán Hận]\nSử dụng kỹ năng để giải trừ 2 [buff_33121_1], tăng tốc giải trừ [tips_3312]",
+        "en": "",
+        "zh": ""
+      },
+      "upgrades": [],
+      "orbCost": 1,
+      "iconFile": "33121.webp"
+    },
+    {
       "id": 3313,
       "number": 3,
       "variantOrder": 0,
       "parentSkillId": null,
       "maxLevel": 5,
       "name": {
-        "vi": "Dự Nguyện Bất Phản",
+        "vi": "Dữ Nguyện Tất Hoàn",
         "en": "Promised Wish",
         "zh": "予愿必还"
       },
@@ -183,7 +208,7 @@
         "zh": "要一直、一直陪我玩噢。"
       },
       "description": {
-        "vi": "Tấn công mục tiêu kẻ địch 3 lần, mỗi lần gây sát thương 80%. Sau đó tấn công toàn thể kẻ địch 1 lần (nếu mở kết giới phong ấn, tăng thêm 1 lần), mỗi lần gây sát thương 80%.\n([tips_11]) Nhận 3 tầng [buff_3312_1].\nCứ có mỗi 1 đồng minh không phải vật triệu hồi có tỷ lệ HP thấp hơn 50%, sẽ gây sát thương bằng 80% tấn công lên 1 mục tiêu kẻ địch ngẫu nhiên.",
+        "vi": "Tấn công mục tiêu kẻ địch 3 lần, mỗi lần gây sát thương 5% HP tối đa của bản thân (không vượt quá 200% Tấn Công ban đầu). Sau đó tấn công toàn thể kẻ địch 1 lần (nếu mở [tips_3312], tăng thêm 1 lần), mỗi lần gây sát thương 5% HP tối đa của bản thân (không vượt quá 200% Tấn Công ban đầu)\n[tips_11] Nhận 3 tầng [buff_3312_1].\n",
         "en": "Inflicts a 3-strike attack on 1 enemy, dealing damage equal to 80% of his ATK. Then inflicts another attack (plus 1 if Sealing Field is on) on all enemies, dealing damage equal to 80% for each attack.\n[tips_11] Gains 3 layers of [buff_3312_1].\nFor each non-summoned entity ally with HP lower than 50%, an attack is inflicted on a random enemy, dealing damage equal to 80% of his ATK.",
         "zh": "攻击敌方目标3次，每次造成攻击80%伤害。然后攻击敌方全体1次（若开启封印结界，再增加1次），每次造成攻击80%伤害。\n（[tips_11]）获得3层[buff_3312_1]。\n每有一个非召唤物、且生命比例低于50%的友方，便对1个随机敌方目标造成攻击80%伤害。"
       },
@@ -191,7 +216,7 @@
         {
           "level": 2,
           "text": {
-            "vi": "Sát thương tăng lên 74%",
+            "vi": "Sát thương đơn thể tăng lên 6%",
             "en": "伤害增至74%",
             "zh": "伤害增至74%"
           }
@@ -199,7 +224,7 @@
         {
           "level": 3,
           "text": {
-            "vi": "Sát thương tăng lên 77%",
+            "vi": "Sát thương diện rộng tăng lên 7%",
             "en": "伤害增至77%",
             "zh": "伤害增至77%"
           }
@@ -207,7 +232,7 @@
         {
           "level": 4,
           "text": {
-            "vi": "Sát thương tăng lên 80%",
+            "vi": "Sát thương đơn thể tăng lên 7%",
             "en": "伤害增至80%",
             "zh": "伤害增至80%"
           }
@@ -215,7 +240,7 @@
         {
           "level": 5,
           "text": {
-            "vi": "Cứ có mỗi 1 đồng minh không phải vật triệu hồi có tỷ lệ HP thấp hơn 50%, sẽ gây sát thương bằng 80% tấn công lên 1 mục tiêu kẻ địch ngẫu nhiên.",
+            "vi": "Khi đang có [tips_3312], sử dụng kỹ năng sẽ tăng thêm 2 [buff_33121_1] (tối đa 9 [buff_33121_1] tồn tại đồng thời)",
             "en": "For each non-summoned entity ally with HP lower than 50%, an attack is inflicted on a random enemy, dealing damage equal to 80% of his ATK.",
             "zh": "每有一个非召唤物、且生命比例低于50%的友方，便对1个随机敌方目标造成攻击80%伤害"
           }

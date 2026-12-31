@@ -67,7 +67,7 @@
         "zh": "感受到罪恶的洗礼了吗？"
       },
       "description": {
-        "vi": "Nhìn chằm chằm tội lỗi trong sâu thẳm linh hồn, đưa ra phán quyết, gây cho mục tiêu kẻ địch sát thương bằng 125% Tấn công.",
+        "vi": "Nhìn chằm chằm tội lỗi trong sâu thẳm linh hồn, đưa ra phán quyết, gây cho mục tiêu kẻ địch sát thương bằng 100% Tấn công.",
         "en": "Gazes at the evil in the depth of the soul and makes a verdict, dealing damage equal to 125% of his ATK to 1 enemy.",
         "zh": "凝视灵魂深处的罪恶，作出裁决，对敌方目标造成攻击125%伤害。"
       },
@@ -125,7 +125,7 @@
         "zh": "这就是邪神的意志，我的意志！"
       },
       "description": {
-        "vi": "[tips_11]\nTổng cộng bị trấn áp bởi 6 thanh thần kiếm · Ame no Habakiri.\nThi triển hóa thân tư thế [tips_3831], phong ấn 6% Tấn công ban đầu của tất cả Thức Thần phe ta ngoại trừ bản thân vào 1 thanh Ame no Habakiri, lấy đó làm năng lượng hỗ trợ phá giải phong ấn của Ame no Habakiri. Khi tử vong hoàn trả toàn bộ Tấn công đã phong ấn. Nếu thi triển liên tiếp, mỗi lần Quỷ Hỏa tiêu hao tăng thêm 1 điểm. Khi Xà Thần bị hạ gục, bản thân tăng 100 điểm Tốc độ, duy trì 1 lượt. \n[tips_7]: Thi triển [Thần Đọa Chi Lực]",
+        "vi": "[tips_11]\nTổng cộng bị trấn áp bởi 6 thanh thần kiếm [buff_3832_1]\nThi triển hóa thân tư thế [tips_3831], phong ấn 6% Tấn công ban đầu của tất cả Thức Thần phe ta ngoại trừ bản thân vào 1 thanh [buff_3832_1], lấy đó làm năng lượng hỗ trợ phá giải phong ấn của [buff_3832_1]. Khi tử vong hoàn trả toàn bộ Tấn công đã phong ấn. Nếu thi triển liên tiếp, mỗi lần Quỷ Hỏa tiêu hao tăng thêm 1 điểm. ",
         "en": "[tips_11]\nHe's suppressed by a total of 6 Divine Swords: Ame-no-Habakiri.\nUsing the skill turns himself into [tips_3831], storing 6% of the starting ATK of all other shikigami allies in 1 Ame-no-Habakiri to serve as the energy required to break the seal of Ame-no-Habakiri. When he's KO'd, all stored ATK will be returned to its respective owners. If the skill is used in succession, its orb cost increases by 1 orb each time. When The Serpent Lord is KO'd, increases his SPD by 100 for 1 turn. Uses the skill as Upper Hand.",
         "zh": "[tips_11]。\n共被6把神剑·天羽羽斩镇压。\n施放化身[tips_3831]姿态，将除自身外所有友方式神初始攻击的6%封存于1把天羽羽斩中，以此为能量协助破除天羽羽斩的封印。阵亡时将封存的攻击全部归还。若连续施放，每次消耗鬼火递增1点。蛇神被击败时，自身提升100点速度，持续1个回合。先机施放。"
       },
@@ -133,7 +133,7 @@
         {
           "level": 2,
           "text": {
-            "vi": "HP Xà Thần tăng lên 380% Tấn công của Thần Đọa Bát Kỳ Đại Xà",
+            "vi": "HP [tips_3831] tăng lên 380% Tấn công của Thần Đọa Bát Kỳ Đại Xà",
             "en": "Increases The Serpent Lord's HP to 380% of Fallen God Orochi's ATK.",
             "zh": "蛇神生命增至神堕八岐大蛇攻击的380%"
           }
@@ -141,7 +141,7 @@
         {
           "level": 3,
           "text": {
-            "vi": "Sát thương diện rộng Xà Thần gánh chịu giảm 30%",
+            "vi": "Sát thương diện rộng [tips_3831] gánh chịu giảm 30%",
             "en": "Reduces The Serpent Lord's AoE damage taken by 30%.",
             "zh": "蛇神受到的群体伤害下降30%"
           }
@@ -149,7 +149,7 @@
         {
           "level": 4,
           "text": {
-            "vi": "Khi Xà Thần bị hạ gục, bản thân tăng 100 điểm Tốc độ, duy trì 1 lượt",
+            "vi": "Khi [tips_3831] bị hạ gục, bản thân tăng 100 điểm Tốc độ, duy trì 1 lượt",
             "en": "When The Serpent Lord is KO'd, increases his SPD by 100 for 1 turn.",
             "zh": "蛇神被击败时，自身提升100点速度，持续1个回合"
           }
@@ -157,7 +157,7 @@
         {
           "level": 5,
           "text": {
-            "vi": "Tiên Cơ: Thi triển [Thần Đọa Chi Lực]",
+            "vi": "[tips_7]: Thi triển [Thần Đọa Chi Lực]",
             "en": "Upper Hand: Uses Corrupted Force.",
             "zh": "先机：施放[神堕之力]"
           }
@@ -165,6 +165,31 @@
       ],
       "orbCost": 1,
       "iconFile": "3832.webp"
+    },
+    {
+      "id": 38321,
+      "number": 2,
+      "variantOrder": 1,
+      "parentSkillId": 3832,
+      "maxLevel": 1,
+      "name": {
+        "vi": "Xà Thần Chi Phệ",
+        "en": "",
+        "zh": ""
+      },
+      "intro": {
+        "vi": "",
+        "en": "",
+        "zh": ""
+      },
+      "description": {
+        "vi": "Kỹ năng này chỉ có thể được sử dụng khi ở dạng nguyên bản.\nSP Orochi giải ấn [buff_3832_1] và tạo ra kết giới [buff_38321_3], sau đó thay thế vị trí của Âm Dương Sư trong suốt phần còn lại của trận chiến.\nHắn nhận thêm một lượt hành động, kỹ năng [Thẩm Phán Nghi Thức] chuyển đổi thành [Chung Yên Thẩm Phán], đồng thời triệu hồi một [buff_38321_1] vào vị trí cũ của mình. Ngoài ra, hắn còn [buff_38321_2] tất cả các đồng minh còn lại (không phải đơn vị triệu hồi), biến họ thành các [buff_38321_1] và hấp thụ 6% chỉ số Tấn công ban đầu của họ.",
+        "en": "",
+        "zh": ""
+      },
+      "upgrades": [],
+      "orbCost": 0,
+      "iconFile": "38321.webp"
     },
     {
       "id": 3833,
@@ -183,7 +208,7 @@
         "zh": "神剑已去，再无桎梏！"
       },
       "description": {
-        "vi": "Có thể thi triển dưới tư thế [tips_3831].\n[Thi triển] Phá giải sự trấn áp của 1 thanh Ame no Habakiri, gây cho toàn bộ phe địch sát thương bằng 188% Tấn công, và chỉ định đính kèm [buff_3833_1] cho 1 Thức Thần phe ta ngoại trừ bản thân.\nNếu tích lũy phá giải 5 thanh Ame no Habakiri, giải phóng tà lực mạnh mẽ, thay thế [Thần Đọa Chi Lực] thành [Xà Thần Chi Phệ]. Khi thi triển, mỗi khi Xà Thần còn 20% HP sẽ hồi phục cho bản thân 12% HP, tăng 8% Thanh Hành Động, hệ số lần này tăng 25%, rút Tấn công đã phong ấn của Thức Thần phe ta, tổng giá trị không vượt quá 100% Tấn công ban đầu của bản thân.",
+        "vi": "Có thể thi triển dưới tư thế [tips_3831].\n[Thi triển] Phá giải sự trấn áp của 1 thanh [buff_3832_1], gây cho toàn bộ phe địch sát thương bằng 188% Tấn công, và chỉ định đính kèm [buff_3833_1] cho 1 Thức Thần phe ta ngoại trừ bản thân.\nNếu tích lũy phá giải 5 thanh [buff_3832_1], giải phóng tà lực mạnh mẽ, thay thế [Thần Đọa Chi Lực] thành [Xà Thần Chi Phệ]. ",
         "en": "Only [tips_3831] can use the skill.\nActive skill: Removes the suppression of 1 Ame-no-Habakiri to attack all enemies, dealing damage equal to 188% of his ATK and inflicting [buff_3833_1] to another shikigami ally.\nIf a total of 5 Ame-no-Habakiri have been removed, sets the powerful evil force free and changes Corrupted Force to Serpent's Devouring. When using the skill, for each 20% HP The Serpent Lord has, recovers his HP by 12%, raises his Move Bar by 8%, increases this attack's damage multiplier by 25%, and withdraws the shikigami allies' stored ATK (max 100% of his own starting ATK).",
         "zh": "[tips_3831]姿态下可施放。\n【施放】破除1把天羽羽斩的镇压，对敌方全体造成攻击188%伤害，并指定1位除自身外友方式神附加[buff_3833_1]。\n若累计破除5把天羽羽斩，解放强大的邪力，将「神堕之力]替换为「蛇神之噬]。施放时，蛇神每剩余20%生命为自身恢复12%生命，提升8%行动条，本次系数增加25%，抽取封存的友方式神攻击，总值不超过自身初始攻击100%。"
       },
@@ -191,7 +216,7 @@
         {
           "level": 2,
           "text": {
-            "vi": "Khi thi triển mỗi khi Xà Thần còn 20% HP, hồi phục cho bản thân 12% HP",
+            "vi": "Khi thi triển mỗi 20% HP của [tips_3831], hồi phục cho bản thân 12% HP",
             "en": "When using the skill, for each 20% HP The Serpent Lord has, recovers his HP by 12%",
             "zh": "施放时蛇神每剩余20%生命，为自身恢复12%生命"
           }
@@ -199,7 +224,7 @@
         {
           "level": 3,
           "text": {
-            "vi": "Khi thi triển mỗi khi Xà Thần còn 20% HP, tăng 8% Thanh Hành Động cho bản thân",
+            "vi": "Khi thi triển mỗi 20% HP của [tips_3831], tăng 8% Thanh Hành Động cho bản thân",
             "en": "When using the skill, for each 20% HP The Serpent Lord has, raises his Move Bar by 8%",
             "zh": "施放时蛇神每剩余20%生命，为自身提升8%行动条"
           }
@@ -207,7 +232,7 @@
         {
           "level": 4,
           "text": {
-            "vi": "Khi thi triển mỗi khi Xà Thần còn 20% HP, hệ số sát thương lần này tăng 25%",
+            "vi": "Khi thi triển mỗi 20% HP của [tips_3831], hệ số sát thương lần này tăng 25%",
             "en": "When using the skill, for each 20% HP The Serpent Lord has, increases this time's damage multiplier by 25%",
             "zh": "施放时蛇神每剩余20%生命，本次伤害系数增加25%"
           }
@@ -215,7 +240,7 @@
         {
           "level": 5,
           "text": {
-            "vi": "Khi thi triển rút Tấn công đã phong ấn của Thức Thần phe ta, tổng giá trị không vượt quá 100% Tấn công ban đầu của bản thân",
+            "vi": "Khi thi triển rút lại chỉ sổ tấn công đã phong ấn của Thức Thần phe ta, tổng giá trị không vượt quá 100% Tấn công ban đầu của bản thân",
             "en": "When using the skill, withdraws the allies' stored ATK (max 100% of his own starting ATK).",
             "zh": "施放时抽取封存的友方式神攻击，总值不超过自身初始攻击100%"
           }
@@ -223,6 +248,31 @@
       ],
       "orbCost": 1,
       "iconFile": "3833.webp"
+    },
+    {
+      "id": 38331,
+      "number": 3,
+      "variantOrder": 1,
+      "parentSkillId": 3833,
+      "maxLevel": 1,
+      "name": {
+        "vi": "Chung Yên Thẩm Phán",
+        "en": "",
+        "zh": ""
+      },
+      "intro": {
+        "vi": "",
+        "en": "",
+        "zh": ""
+      },
+      "description": {
+        "vi": "SP Orochi tấn công tất cả kẻ địch gây sát thương bằng 313% Tấn Công của hắn. Sau đó gây ra 4 đòn tiếp theo lên kẻ địch ngẫu nhiên, gây sát thương bằng 128% Tấn Công của hắn với mỗi đòn đánh.",
+        "en": "",
+        "zh": ""
+      },
+      "upgrades": [],
+      "orbCost": 3,
+      "iconFile": "38331.webp"
     }
   ],
   "assets": {
