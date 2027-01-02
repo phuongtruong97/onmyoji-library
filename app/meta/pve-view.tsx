@@ -259,12 +259,20 @@ export default function PveView({heroes,lang,hash,query,clear,navigate}:Props){
   const match=(id:number)=>normalize([name(id),...Object.values(map.get(id)?.name||{}),map.get(id)?.rarity,id].join(' ')).includes(normalize(query));
   const selected=stage.heroes.includes(Number(id))?Number(id):0;
   const wasTier=useRef(isTier);
-  const summary=useRef<HTMLDivElement>(null);
+  const firstTeam=useRef<HTMLElement>(null);
+  function prose(value:string){
+    return value.split(/\r?\n/).map((line,i)=>{
+      const custom=line.match(/^\s*#\s*(\S.*)$/);
+      const heading=custom||(line.length<34&&/^(?:Điểm cần chú ý|Thao tác|Ghi chú|Cách vượt ải|Thức thần thay thế|Nhận xét|Cơ chế|Gợi ý|Trình tự|Lưu ý|Quy trình|Yêu cầu|Thay thế|Điểm chính)/i.test(line));
+      return <p key={i}>{heading?<strong>{custom?custom[1]:line}</strong>:rich(line)}</p>;
+    });
+  }
   useEffect(()=>{
-    if(wasTier.current&&!isTier&&selected)summary.current?.scrollIntoView({block:'center'});
+    if(wasTier.current&&!isTier&&selected)firstTeam.current?.scrollIntoView({block:'start'});
     wasTier.current=isTier;
   },[isTier,selected]);
   const pool=teams.filter(r=>r.cat===stage.id);
+  const teamNumbers=new Map(pool.map((team,i)=>[team.id,String(i+1).padStart(2,'0')]));
   const filtered=pool.filter(row=>row.members.some(m=>match(m.id)||normalize(m.alias||'').includes(normalize(query)))&&(!selected||row.members.some(m=>m.id===selected)));
   const [expanded,expand]=useState('');
   const others=query?content.filter(s=>s!==stage&&s.heroes.some(match)):[];
@@ -306,27 +314,26 @@ export default function PveView({heroes,lang,hash,query,clear,navigate}:Props){
       <details className="pv-about" open>
         <summary>{[stage.chapter,stage.variant].filter(Boolean).join(' · ')}<ChevronDown size={18}/></summary>
         <small>{stage.zh}</small>
-        <div className="pv-prose">{rich(edited(edits.content[stage.id]?.description,stage.description))}</div>
+        <div className="pv-prose">{prose(edited(edits.content[stage.id]?.description,stage.description))}</div>
       </details>
-      <div className="pv-summary" ref={summary}>
-        <strong>{stage.vi} · {filtered.length} {t[2]}</strong>
-        {stage.heroes.length>0&&<select value={selected} aria-label={t[15]} onChange={e=>{clear();expand('');navigate(stageLink(stage)+(e.target.value==='0'?'':'/'+e.target.value))}}>
-          <option value={0}>{t[15]}</option>
-          {[...stage.heroes].sort((a,b)=>name(a).localeCompare(name(b),'vi')).map(id=><option value={id} key={id}>{name(id)}</option>)}
-        </select>}
-      </div>
+      {selected!==0&&<button className="pv-active-filter" onClick={()=>{clear();expand('');navigate(stageLink(stage))}}>
+        {name(selected)} ×
+      </button>}
       {others.length>0&&<details className="pv-related" open={!filtered.length}><summary>{others.length} {t[1]} · {query}</summary>
         {others.map(c=><a href={stageLink(c)+'/'+c.heroes.find(match)} key={c.id}>{c[lang]}</a>)}
       </details>}
       {!filtered.length&&<p className="pv-empty">{pool.length?t[10]:u[3]}</p>}
-      {filtered.map(team=>{
+      {filtered.map((team,index)=>{
         const open=expanded===team.id;
         const edit=edits.teams[team.id];
         const note=edited(edit?.note,team.note);
         const speed=edited(edit?.speed,team.speed);
-        return <article className="pv-card" key={team.id}>
+        return <article className="pv-card" key={team.id} ref={index===0?firstTeam:null}>
           <header>
-            <h3>{team.time&&<Clock3 size={18}/>}{team.title}</h3>
+            <h3>
+              <span className="pv-team-number">{teamNumbers.get(team.id)}</span>
+              {team.time&&<Clock3 size={18}/>}{team.title}
+            </h3>
             <button type="button" className="pv-open" aria-expanded={open} onClick={()=>expand(open?'':team.id)}>
               {t[3]}{team.qr&&<QrCode size={16}/>}<ChevronDown size={16}/>
             </button>
@@ -336,8 +343,7 @@ export default function PveView({heroes,lang,hash,query,clear,navigate}:Props){
           <div className="pv-speed pv-prose"><b>{u[0]}</b><div>{rich(speed||u[4])}</div></div>
           <details className="pv-notes" open={filtered.length===1}>
             <summary>{u[1]}<ChevronDown size={16}/></summary>
-            <div className="pv-prose">{(note||['Nguồn chưa ghi lưu ý riêng.','No additional notes.','暂无其他说明。'][['vi','en','zh'].indexOf(lang)]).split('\n').map((line,i)=>
-              <p key={i}>{line.length<34&&/^(?:Điểm cần chú ý|Thao tác|Ghi chú|Cách vượt ải|Thức thần thay thế|Nhận xét|Cơ chế|Gợi ý|Trình tự|Lưu ý|Quy trình|Yêu cầu|Thay thế|Điểm chính)/i.test(line)?<strong>{line}</strong>:rich(line)}</p>)}</div>
+            <div className="pv-prose">{prose(note||['Nguồn chưa ghi lưu ý riêng.','No additional notes.','暂无其他说明。'][['vi','en','zh'].indexOf(lang)])}</div>
           </details>
         </article>
       })}

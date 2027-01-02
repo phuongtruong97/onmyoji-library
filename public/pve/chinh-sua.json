@@ -2,25 +2,39 @@
   "content": {
     "s11": {
       "description": [
+        "#Cơ chế",
         "Giảm 2 quỷ hỏa cho mỗi kỹ năng. Một bộ Hỏa Linh thường đủ để bỏ vị trí cấp lửa. Đi đơn tốn 12 thể lực, tổ đội tốn 8.",
         "P1 · Thanh Cơ (145 tốc), Lạc Tân Phụ (132) và Thủ Vô (150). Không có cơ chế đặc biệt.",
         "P2 · Tuyết Nữ (150), Hắc Seimei (155) và Đại Thiên Cẩu (158). Hắc Seimei mở màn bằng Linh Ngôn · Ám Tinh, tăng 20% công cho cả hai bên và đưa phòng thủ về 0. Cuối mỗi lượt, Hắc Seimei hồi 25% máu tối đa. Cần trên 158 tốc để đi trước cả ba.",
-        "P3 · Hai Quỷ Thiết (156) và Vu Nữ Đại Xà (134). Khi hạ mục tiêu, Đại Xà hồi lửa và nhận thêm lượt chắc chắn chí mạng. Lúc thấp máu, rắn dùng Cuồng Loạn đánh ngẫu nhiên 8 lần hoặc Gào Thét gây sát thương diện rộng kèm choáng."
+        "P3 · Hai Quỷ Thiết (156) và Vu Nữ Đại Xà (134). Khi hạ mục tiêu, Đại Xà hồi lửa và nhận thêm lượt chắc chắn chí mạng. Lúc thấp máu, rắn dùng Cuồng Loạn đánh ngẫu nhiên 8 lần hoặc Gào Thét gây sát thương diện rộng kèm choáng.",
+        "Lưu ý",
+        "Nếu sử dụng y hệt đội hình tham khảo mà bạn chưa thể pass có nghĩa là Ngự của bạn chưa đủ mạnh, hãy tìm đội hình khác."
       ],
       "chapter": "Rắn 11"
     },
     "s12": {
       "chapter": "Rắn 12",
       "description": [
+        "#Cơ chế",
         "30% lượng trị liệu vượt mức chuyển thành sát thương chuẩn chia cho địch. 20% sát thương đơn mục tiêu lan sang quái khác, tối đa 7 lần mỗi lượt.",
         "Cuối mỗi lượt, phe ta mất 12% máu tối đa. Dưới 70% máu, sát thương gây ra giảm 70%. Sát thương gánh chịu mỗi lần tối đa 100.000.",
         "P1 · Tốc bên trái 132, chủ lực 141, bên phải 145.",
         "P2 · Tốc bên trái 148, chủ lực 137, bên phải 152.",
-        "P3 · Tốc bên trái 127, chủ lực 135, bên phải 127."
+        "P3 · Tốc bên trái 127, chủ lực 135, bên phải 127.",
+        "#Lưu ý",
+        "Nếu sử dụng y hệt đội hình tham khảo mà bạn chưa thể pass có nghĩa là Ngự của bạn chưa đủ mạnh, hãy tìm đội hình khác."
       ]
     },
     "s13": {
-      "chapter": "Rắn 13"
+      "chapter": "Rắn 13",
+      "description": [
+        "#Cơ chế",
+        "Đầu mỗi lượt quái, cả đội nhận Sợ Hãi, giảm 100% sát thương chí mạng. Trị liệu vượt mức chuyển Sợ Hãi thành Dũng Khí, tăng 100% sát thương chí mạng. Đội cần có nguồn hồi máu.",
+        "Phương án nhanh · Tuyết Ngự Tiền đi đầu, chủ lực thứ hai kết liễu. Yêu cầu ngự cao.",
+        "Phương án dễ ghép ngự hơn · Thiên Chiếu đi đầu, chủ lực thứ hai kết liễu và tận dụng sát thương sao chép. Thời gian chạy dài hơn.",
+        "Lưu ý",
+        "Nếu sử dụng y hệt đội hình tham khảo mà bạn chưa thể pass có nghĩa là Ngự của bạn chưa đủ mạnh, hãy tìm đội hình khác."
+      ]
     },
     "bond": {
       "chapter": "Điều Tra"
@@ -1314,6 +1328,281 @@
           }
         ]
       },
+      "done": true
+    },
+    "s12-1": {
+      "note": [
+        "Cách vượt ải",
+        "P1, P2 Tuyết Ngự Tiền sát thương diện rộng dọn sân; P3 Tuyết Ngự Tiền + Dao Âm Khẩn Na La kết liễu.",
+        "Thay thế",
+        "Thức thần là không thể thay thế, nhưng ngự hồn cung cấp nhiều lựa chọn. Điều chỉnh cấu hình cho phù hợp với tài khoản của bạn. Đặc biệt đối với những người có thiết lập chỉ số mạnh hơn, bạn sẽ cần thử nhiều lần.",
+        "Các tùy chọn:",
+        "Tuyết Ngự Tiền: Cuồng Cốt Quỷ Linh Ca Kỹ, Phiến Diệp Chi Vi Quỷ Linh Ca Kỹ, Hải Nguyệt Hỏa Ngọc Quỷ Linh Ca Kỹ, Ẩn Niệm Quỷ Linh Ca Kỹ.",
+        "Dao Âm Khẩn Na La: Tâm Nhãn Hoang Khô Lâu, Ẩn Niệm Hoang Khô Lâu.",
+        "Tư Kim Thần: Cuồng Cốt Quỷ Linh Ca Kỹ, Ẩn Niệm Quỷ Linh Ca Kỹ.",
+        "Mộng Dẫn Hồ Điệp Tinh sẽ tiên cơ tung ra một kỹ năng cung cấp tăng sát thương và hồi máu, do đó ngăn máu của đội giảm xuống dưới 70% dẫn đến kích hoạt hiệu ứng giảm sát thương.",
+        "Dao Âm Khẩn Na La cần hành động trước khi vật triệu hồi của Tuyết Ngự Tiền (Tuyết Ngự Tiền tốc độ x 0.95) trong P3. Nếu không có tiên cơ Tuyết Ngự Tiền, tốc độ của Dao Âm Khẩn Na La phải lớn hơn tốc độ của quái vật chính P3 là 135.",
+        "Lưu ý rằng ATK của Tư Kim Thần không được cao hơn Tuyết Ngự Tiền.",
+        "Đánh giá đội hình Rắn 12 nhanh nhất hiện tại."
+      ],
+      "done": true
+    },
+    "s12-2": {
+      "lineup": {
+        "master": 4,
+        "bond": 7005,
+        "instructions": [
+          "Khế Linh Châm Nữ cần max cấp"
+        ],
+        "members": [
+          {
+            "id": 591,
+            "souls": [
+              54,
+              49
+            ],
+            "stats": "Đủ chí mạng, Tốc > 152",
+            "goal": "Công",
+            "alias": ""
+          },
+          {
+            "id": 579,
+            "souls": [
+              18,
+              49
+            ],
+            "stats": "Đủ chí mạng, Tốc > 95% tốc Tuyết",
+            "goal": "Sát thương",
+            "alias": ""
+          },
+          {
+            "id": 601,
+            "souls": [
+              57,
+              49
+            ],
+            "stats": "Công · Công · Công",
+            "goal": "Công",
+            "alias": ""
+          },
+          {
+            "id": 372,
+            "souls": [
+              15
+            ],
+            "stats": "STCM",
+            "goal": "STCM",
+            "alias": ""
+          },
+          {
+            "id": 379,
+            "souls": [
+              -1
+            ],
+            "stats": "DEF",
+            "goal": "Thủ",
+            "alias": ""
+          }
+        ]
+      },
+      "note": [
+        "Điểm cần lưu ý",
+        "Đội hình Rắn 12 bản cấu hình thấp 19 giây dùng Nhân Phiên Huy Dạ Cơ + Bất Kiến Nhạc, không dùng Mộng Dẫn Hồ Điệp Tinh; Tuyết Ngự Tiền cần tấn công cao.",
+        "",
+        "Thay thế",
+        "Tư Kim Thần có thể đổi sang Dơi Yêu + Quỷ Linh Ca Kỹ, Tuyết Ngự Tiền có thể đổi sang Ẩn Niệm + Quỷ Linh Ca Kỹ "
+      ],
+      "speed": [
+        "Tuyết Ngự Tiền > 152 > Dao Âm Khẩn Na La > 0.95x Tuyết Ngự Tiền > Tư Kim Thần, Nhân Phiên Huy Dạ Cơ, Bất Kiến Nhạc"
+      ],
+      "share": {
+        "server": "cn",
+        "image": "0d5917ffe9811e294d7672b730ef80c39fdf6511e124a557ba8cd4e73b80fa05.json"
+      },
+      "done": true
+    },
+    "s12-3": {
+      "note": [
+        "Cách vượt ải ·",
+        "P1, P2 Thiên Chiếu sát thương diện rộng dọn sạch sân, P3 Thiên Chiếu + Dao Âm Khẩn Na La kết liễu + Thiên Chiếu sao chép sát thương.",
+        "Quy trình về cơ bản giống như quy trình trước, sự khác biệt chính là hoạt ảnh bổ sung cho Thiên Chiếu sao chép sát thương.",
+        "Lưu ý",
+        "Không nên sử dụng Minamoto no Yorimitsu, vì nội tại Minamoto no Yorimitsu cũng sẽ tăng từ kéo thanh hành động lên đầu sau khi tiêu diệt, và yêu cầu tốc độ cho Dao Âm Khẩn Na La sẽ được điều chỉnh từ dưới lên 142+.",
+        "Nhận xét: Nếu bạn không có Tuyết Ngự Tiền và Tư Kim Thần, hãy sử dụng thiết lập này. Yêu cầu ngự hồn không quá cao, và bạn có thể hoàn thành mà không cần Châm Nữ Khế Linh."
+      ],
+      "done": true
+    },
+    "s12-4": {
+      "note": [
+        "Cách vượt ải",
+        "P1, P2 Họa Tân Thần buff tăng sát thương + Thiên Chiếu kết liễu; P3 Họa Tân Thần buff tăng sát thương + Thiên Chiếu + Dao Âm Khẩn Na La + Thiên Chiếu sao chép kết liễu;",
+        "Miểu Niệm Huỳnh Thảo tiên cơ cung cấp cho mỗi đồng đội 2 lớp hạt giống, sẽ hồi phục máu khi HP của họ giảm, vì vậy nó sẽ không giảm xuống ngưỡng giảm sát Lưu ý",
+        "Seimei không thể sử dụng với Châm Nữ Khế Linh (sẽ không đủ Quỷ Hỏa), ngự hồn có yêu cầu tương đối cao, nên sử dụng đội hình 22 giây sẽ tốt hơn."
+      ],
+      "done": true
+    },
+    "s12-5": {
+      "note": [
+        "Cách vượt ải",
+        "P1 Thần Vô Nguyệt + Tuyết Ngự Tiền, P2, P3 Thần Vô Nguyệt + Tuyết Ngự Tiền + Dao Âm Khẩn Na La.",
+        "Lưu ý rằng Tuyết Ngự Tiền có sức tấn công cao hơn Âm Dương Sư (8824) khi có Khế Linh để nhận buff Huyền Tượng của Dao Âm Khẩn Na La",
+        "Thay thế",
+        "Tư Kim Thần thay thế Thần Vô Nguyệt, Tuyết Ngự Tiền ngự hồn thay thế Châm Nữ Quỷ Linh Ca Kỹ."
+      ],
+      "done": true
+    },
+    "s12-6": {
+      "note": [
+        "Cách vượt ải ·",
+        "P1, P2 Thiên Chiếu + Tu Tá Chi Nam kết thúc, P3 Thiên Chiếu + Tu Tá Chi Nam + Thiên Chiếu sao chép kết thúc; nếu P3 cần Miểu Niệm Huỳnh Thảo đánh thường để kết thúc, sẽ mất 27 giây; nếu cần Miểu Niệm Huỳnh Thảo sử dụng kỹ năng để kết thúc, sẽ mất 31 giây.",
+        "Nhận xét",
+        "Chỉ số khó thực hiện do yêu cầu cao, không được khuyến khích lắm. Ba đòn tấn công từ Châm Nữ Khế Linh có thể giảm áp lực lên chỉ số."
+      ],
+      "done": true
+    },
+    "s12-8": {
+      "done": true,
+      "note": [
+        "Cách vượt ải",
+        "P1 Duyên Kết Thần + Tu Tá Chi Nam + Asura; P2 và P3 yêu cầu Tu Tá Chi Nam tấn công lần thứ hai để kết thúc.",
+        "Nhận xét: ",
+        "Quá chậm, chỉ dùng để hoàn thành trò chơi."
+      ]
+    },
+    "s12-7": {
+      "note": [
+        "Cách vượt ải ·",
+        "P1, P2, P3 Thiên Chiếu + Đào Hoa Yêu + Tu Tá Chi Nam kết thúc.",
+        "Lưu ý rằng tốc độ của Tu Tá Chi Nam có thể được kéo lên để vượt qua quái vật chính, nhưng không được kéo lên mức cao nhất để vượt quá Đào Hoa Yêu.",
+        "Nhận xét: ",
+        "Tốc độ hơi chậm."
+      ],
+      "done": true
+    },
+    "s13-1": {
+      "note": [
+        "Cách vượt ải",
+        "P1 và P2 Tuyết Ngự Tiền dọn sạch sân, P3 Tuyết Ngự Tiền + Thiên Chiếu kết thúc.",
+        "Lưu ý rằng Tuyết Ngự Tiền có sức tấn công cao nhất.",
+        "Thay thế",
+        "Thiên Chiếu có thể được đổi lấy Tẫn Thiên Ngọc Tảo Tiền hoặc Asura.",
+        "Tuyết Ngự Tiền ngự hồn có thể được đổi lấy Hải Nguyệt Hỏa Ngọc Quỷ Linh Ca Kỹ hoặc Ẩn Niệm Quỷ Linh Ca Kỹ.",
+        "Đây là đội hình nhanh nhất hiện tại"
+      ],
+      "done": true
+    },
+    "s13-2": {
+      "note": [
+        "Cách vượt ải",
+        "P1: Tuyết Ngự Tiền dọn sạch sân; P2, P3: Tuyết Ngự Tiền + Mộng Dẫn Hồ Điệp Tinh dùng Đồ Phật tăng sát thương + Thiên Chiếu kết thúc;"
+      ],
+      "done": true
+    },
+    "s13-3": {
+      "done": true
+    },
+    "s13-4": {
+      "done": true
+    },
+    "s13-5": {
+      "done": true
+    },
+    "s13-6": {
+      "done": true
+    },
+    "snake-1": {
+      "note": [
+        "Điểm cần chú ý",
+        "Thiên Chiếu có sức tấn công cao nhất trong đội, Thiết Thử có thể được thay thế bằng Thiên Hỏa Mệnh Linh Ngạn Cơ / Natsume / Họa Tân Thần / Lạc Thiên Y tăng sát thương mà không cần Tiên Cơ.",
+        "Seimei không mang theo Hỏa Linh Khế Linh, chỉ số tốc của Thiên Chiếu có thể cao hơn 175",
+        "Thiên Chiếu phải nhận được dấu ấn kỹ năng thứ 2 Y Tà Na Mỹ (dấu ấn này có thể ngăn Thiên Chiếu bị Độc Nhãn Tiểu Tăng phản sát thương chế ở màn 1)",
+        "Thao tác",
+        "Tất cả tự động dùng kỹ năng, AFK",
+        "Khi tính toán thuộc tính bổ sung của Thiên Chiếu, hãy điền vào: STCM điền vào Nhân Phiên Huy Dạ Cơ STCM ×0.3+50; điền vào Bất Kiến Nhạc phòng thủ÷2.8",
+        "Tham chiếu (không bao gồm các thuộc tính bổ sung): Thiên Chiếu Hải Nguyệt Hỏa Ngọc + Quỷ Linh Ca Kỹ 19.400, Nhân Phiên Huy Dạ Cơ 381% STCM, Bất Kiến Nhạc 2400 phòng thủ",
+        "Nguồn: @Chachaer; Tham khảo ý tưởng: @Qingluojiabaili"
+      ],
+      "done": true
+    },
+    "snake-2": {
+      "note": [
+        "Điểm cần chú ý",
+        "Ẩn Niệm + Quỷ Linh Ca Kỹ Thiên Chiếu Nếu bạn có thể tiêu diệt trực tiếp tầng 1~9, thì bạn không cần mang theo Hỏa Linh Khế Linh",
+        "Họa Tân Thần có thể được thay thế bằng Thiết Thử, có thể nhận thêm 9% tiền vàng thưởng",
+        "Họa Tân Thần có thể được thay thế bằng Thiên Hỏa Mệnh Linh Ngạn Cơ, Lạc Thiên Y, Natsume tăng sát thương với cùng tốc độ",
+        "Tham chiếu (không bao gồm các thuộc tính bổ sung): Thiên Chiếu Ẩn Niệm + Quỷ Linh Ca Kỹ 19.150, Tuyết Ngự Tiền 20.100, Nhân Phiên Huy Dạ Cơ 370% STCM, Bất Kiến Nhạc 2400 phòng thủ",
+        "Chiến lược: Nhân Phiên Huy Dạ Cơ khóa kỹ năng 2, phần còn lại tự động dùng kỹ năng, AFK",
+        "Nguồn: @Chachaer"
+      ],
+      "done": true
+    },
+    "snake-3": {
+      "note": [
+        "Điểm cần chú ý",
+        "Tuyết Ngự Tiền có sức tấn công cao nhất trong toàn đội (ít nhất lớn hơn 6870), sử dụng kỹ năng 3 của Thần Vô Nguyệt",
+        "Minamoto no Yorimitsu với bất kỳ 6 sao cấp 0 nào Châm Nữ Khế Linh (cấp độ tối đa Châm Nữ Khế Linh yêu cầu đánh dấu xanh Tuyết Ngự Tiền)",
+        "Chỉ số tham khảo · Tuyết Ngự Tiền 18.500, Long Giác 18.100",
+        "Thực ra, đội hình không yêu cầu nhiều từ chỉ số. Ngay cả khi bạn không thể hoàn thành tầng 10 trong một lượt, bạn cũng sẽ không thất bại.",
+        "Chỉ số có thể được thay thế bằng các thức thần tăng sát thương, Nhân Phiên Huy Dạ Cơ / Thiên Hỏa Mệnh Linh Ngạn Cơ / Mộng Dẫn Hồ Điệp Tinh / Y Tà Na Mỹ / Lạc Thiên Y / Họa Tân Thần / Natsume",
+        "Chiến lược: Tất cả tự động dùng kỹ năng, AFK",
+        "Nguồn: @Chachaer; cr: @Liushahedi, @Baiweimaochaguan"
+      ],
+      "done": true
+    },
+    "snake-4": {
+      "note": [
+        "Điểm cần chú ý",
+        "Hiromasa : Mang theo bất kỳ thuộc tính cấp độ tối đa 6 sao nào Châm Nữ Khế Linh (ưu tiên Mũi Tên Trừ Tà và Đòn Đánh Báo nếu điều kiện cho phép)",
+        "Hiromasa Yêu cầu: Âm Dương Sư và Ngự Linh đều ở cấp độ tối đa, và kỹ năng bị động Mũi Tên Trừ Tà tốt nhất nên ở cấp độ tối đa",
+        "Daruma có thể được thay thế bằng bất kỳ Thức thần nào bị khóa đánh thường, lưu ý rằng Daruma có tốc độ lớn hơn 210/thức ăn cho chó nên có HP và phòng thủ cao chống lại Higanbana tầng 10",
+        "Chiến lược: Khóa tất cả đánh thường, AFK, ở trùm tầng 10 đánh dấu đỏ, AFK cho đến khi kết thúc",
+        "Nguồn: @Chachaer, @Buddhist Sober Deng, @Seven Faces"
+      ],
+      "done": true
+    },
+    "snake-5": {
+      "note": [
+        "Điểm cần chú ý",
+        "Kiểm tra chỉ số (không phải giới hạn dưới): Quý Trấn Mộ Thú + Quỷ Linh Ca Kỹ : 7350 tấn công, 300 STCM;",
+        "Nếu Quý chỉ số yếu và không tiêu diệt được quái vật Kính Cơ trong một lần, có khả năng bị Kính Cơ giết và đội sẽ thất bại.",
+        "Daruma có thể được thay thế bằng tăng sát thương, ví dụ như Bất Kiến Nhạc / Thiên Hỏa Mệnh Linh Ngạn Cơ /Mộng Dẫn Hồ Điệp Tinh/ Lạc Thiên Y / Họa Tân Thần / Natsume / Y Tà Na Mỹ, v.v. Nếu bạn mang Mộng Dẫn Hồ Điệp Tinh/ Y Tà Na Mỹ, bạn cần đảm bảo rằng Quý có sức tấn công cao nhất trong toàn đội.",
+        "Thao tác",
+        "Quý sử dụng kỹ năng 2 để chuyển sang Mùa Thua, những người còn lại tự động dùng kỹ năng, AFK.",
+        "Nguồn: @Chachaer; cr: @Baiyashenming"
+      ],
+      "done": true
+    },
+    "snake-6": {
+      "note": [
+        "Chỉ số kiểm thử (không phải ngưỡng tối thiểu): Thần Đọa Bát Kỳ Đại Xà: Phá Thế + Hoang Khô Lâu 26.200",
+        "Quy trình: Trước tầng 9 chỉ được để Thần Đọa Bát Kỳ Đại Xà và Tu Tá Chi Nam ra tay; nếu Thiên Chiếu ra tay nghĩa là chỉ số chưa đạt, sẽ lật xe (thiếu lửa). Tầng 9–10 để Xà, Tu, Chiếu ra tay kết liễu.",
+        "",
+        "Thay thế: Tu Tá Chi Nam có thể đổi sang Dao Âm Khẩn Na La cùng tốc, cùng bộ Ngự Hồn.",
+        "",
+        "Cách đánh: Sơn Thố khóa kỹ năng 2, còn lại bật yêu thuật. Treo máy (auto).",
+        "Nguồn: @Chachaer, @Baiyashenming"
+      ],
+      "done": true
+    },
+    "sun-1": {
+      "note": [
+        "Điểm cần chú ý",
+        "Nhanh hơn khoảng 0,55 giây so với trước; không khó, chỉ cần nâng hai Dao Âm Khẩn Na La",
+        "Chỉ số tính toán: Long Ngâm Linh Lộc Ngự Tiền thêm 20% tấn công, 300 STCM; Thạch Trường Cơ / Dao Âm Khẩn Na La thêm 300 STCM",
+        "Thứ tự tấn công: Thạch Trường Cơ cao nhất trong đội, Tấn công Dao Âm Khẩn Na La: Cuồng Cốt + Hoang Khô Lâu > Phiến Diệp Chi Vi + Hoang Khô Lâu > Tâm Nhãn + Thức thần Hoang Khô Lâu",
+        "DPS thứ hai có thể được thay thế bằng Tu Tá Chi Nam (sát thương đủ, nhưng tấn công thấp hơn Dao Âm Khẩn Na La)"
+      ],
+      "done": true
+    },
+    "eclipse-1": {
+      "note": [
+        "Thiết Thử: 2 sao, không đeo HP",
+        "Himiko: Kỹ năng 2 chưa max, không có tiên cơ, tiết kiệm 2 giây.",
+        "Thực Linh: Không đánh trúng Tiểu Lam, dọn nốt ở giây 31.",
+        "Long Giác: Chỉ số thấp không kết liễu được boss, đổi Thiết Thử sang Long Ngâm Linh Lộc Ngự Tiền đeo Hỏa Linh (có buff tăng sát thương của Linh Lộc, chỉ số không quá tệ thì chắc chắn qua ải ổn định ở 35 giây).",
+        "Yao Bikuni: 3 Dự Tri, Khế Linh Trấn Mộ Thú.",
+        ""
+      ],
       "done": true
     }
   }

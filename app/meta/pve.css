@@ -29,7 +29,7 @@
 .pv-nav>div a[aria-current]{background:#215443;color:#fff2c2;border-color:#1a4b3e}
 .pv-nav>div+div a[aria-current]{background:#ffebac;color:#3f492e;border-color:#c4a056}
 .pv-body{padding:16px 22px 24px}
-.pv-about,.pv-card,.pv-summary{border-radius:13px;background:#fffef1bf;border:1px solid #c6c8a4;box-shadow:0 2px 5px #213f2910}
+.pv-about,.pv-card{border-radius:13px;background:#fffef1bf;border:1px solid #c6c8a4;box-shadow:0 2px 5px #213f2910}
 .pv-about,.pv-card{padding:16px 22px}
 .pv-pane summary{display:flex;align-items:center;gap:8px;list-style:none;font-weight:800}
 .pv-pane summary::-webkit-details-marker{display:none}
@@ -37,13 +37,13 @@
 .pv-about small{color:#7c632f;display:block;margin:2px 0 11px;font-size:13px}
 .pv-prose{white-space:pre-line;line-height:1.76;overflow-wrap:anywhere;color:#304b3c}
 .pv-slot a[href]:hover{color:#986a18;text-decoration:underline}
-.pv-summary,.pv-card header,.pv-card h3{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.pv-summary{margin:16px 0 0;padding:9px 17px;background:#d7e6ca;font-size:16px}
-.pv-summary select{max-width:100%;border:1px solid #a4b199;border-radius:8px;background:#fffdf1;font-size:14px;padding:7px 12px}
-.pv-related{margin:10px auto}
-.pv-related a{display:inline-block;margin:6px 4px 0 0;font-size:12px}
-.pv-card{margin-top:12px;background:linear-gradient(110deg,#fffdeeeb,#f4f6e4de)}
-.pv-card h3{font-weight:800;font-size:17px;color:#204f43;justify-content:flex-start}
+.pv-card header,.pv-card h3{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.pv-active-filter{margin-top:12px;padding:6px 12px;border-radius:16px;background:#d7e6ca;color:#204f43;font-weight:700}
+.pv-card{--card-pad:22px;--card-top:16px;scroll-margin-top:110px;margin-top:16px;background:linear-gradient(110deg,#fffdeeeb,#f4f6e4de)}
+.pv-card>header{margin:calc(-1 * var(--card-top)) calc(-1 * var(--card-pad)) 0;padding:12px var(--card-pad);border-radius:12px 12px 0 0;border-bottom:1px solid #b8be95;background:linear-gradient(105deg,#cce2cc,#e9efd7)}
+.pv-card h3{margin:0;font-weight:800;font-size:clamp(18px,1.45vw,21px);line-height:1.35;color:#163f35;justify-content:flex-start;overflow-wrap:anywhere;min-width:0}
+.pv-card .pv-team-number{display:inline-grid;place-items:center;flex:none;min-width:2em;height:2em;padding:0 4px;border:1px solid #52736340;border-radius:7px;background:#edf4e680;color:#48675b;font-size:.72em;font-weight:600;font-variant-numeric:tabular-nums;line-height:1}
+.pv-card h3 svg{color:#846225}
 .pv-card svg{flex-shrink:0}
 .pv-open{flex-shrink:0}
 .pv-squad{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));width:min(100%,914px);margin:18px auto;align-items:start;--face:105px}
@@ -89,20 +89,23 @@
 .pv-speed b{flex-shrink:0}
 .pv-notes{padding-bottom:0}
 .pv-notes p{margin-top:6px}
-.pv-notes p:has(strong){margin-top:12px;color:#856322}
+.pv-about .pv-prose p{margin:0;min-height:1.76em}
+.pv-prose p>strong{color:#856322;font-weight:800}
+.pv-prose p:not(:first-child):has(>strong){margin-top:12px}
+.pv-prose p:first-child{margin-top:0}
 .pv-empty{padding:18px;text-align:center}
 @media(max-width:860px){
- .pv-body{padding:10px}.pv-card,.pv-about{padding:14px}
+ .pv-body{padding:10px}.pv-card,.pv-about{padding:14px;--card-pad:14px;--card-top:14px}
  .pv-slot{font-size:12px}.pv-nav>div{padding:9px 12px}
  .pv-nav a,.pv-nav>div+div a{font-size:12px;padding:5px 8px}
  .pv-stats{font-size:12px}
 }
 @media(max-width:700px){
  .battle-types{padding:9px 12px}.battle-types a{flex:1;min-width:0;font-size:14px}
- .pv-card,.pv-about{padding:12px}.pv-body{padding:8px}
- .pv-nav>div{gap:5px}.pv-summary,.pv-card header{flex-wrap:wrap}
- .pv-summary{font-size:14px;padding:9px 11px}.pv-summary select{width:100%}
- .pv-about summary,.pv-card h3{font-size:15px}
+ .pv-card,.pv-about{padding:12px;--card-pad:12px;--card-top:12px}.pv-body{padding:8px}
+ .pv-nav>div{gap:5px}.pv-card header{flex-wrap:wrap}
+ .pv-card h3{font-size:17px}.pv-card{scroll-margin-top:126px}
+ .pv-about summary{font-size:15px}
  .pv-squad{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:15px;--face:84px}
  .pv-count-6{grid-template-columns:repeat(4,minmax(0,1fr));--face:70px}
  .pv-count-6 .pv-leader{grid-row:span 2;align-self:stretch;display:flex;flex-direction:column;justify-content:flex-start}
