@@ -148,3 +148,14 @@
  .pv-nav>div+div>a:last-child:nth-child(odd of a),.pv-nav>div>strong{grid-column:1/-1}
  .pv-nav>div>strong{text-align:center}
 }
+.pv-qr a:has(img){width:min(100%,420px)}
+.pv-qr img{display:block;width:100%;max-height:60vh;object-fit:contain;background:white;padding:8px;border:1px solid #acb99a;border-radius:6px}
+
+.pv-popover .pv-frequency{margin-top:12px;padding-top:10px;border-top:1px solid #b6bf9c;color:#365347;font-size:14px}
+.pv-frequency b{color:#194f40;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pv-group-tags{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:10px}
+.pv-group-tags a{display:flex;align-items:center;justify-content:center;text-align:center;text-wrap:balance;overflow-wrap:anywhere;min-height:36px;border:1px solid #a5bca5;border-radius:8px;background:#f7f7e6;color:#285245;padding:5px 4px;font-size:12px;font-weight:600;text-decoration:none}
+.pv-group-tags a:last-child:nth-child(odd){grid-column:1/-1}
+.pv-group-tags a:is(:hover,:focus-visible,:active){background:#28594d;color:#fff4cd;border-color:#28594d}
+.pv-pane .tier-icons .pv-reference{cursor:pointer}
+.pv-pane .tier-icons .pv-reference[aria-expanded=true] .meta-face{box-shadow:0 0 0 2px #957237,0 3px 9px #51451445}

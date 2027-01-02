@@ -1,15 +1,15 @@
 .mt-tabs{display:grid;grid-template-columns:repeat(4,1fr);padding:0 14px;background:#17493f;color:#e2ecd7;border-bottom:1px solid #bb9d56}
-.mt-tabs button,.mt-action,.mt-switch,.mt-links,.mt-filters,.mt-core>div,.mt-core button,.mt-col button,.mt-rival,.mt-summary,.mt-photos,.mt-person>*{display:flex;align-items:center;justify-content:center;gap:8px}
+.mt-tabs button,.mt-action,.mt-switch,.mt-links,.mt-core>div,.mt-core button,.mt-col button,.mt-rival,.mt-summary,.mt-photos,.mt-person>*{display:flex;align-items:center;justify-content:center;gap:8px}
 .mt-tabs button{padding:14px 3px;font-size:14px;font-weight:700;border-bottom:3px solid transparent}
 .mt-tabs button:hover{color:#ffdf85}
 .mt-tabs button[aria-pressed=true]{color:#ffe29a;border-color:#e8c368;background:linear-gradient(transparent,#f3cd7524)}
 .meta-options.mt-search>div{grid-template-columns:1fr}
 .mt-analysis{font-size:13px;font-variant-numeric:tabular-nums}
-.mt-filters{justify-content:flex-start;flex-wrap:wrap;padding:15px 22px}
-.mt-filters button,.mt-switch,.mt-core button,.mt-core span{padding:7px 15px;background:#fffdf0b8;border:1px solid #99b6a1;border-radius:8px;font-weight:700}
-.mt-filters span{margin-left:auto;font-weight:700}
-.mt-filters button[aria-pressed=true],.mt-filters button:hover,.mt-switch:hover,.mt-core button:hover{background:#2b6250;color:#fff2c5}
-.mt-filters .mt-erase{display:flex;gap:4px;align-items:center}
+
+.mt-switch,.mt-core button,.mt-core span{padding:7px 15px;background:#fffdf0b8;border:1px solid #99b6a1;border-radius:8px;font-weight:700}
+
+.mt-switch:hover,.mt-core button:hover{background:#2b6250;color:#fff2c5}
+
 .mt-tier-grid,.mt-peer{display:grid;align-items:center;text-align:center;grid-template-columns:7% 21% 11% 10% 10% 12% 18% 11%}
 .mt-col{background:#dbe6ce;font-weight:700;font-size:12px;min-height:44px;border-block:1px solid #b6c5a8}
 .mt-col button{font-weight:700;gap:4px;align-self:stretch}
@@ -76,9 +76,9 @@
 @media(max-width:740px){
   .mt-tabs{padding:0 2px}
   .mt-tabs button{font-size:clamp(10px,2.9vw,13px);flex-direction:column;gap:5px;padding:10px 0}
-  .mt-filters{gap:6px;padding:10px;font-size:11px}
-  .mt-filters button,.mt-switch,.mt-core span,.mt-core button{padding:6px 9px}
-  .mt-filters span{width:100%;text-align:right}
+
+  .mt-switch,.mt-core span,.mt-core button{padding:6px 9px}
+
   .mt-tier-grid{grid-template-columns:repeat(4,1fr);font-size:11px}
   .mt-tier-grid.mt-col{grid-template-columns:13% 21% 21% 20% 25%;font-size:10px;min-height:40px}
   .mt-tier-grid.mt-col>span{display:none}
@@ -113,4 +113,32 @@
   .mt-peer .mt-action{padding:6px 12px}
   .mt-person>*{gap:7px}
   .mt-person .meta-face{width:36px}
+}
+
+/* Shared PvE and PvP tier lists */
+.mt-tabs.pv-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tier-board{--tier-icon:clamp(52px,4.7vw,66px);--tier-gap:14px;padding-block:18px}
+.tier-caption{margin:0 18px 14px;text-align:center;font-size:14px;line-height:1.5;color:#395a4e}
+.tier-clear{margin:0 18px 12px}
+.tier-stack{margin:0 18px;overflow:hidden;border:1px solid #ae9c6c;border-radius:12px;background:#f8f7e9}
+.tier-row{display:grid;grid-template-columns:clamp(74px,7vw,98px) minmax(0,1fr)}
+.tier-row+.tier-row{border-top:1px solid #b6bba2}
+.tier-row:nth-child(even){background:#e9efdb}
+.tier-row>strong{display:grid;place-items:center;color:#fff9e1;font-size:clamp(22px,2vw,30px);font-weight:800;letter-spacing:.025em;box-shadow:inset -1px 0 #59441938}
+.tier-0>strong{background:#e5c8bd;color:#703f37}
+.tier-1>strong{background:#ebdcb6;color:#66512a}
+.tier-2>strong{background:#d7e4cd;color:#365742}
+.tier-3>strong{background:#c7dbd3;color:#244e46}
+.tier-icons{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--tier-icon),1fr));align-items:center;justify-items:center;gap:var(--tier-gap);padding:18px;min-height:calc(var(--tier-icon) + 36px)}
+.tier-icons .meta-face{width:var(--tier-icon);overflow:hidden;transition:transform .15s,box-shadow .15s}
+.tier-icons :is(a,button){display:block;border-radius:50%;padding:0}
+.tier-icons :is(a,button):is(:hover,:focus-visible) .meta-face{transform:translateY(-2px) scale(1.055);box-shadow:0 0 0 2px #b48a34,0 4px 8px #51451455}
+@media(max-width:700px){
+  .tier-board{--tier-icon:clamp(40px,11.6vw,54px);--tier-gap:9px;padding-block:9px}
+
+  .tier-stack{margin:0 7px;border-radius:8px}
+  .tier-row{grid-template-columns:42px minmax(0,1fr)}
+  .tier-row>strong{font-size:17px}
+  .tier-icons{padding:11px 8px;min-height:calc(var(--tier-icon) + 22px)}
+  .mt-tabs.pv-tabs button{flex-direction:row;font-size:13px}
 }

@@ -1,5 +1,6 @@
 import { useState, type ReactNode } from 'react';
-import { ArrowDown, ArrowUp, ArrowUpDown, ChevronRight, CirclePlus, Search, X } from 'lucide-react';
+import TierBoard from './tier-board';
+import { ChevronRight, CirclePlus, Search, X } from 'lucide-react';
 
 export type Mode='team'|'tier'|'counter'|'pair';
 export type Ranking={rank:number;id:number;tier:number;win:number;pick:number;ban:number;banWin:number|null;counters:number[]};
@@ -8,7 +9,7 @@ type Field='rank'|'win'|'pick'|'ban'|'banWin';
 type Props={
   lang:'vi'|'en'|'zh';data:Snapshot;mode:Mode;selected:number;single:number;
   choose:(id:number)=>void; switchTo:(mode:Mode,id:number)=>void;showTeams:(ids:number[])=>void;
-  member:(id:number,i:number)=>ReactNode;name:(id:number)=>string;focus:()=>void;
+  member:(id:number,i:number,iconOnly?:boolean)=>ReactNode;name:(id:number)=>string;focus:()=>void;
 };
 export const words={
   vi:{team:'Đội hình',tier:'Tier List',counter:'Khắc chế',pair:'Phối hợp',all:'Tất cả',rank:'Hạng',win:'Tỷ lệ thắng',pick:'Tỷ lệ chọn',ban:'Tỷ lệ cấm',banWin:'Thắng sau cấm',who:'Thức thần',weak:'Bị khắc chế bởi',strong:'Khắc chế',matches:'trận',select:'Đổi thức thần',none:'Chưa có dữ liệu cho chiều này.',guide:'YYSRank liệt kê 3 đối thủ cho mỗi thức thần có hạng. Chiều ngược lại được tổng hợp từ chính danh sách đó.',partners:'Đồng đội thường gặp',sample:'Số đội hình có mặt cùng nhau trong danh sách PvP. Mỗi đội hình được tính một lần.',view:'Xem đội hình',pin:'Thêm vào nhóm',replace:'So sánh vị trí còn lại',core:'Chọn thêm đồng đội để thu hẹp nhóm. Khi đủ 4 thức thần, bảng sẽ so sánh các lựa chọn cho vị trí còn lại.',shared:'Đội hình chung',portion:'Tỷ lệ đi cùng',noRank:'Chưa có hạng',help:'Tỷ lệ thắng loại trừ đấu gương. Thắng sau cấm áp dụng cho các đội liên quan khi cả hai bên đều không được chọn thức thần đó. Dấu — nghĩa là chưa đủ mẫu.',found:'thức thần',clear:'Bỏ lọc',change:'Chọn làm thức thần chính',with:'Trong nhóm',reset:'Xóa đồng đội'},
@@ -18,41 +19,17 @@ export const words={
 const pct=(n:number|null)=>n===null?'—':n.toFixed(2)+'%';
 export function MetaAnalysis({lang,data,mode,selected,single,choose,switchTo,showTeams,member,name,focus}:Props){
   const w=words[lang];
-  const [level,setLevel]=useState(-1);
-  const [sort,setSort]=useState<Field>('rank');
-  const [ascending,asc]=useState(true);
   const [pins,pin]=useState<number[]>([]);
   const all=data.tiers.rows;
   const ranking=all.find(r=>r.id===selected);
   const tier=(r:Ranking)=><b className={'mt-badge mt-t'+r.tier}>T{r.tier}</b>;
-  const sheet=all.filter(r=>(single?r.id===single:level===-1||r.tier===level)).sort((a,b)=>{
-    const x=a[sort],y=b[sort];
-    return x===null?Number(y!==null):y===null?-1:(ascending?1:-1)*(x-y);
-  });
-  function heading(field:Field) {
-    const Icon=field===sort?(ascending?ArrowUp:ArrowDown):ArrowUpDown;
-    return <button key={field} className={field===sort?'current':''} onClick={()=>{asc(field===sort?!ascending:field==='rank');setSort(field)}}>{w[field]}<Icon size={12}/></button>
-  }
   const fields:Field[]=['win','pick','ban','banWin'];
   function action(target:Mode,id:number){
     return <button className="mt-action" onClick={()=>switchTo(target,id)}>{w[target]}<ChevronRight size={13}/></button>;
   }
-  if(mode==='tier')return <div className="mt-analysis">
-    <div className="mt-filters">
-      {[-1,...new Set(all.map(r=>r.tier))].map(n=><button key={n} aria-pressed={!single&&level===n} onClick={()=>{setLevel(n);choose(0)}}>{n<0?w.all:'T'+n}</button>)}
-      {single!==0&&<button className="mt-erase" onClick={()=>{choose(0);setLevel(-1)}}>{name(single)} <X size={14}/></button>}
-      <span>{sheet.length} {w.found} · {data.tiers.battles.toLocaleString(lang)} {w.matches}</span>
-    </div>
-    <div className="mt-tier-grid mt-col">{heading('rank')}<span>{w.who}</span>{fields.map(heading)}<span>{w.weak}</span><span>{w.pair}</span></div>
-    {sheet.map(r=><div key={r.id} className="mt-tier-grid mt-entry">
-      <div className="mt-number">{tier(r)}<small>#{r.rank}</small></div>
-      <div className="mt-person">{member(r.id,0)}</div>
-      {fields.map(field=><div key={field} className={'mt-val mt-'+field}><small>{w[field]}</small>{pct(r[field])}</div>)}
-      <div className="mt-opponents"><div className="mt-photos">{r.counters.map(member)}</div>{action('counter',r.id)}</div>
-      <div className="mt-jump">{action('pair',r.id)}</div>
-    </div>)}
-    <p className="mt-note">{w.help}</p>
-  </div>;
+  if(mode==='tier')return <TierBoard lang={lang}
+    rows={all.filter(r=>!single||r.id===single).sort((a,b)=>a.rank-b.rank)}
+    clear={single?()=>choose(0):undefined} icon={id=>member(id,id,true)}/>;
 
   const core=[selected,...pins];
   const teams=data.teams.filter(team=>core.every(id=>team.ids.includes(id)));

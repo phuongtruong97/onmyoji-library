@@ -121,9 +121,9 @@ export default function MetaView({initial,heroes}:{initial:Snapshot;heroes:Hero[
     const h=members.get(id)!;
     return h.src?<img src={h.src} alt="" className={h.src.startsWith('/portraits/')?'meta-portrait':''}/>:<b>{h.name.slice(0,1)}</b>;
   }
-  function member(id:number,i:number){
+  function member(id:number,i:number,iconOnly=false){
     const h=members.get(id)!;
-    const content=<><span className="meta-face">{avatar(id)}</span><span className="meta-name">{h.name}</span></>;
+    const content=<><span className="meta-face">{avatar(id)}</span>{!iconOnly&&<span className="meta-name">{h.name}</span>}</>;
     const title=[h.rarity,h.name].filter(Boolean).join(' · ');
     return h.local?<a key={i} title={title} aria-label={title} href={'/?hero='+h.local}>{content}</a>:
       <button key={i} title={title} aria-label={title} onClick={()=>{inspect(id);dialog.current?.showModal()}}>{content}</button>;
@@ -205,7 +205,7 @@ export default function MetaView({initial,heroes}:{initial:Snapshot;heroes:Hero[
       {results.slice((page-1)*perPage,page*perPage).map(row=>
         <div className="meta-grid meta-row" key={row.rank}>
           <span className="meta-rank" data-rank={row.rank}>{row.rank}</span>
-          <div className="meta-lineup">{row.ids.map(member)}</div>
+          <div className="meta-lineup">{row.ids.map((id,i)=>member(id,i))}</div>
           <div className="meta-win">{row.win.toFixed(2)}%<span><i style={{width:row.win+'%'}}/></span></div>
           <span>{row.pick.toFixed(2)}%</span><span>{row.battles.toLocaleString(lang)}</span>
           <span>{Math.floor(row.seconds/60)}:{String(row.seconds%60).padStart(2,'0')}</span>

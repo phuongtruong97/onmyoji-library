@@ -1,7 +1,8 @@
 import {Preview,PreviewScope,type Entry} from './pve-preview';
-import {teams,content,edits} from './pve-data';
-import { useEffect, useMemo, useState } from 'react';
-import { CirclePlay, ChevronDown, Clock3, Copy, ExternalLink, QrCode } from 'lucide-react';
+import TierBoard from './tier-board';
+import {teams,content,edits,pveTiers,rankedTotal} from './pve-data';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { CirclePlay, ChevronDown, Clock3, Copy, ExternalLink, QrCode, Trophy, Users } from 'lucide-react';
 
 
 import soulData from '@/public/data/souls.json';
@@ -21,12 +22,12 @@ const labels={
   en:['PvE teams','stages','teams','Build & stats','Copy code','Copied','Speed & notes','Priority','China server code','Code does not match this lineup.','No matches','Mixed','No souls','Unspecified','Appearance rate in distinct lineups','Choose a shikigami','Pick a partner to view shared teams','Small sample, showing counts only.','Open source for QR','Loading QR…','Slots 2 · 4 · 6. CM = crit, STCM = crit damage, X = any.'],
   zh:['副本阵容','副本','阵容','御魂与属性','复制阵容码','已复制','配速与提示','指标','国服阵容码','阵容码不符。','暂无匹配阵容','散件','不带御魂','未注明','不同阵容中的出场率','选择式神','选择队友查看共同阵容','样本较少，仅显示出场数。','查看来源二维码','加载中…','二四六号位。CM 暴击，STCM 暴击伤害，X 任意。']
 };
-function TeamQR({id,url,t}:{id:string;url:string;t:string[]}) {
+function TeamQR({src,url,t}:{src:string;url:string;t:string[]}) {
   const [qr,setQr]=useState<{size:number;path:string}>();
   const [failed,fail]=useState(false);
   useEffect(()=>{
     const controller=new AbortController();
-    fetch('/pve/'+id+'.json',{signal:controller.signal}).then(r=>r.json()).then(([n,encoded]:[number,string])=>{
+    fetch(src,{signal:controller.signal}).then(r=>r.json()).then(([n,encoded]:[number,string])=>{
       const bytes=atob(encoded);
       if(bytes.length!==Math.ceil(n*n/8))throw Error('QR');
       let path='';
@@ -34,7 +35,7 @@ function TeamQR({id,url,t}:{id:string;url:string;t:string[]}) {
       setQr({size:n+8,path});
     }).catch(()=>{if(!controller.signal.aborted)fail(true)});
     return ()=>controller.abort();
-  },[id]);
+  },[src]);
   return <div className="pv-qr">
     {failed?<a href={url} target="_blank" rel="noreferrer">{t[18]}</a>:qr?
       <svg role="img" aria-label={t[8]} viewBox={'0 0 '+qr.size+' '+qr.size} shapeRendering="crispEdges">
@@ -47,6 +48,7 @@ function Build({team,lang,url}:{team:Team;lang:Lang;url:string}){
   const [qr,show]=useState(false);
   const [copied,mark]=useState(false);
   const t=labels[lang];
+  const server=team.global?({vi:'Máy chủ Global',en:'Global server',zh:'国际服'})[lang]:t[8];
   async function copy(){
     try{await navigator.clipboard.writeText(team.code);mark(true)}
     catch{const input=document.getElementById('code-'+team.id) as HTMLInputElement;input.focus();input.select()}
@@ -54,9 +56,9 @@ function Build({team,lang,url}:{team:Team;lang:Lang;url:string}){
   return <div className="pv-detail">
     {team.warning&&<p className="pv-warning">{team.warning}</p>}
     <small className="pv-legend">{t[20]}</small>
-    {team.code?<div className="pv-code">
-      <b>{t[8]}</b><input aria-label={t[8]} id={'code-'+team.id} value={team.code} readOnly onClick={e=>e.currentTarget.select()}/>
-      <button onClick={copy}><Copy size={15}/>{copied?t[5]:t[4]}</button>
+    {team.code||team.qr?<div className="pv-code">
+      <b>{server}</b>{team.code&&<><input aria-label={server} id={'code-'+team.id} value={team.code} readOnly onClick={e=>e.currentTarget.select()}/>
+      <button onClick={copy}><Copy size={15}/>{copied?t[5]:t[4]}</button></>}
       {team.qr?<button aria-expanded={qr} onClick={()=>show(!qr)}><QrCode size={16}/>QR</button>:
         null}
     </div>:!team.warning&&<p>{text[lang][5]}</p>}
@@ -65,7 +67,10 @@ function Build({team,lang,url}:{team:Team;lang:Lang;url:string}){
       {team.video&&<a href={team.video} target="_blank" rel="noreferrer"><CirclePlay size={16}/>Bilibili</a>}
       {team.credit&&<span>{team.credit}</span>}
     </div>}
-    {qr&&<TeamQR id={team.id} url={url} t={t}/>}
+    {qr&&team.qr&&(team.qrImage.endsWith('.png')?
+      <div className="pv-qr"><a href={team.qrImage} target="_blank" rel="noreferrer">
+        <img src={team.qrImage} alt={'QR · '+team.title+' · '+server}/>
+      </a></div>:<TeamQR key={team.qrImage||team.id} src={team.qrImage||'/pve/'+team.id+'.json'} url={url} t={t}/>)}
   </div>
 }
 
@@ -181,7 +186,7 @@ function Squad({team,heroes,name,lang,open}:{team:Team;heroes:Map<number,Hero>;n
         !(m.souls.includes(-2)&&/^không ngự( hồn)?$/i.test(part))&&
         !(m.souls.includes(-1)&&/^ngự lẻ$/i.test(part))
       ).join(' · ');
-      const alts=(m as {altQrSouls?:number[]}).altQrSouls;
+      const alts=team.qr&&!team.qrImage?(m as {altQrSouls?:number[]}).altQrSouls:undefined;
       return <div className="pv-slot" key={i}>
         <div className="pv-face">
           <a className="pv-head" href={href} aria-label={memberName}>
@@ -219,6 +224,9 @@ const text={
 };
 export default function PveView({heroes,lang,hash,query,clear,navigate}:Props){
   const [,cat,id]=hash.split('/');
+  const isTier=cat==='tier';
+  const [lastStage,remember]=useState('#pve');
+  useEffect(()=>{if(!isTier)remember(hash)},[hash,isTier]);
   const stage=content.find(c=>c.id===cat)??content[0];
   const groups=unique(content,'groupKey');
   const section=content.filter(c=>c.groupKey===stage.groupKey);
@@ -228,8 +236,34 @@ export default function PveView({heroes,lang,hash,query,clear,navigate}:Props){
   const map=useMemo(()=>new Map(heroes.map(h=>[h.id,h])),[heroes]);
   const {entries,rich}=useMemo(()=>references(heroes,lang),[heroes,lang]);
   const name=(id:number)=>map.get(id)?.name[lang]||map.get(id)?.name.vi||extra[-id]||'#'+id;
+  const tierEntries=useMemo(()=>{
+    const items=new Map<string,Entry>();
+    if(isTier)for(const row of pveTiers){
+      const hero=map.get(row.id);
+      const total=row.count+' / '+rankedTotal;
+      const tags=new Map(row.groups.map(c=>[lang==='zh'?c.zh.split(' / ')[0]:c.group,c]));
+      items.set('/?hero='+row.id,{
+        label:{vi:'THỨC THẦN',en:'SHIKIGAMI',zh:'式神'}[lang],
+        name:hero?.name[lang]||hero?.name.vi||extra[-row.id]||'#'+row.id,
+        noLink:!hero,avatar:<MemberAvatar hero={hero} id={row.id}/>,
+        details:<div className="pv-frequency">
+          <div>{{vi:'Xuất hiện trong ',en:'Appears in ',zh:'出场 ' }[lang]}<b>{total}</b>{{vi:' đội hình',en:' teams',zh:' 个阵容'}[lang]}</div>
+          <div className="pv-group-tags">{[...tags].map(([tag,c])=>
+            <a key={tag} href={stageLink(c)+'/'+row.id} title={lang==='zh'?c.zh:c.vi}>{tag}</a>
+          )}</div>
+        </div>
+      });
+    }
+    return items;
+  },[isTier,map,lang]);
   const match=(id:number)=>normalize([name(id),...Object.values(map.get(id)?.name||{}),map.get(id)?.rarity,id].join(' ')).includes(normalize(query));
   const selected=stage.heroes.includes(Number(id))?Number(id):0;
+  const wasTier=useRef(isTier);
+  const summary=useRef<HTMLDivElement>(null);
+  useEffect(()=>{
+    if(wasTier.current&&!isTier&&selected)summary.current?.scrollIntoView({block:'center'});
+    wasTier.current=isTier;
+  },[isTier,selected]);
   const pool=teams.filter(r=>r.cat===stage.id);
   const filtered=pool.filter(row=>row.members.some(m=>match(m.id)||normalize(m.alias||'').includes(normalize(query)))&&(!selected||row.members.some(m=>m.id===selected)));
   const [expanded,expand]=useState('');
@@ -242,11 +276,24 @@ export default function PveView({heroes,lang,hash,query,clear,navigate}:Props){
         e.preventDefault();clear();expand('');navigate(stageLink(c));
       }}>{lang==='zh'?zh[key==='group'?0:key==='chapter'&&c.variant?zh.length-2:zh.length-1]:c[key]}</a>
   }
-  return <PreviewScope entries={entries} lang={lang} key={hash}><section className="pv-pane">
+  return <PreviewScope entries={isTier?tierEntries:entries} lang={lang} key={hash}><section className="pv-pane">
     <div className="meta-heading">
-      <div><OniMask size={30}/><h1>{t[0]}</h1></div>
-      <div className="meta-source"><a href={stage.url} target="_blank" rel="noreferrer">YYS Guide <ExternalLink size={14}/></a></div>
+      <div><OniMask size={30}/><h1>{isTier?(lang==='zh'?'PvE 排行榜':'Tier List PvE'):t[0]}</h1></div>
+      <div className="meta-source"><a href={isTier?'https://yys-guide.online/':stage.url} target="_blank" rel="noreferrer">YYS Guide <ExternalLink size={14}/></a></div>
     </div>
+    <nav className="mt-tabs pv-tabs" aria-label="PvE">
+      <button aria-pressed={!isTier} onClick={()=>{if(isTier){clear();navigate(lastStage)}}}>
+        <Users size={17}/>{{vi:'Đội hình',en:'Teams',zh:'阵容'}[lang]}
+      </button>
+      <button aria-pressed={isTier} onClick={()=>{if(!isTier){clear();navigate('#pve/tier')}}}>
+        <Trophy size={17}/>{lang==='zh'?'排行榜':'Tier List'}
+      </button>
+    </nav>
+    {isTier?<TierBoard lang={lang} rows={query?pveTiers.filter(row=>match(row.id)):pveTiers}
+      caption={{vi:'Xếp dựa trên tần suất xuất hiện trong các đội hình.',en:'Ranked by how often each shikigami appears in team lineups.',zh:'根据式神在阵容中的出现频率排名。'}[lang]}
+      icon={id=><Preview url={'/?hero='+id} label={name(id)}>
+        <span className="meta-face"><MemberAvatar hero={map.get(id)} id={id}/></span>
+      </Preview>}/>:<>
     <nav className="pv-nav" aria-label={t[1]}>
       <div>{groups.map(c=>category(c,'group'))}</div>
       {chapters.length>1&&<div>
@@ -261,7 +308,7 @@ export default function PveView({heroes,lang,hash,query,clear,navigate}:Props){
         <small>{stage.zh}</small>
         <div className="pv-prose">{rich(edited(edits.content[stage.id]?.description,stage.description))}</div>
       </details>
-      <div className="pv-summary">
+      <div className="pv-summary" ref={summary}>
         <strong>{stage.vi} · {filtered.length} {t[2]}</strong>
         {stage.heroes.length>0&&<select value={selected} aria-label={t[15]} onChange={e=>{clear();expand('');navigate(stageLink(stage)+(e.target.value==='0'?'':'/'+e.target.value))}}>
           <option value={0}>{t[15]}</option>
@@ -295,5 +342,6 @@ export default function PveView({heroes,lang,hash,query,clear,navigate}:Props){
         </article>
       })}
     </div>
+    </>}
   </section></PreviewScope>
 }
